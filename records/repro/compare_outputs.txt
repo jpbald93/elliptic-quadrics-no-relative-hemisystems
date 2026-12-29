@@ -1,0 +1,3 @@
+compared logs: 47 | mismatches (after normalisation): []
+shipped log lines missing from the local machine (mA_out): none
+COMPARE_OK

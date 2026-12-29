@@ -1,0 +1,4 @@
+generators: 765
+|O| = 56
+points-per-generator (not in Pi): 4  g0 values: {45}  g1 values: {5}  h2: True
+OK: hypotheses h0, h1, h2 hold with g1 = 5, g0 = (2^3+1)*5 = 45

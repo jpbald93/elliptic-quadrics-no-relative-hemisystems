@@ -1,0 +1,22 @@
+# Lean tree versus author supplement (commit 49bc185b28e961eade1435813016d40bda7e8228; the commit differs from 4ea35259 only in the module docstring of RelHemi/Bridge.lean)
+
+file | supplement sha256 | lean/ sha256 | status
+RelHemi/Incidence.lean | 48bbc49a88dd96e9 | 48bbc49a88dd96e9 | identical
+RelHemi/Quadric.lean | 1dc60d0ef907be1d | 1dc60d0ef907be1d | identical
+RelHemi/Split.lean | fd09d44131ecc80c | fd09d44131ecc80c | identical
+RelHemi/Basic.lean | a1cbf22ebf4295bb | a1cbf22ebf4295bb | identical
+RelHemi/Count.lean | 3b4107b0eb553d77 | 3b4107b0eb553d77 | identical
+RelHemi/Seidel.lean | 53977c0c6aa15298 | 53977c0c6aa15298 | identical
+RelHemi/Q/Main.lean | a2348ac25dae2984 | a2348ac25dae2984 | identical
+RelHemi/Q/Geometry.lean | a802b92e9e598190 | a802b92e9e598190 | identical
+RelHemi/Q/Mixed.lean | 0d08dd6ccc5cc0ab | 0d08dd6ccc5cc0ab | identical
+RelHemi/Q/Torus.lean | 3c6dd68c756c5fa0 | 3c6dd68c756c5fa0 | identical
+RelHemi/Q/Even.lean | 06bd86597dcfe5ae | 06bd86597dcfe5ae | identical
+RelHemi/Q/Field.lean | 088b9623b550a626 | 088b9623b550a626 | identical
+RelHemi/Q/Final.lean | 9feab76adeb579e9 | 9feab76adeb579e9 | identical
+RelHemi.lean | f888ed82649816dc | 84112b4ed0f93f88 | changed/added
+Check.lean | e5b50f4dfe0ab79a | e5b50f4dfe0ab79a | identical
+lakefile.toml | e4938039a2b51ab1 | e4938039a2b51ab1 | identical
+lean-toolchain | dbbf063fc415c8e7 | dbbf063fc415c8e7 | identical
+
+summary: identical 16 files; changed ['RelHemi.lean']; added RelHemi/Bridge.lean 82eb56042836815e; supplement has no lake-manifest.json (taken from the v4.25.0 Mathlib manifest of the working tree).

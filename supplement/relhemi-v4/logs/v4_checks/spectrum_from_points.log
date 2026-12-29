@@ -1,0 +1,8 @@
+q=2 N=2 alt=False |O|=12 k=5 spectrum match: True {-5: 1, -1: 5, 1: 5, 5: 1}
+q=2 N=3 alt=False |O|=56 k=27 spectrum match: True {-9: 7, -1: 27, 3: 21, 27: 1}
+q=2 N=3 alt=True |O|=56 k=27 spectrum match: True {-9: 7, -1: 27, 3: 21, 27: 1}
+q=2 N=4 alt=False |O|=240 k=119 spectrum match: True {-17: 35, -1: 119, 7: 85, 119: 1}
+q=4 N=2 alt=False |O|=240 k=51 spectrum match: True {-17: 18, -9: 34, 3: 187, 51: 1}
+q=4 N=2 alt=True |O|=240 k=51 spectrum match: True {-17: 18, -9: 34, 3: 187, 51: 1}
+q=2 N=5 alt=False |O|=992 k=495 spectrum match: True {-33: 155, -1: 495, 15: 341, 495: 1}
+q=8 N=2 alt=False |O|=4032 k=455 spectrum match: True {-65: 196, -49: 260, 7: 3575, 455: 1}

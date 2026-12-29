@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DZmb8P7qNeK3yTMycFXa4AdFV0Y</id>
+  <title>arXiv Query: search_query=all:"relative m-ovoids"&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-29T18:28:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22relative+m-ovoids%22&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1610.00570v1</id>
+    <title>Relative $m$-ovoids of elliptic quadrics</title>
+    <updated>2016-10-03T14:37:04Z</updated>
+    <link href="https://arxiv.org/abs/1610.00570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.00570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${\cal Q}^-(2n+1,q)$ be an elliptic quadric of ${\rm PG}(2n+1,q)$. A relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ (with respect to a parablic section ${\cal Q} := {\cal Q}(2n,q) \subset {\cal Q}^-(2n+1,q)$) is a subset $\cal R$ of points of ${\cal Q}^-(2n+1,q)\setminus {\cal Q}$ such that every generator of ${\cal Q}^-(2n+1,q)$ not contained in $\cal Q$ meets $\cal R$ in precisely $m$ points. A relative $m$-ovoid having the same size as its complement (in ${\cal Q}^-(2n+1,q) \setminus {\cal Q}$) is called a relative hemisystem. We show that a nontrivial relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ is necessarily a relative hemisystem, forcing $q$ to be even. Also, we construct an infinite family of relative hemisystems of ${\cal Q}^-(4n+1,q)$, $n \ge 2$, admitting ${\rm PSp}(2n,q^2)$ as an automorphism group. Finally, some applications are given.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-03T14:37:04Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>F. Pavese</name>
+    </author>
+  </entry>
+</feed>

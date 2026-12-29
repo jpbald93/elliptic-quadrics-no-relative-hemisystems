@@ -1,0 +1,11 @@
+BlindR3Check.lean:20:2: error: failed to synthesize
+  Algebra (ZMod 2) F
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+BlindR3Check.lean:43:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:54:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:63:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:109:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:115:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:124:8: warning: declaration uses 'sorry'
+BlindR3Check.lean:131:8: warning: declaration uses 'sorry'

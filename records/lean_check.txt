@@ -1,0 +1,95 @@
+'RelHemi.sum_sgn_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.F_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.ip_F_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.nsq_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.step_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.step_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.three_dvd_nsq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.cardX_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.cardX_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.cardX_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.isE_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.no_pm_one_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.aniso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.QE_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.inO_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.adj_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.no_relhemi_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.eigen_of_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemi.no_relative_hemisystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.card_AS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.ψ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.ψ_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.sum_ψ_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.FT_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.nsq_FT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.det_e_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.inv_mem_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.act_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.card_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.sum_kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.orbit_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.main_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.aniso_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.QE_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.fib_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.nbr_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.char_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.eig_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.norm_kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.inner_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.even_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.sum_ψ_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.card_X_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.no_relhemi_eigenvector_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelHemiQ.no_relative_hemisystem_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+three_dvd_nsq : ∀ (N : ℕ) (f : V N → ℤ), IsE N f → 3 ∣ nsq f
+@no_relative_hemisystem : ∀ {N : ℕ},
+  N % 2 = 1 →
+    ∀ {ι : Type u_1} [inst : Fintype ι] (G : ι → Finset (P N)),
+      (∀ (i : ι), ∀ x ∈ G i, inO x) →
+        ∀ (g1 : ℤ),
+          0 < g1 →
+            (∀ (x : P N), inO x → ↑{i | x ∈ G i}.card = (2 ^ N + 1) * g1) →
+              (∀ (x y : P N), inO x → inO y → Adj x y → ↑{i | x ∈ G i ∧ y ∈ G i}.card = g1) →
+                (∀ (x y : P N), inO x → inO y → x ≠ y → ¬Adj x y → ∀ (i : ι), ¬(x ∈ G i ∧ y ∈ G i)) →
+                  ∀ (R : Finset (P N)), (∀ (i : ι), 2 * (G i ∩ R).card = (G i).card) → False
+@RelHemiQ.main_div : ∀ {K : Type u_1} [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K] [CharP K 2] {N : ℕ}
+  {c0 : K},
+  RelHemiQ.ψ c0 = -1 →
+    ∀ (z : RelHemiQ.V K N → ℤ),
+      (∀ (w : RelHemiQ.V K N), RelHemiQ.ψ (RelHemiQ.Q w) = 1 → z w = 0) →
+        (∀ (w : RelHemiQ.V K N),
+            RelHemiQ.ψ (RelHemiQ.Q w) = -1 → ∑ v, RelHemiQ.Mker c0 w v * z v = -↑(Fintype.card K) ^ (N + 1) * z w) →
+          ↑(Fintype.card K) + 1 ∣ ∑ w, z w ^ 2
+@RelHemiQ.no_relhemi_eigenvector_q : ∀ {K : Type u_1} [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K]
+  [CharP K 2] {N : ℕ} {δ : K},
+  Odd N →
+    RelHemiQ.ψ δ = -1 →
+      ∀ (σ : RelHemiQ.P K N → ℤ),
+        (∀ (x : RelHemiQ.P K N), RelHemiQ.inO δ x → σ x = 1 ∨ σ x = -1) →
+          (∀ (x : RelHemiQ.P K N),
+              RelHemiQ.inO δ x →
+                ∑ y with RelHemiQ.inO δ y ∧ RelHemiQ.AdjQ x y, σ y = -(↑(Fintype.card K) ^ N + 1) * σ x) →
+            False
+@RelHemiQ.no_relative_hemisystem_q : ∀ {K : Type u_1} [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K]
+  [CharP K 2] {N : ℕ} {δ : K},
+  Odd N →
+    RelHemiQ.ψ δ = -1 →
+      ∀ {ι : Type u_2} [inst_4 : Fintype ι] (G : ι → Finset (RelHemiQ.P K N)),
+        (∀ (i : ι), ∀ x ∈ G i, RelHemiQ.inO δ x) →
+          ∀ (g1 : ℤ),
+            0 < g1 →
+              (∀ (x : RelHemiQ.P K N), RelHemiQ.inO δ x → ↑{i | x ∈ G i}.card = (↑(Fintype.card K) ^ N + 1) * g1) →
+                (∀ (x y : RelHemiQ.P K N),
+                    RelHemiQ.inO δ x → RelHemiQ.inO δ y → RelHemiQ.AdjQ x y → ↑{i | x ∈ G i ∧ y ∈ G i}.card = g1) →
+                  (∀ (x y : RelHemiQ.P K N),
+                      RelHemiQ.inO δ x →
+                        RelHemiQ.inO δ y → x ≠ y → ¬RelHemiQ.AdjQ x y → ∀ (i : ι), ¬(x ∈ G i ∧ y ∈ G i)) →
+                    ∀ (R : Finset (RelHemiQ.P K N)), (∀ (i : ι), 2 * (G i ∩ R).card = (G i).card) → False
+
+real	0m4.853s
+user	0m4.491s
+sys	0m0.468s

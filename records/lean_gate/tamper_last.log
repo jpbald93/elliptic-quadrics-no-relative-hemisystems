@@ -1,0 +1,47 @@
+ok card_AS_value rejected (exit 1)
+  a ≥ 0
+  a ≥ 0
+where
+ a := ↑(#{a | a ∉ AS K})
+RelHemi/Q/Field.lean:163:4: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+ok card_T_value rejected (exit 1)
+RelHemi/Q/Torus.lean:295:2: error: `simp` made no progress
+ok main_div_mod rejected (exit 1)
+RelHemi/Q/Main.lean:238:2: error: Type mismatch
+  IsCoprime.dvd_of_dvd_mul_left hcop hdiv
+has type
+  ↑(Fintype.card K) + 1 ∣ ∑ w, z w ^ 2
+but is expected to have type
+  ↑(Fintype.card K) + 2 ∣ ∑ w, z w ^ 2
+ok no_eig_parity rejected (exit 1)
+has type
+  Odd N
+but is expected to have type
+  Even ?m.272
+in the application
+  no_relhemi_eigenvector_q hN
+ok no_hemisystem_half rejected (exit 1)
+  a ≥ 0
+where
+ a := ↑N / 2
+ b := g1
+ c := Lean.Omega.bmod_div_term 3 [0, 0, 0, 0, 3, -2]
+  (Lean.Omega.Coeffs.ofList [↑N, ↑N / 2, g1, ↑(#({y ∈ G i | y ∈ R})), ↑(#({a ∈ G i | a ∉ R})), ↑(#(G i))])
+ok inO_iff_value rejected (exit 1)
+has type
+  ?m.102 = ?m.102
+but is expected to have type
+  1 = 0
+in the application
+  ⟨hv, rfl⟩
+ok three_dvd_nsq_value rejected (exit 1)
+RelHemi/Split.lean:147:6: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+ok eigen_of_balanced_coef rejected (exit 1)
+hx : inO x
+hxS : x ∈ S
+hGS : ∀ (i : ι), G i ⊆ S
+hmain : (2 ^ N + 1) * g1 * σ x + 2 * g1 * ∑ y with inO y ∧ Adj x y, σ y = 0
+hfilt : filter (Adj x) S = {y | inO y ∧ Adj x y}
+⊢ -(g1 * ∑ y with inO y ∧ Adj x y, σ y) = 0

@@ -1,0 +1,763 @@
+arXiv:1610.00570v1 [math.CO] 3 Oct 2016
+
+Relative m–ovoids of elliptic quadrics
+Antonio Cossidente
+Dipartimento di Matematica Informatica ed Economia
+Università della Basilicata
+Contrada Macchia Romana
+I-85100 Potenza
+Italy
+antonio.cossidente@unibas.it
+
+Francesco Pavese
+Dipartimento di Meccanica Matematica e Management
+Politecnico di Bari
+Via Orabona, 4
+I-70125 Bari
+Italy
+francesco.pavese@poliba.it
+Abstract
+Let Q− (2n+1, q) be an elliptic quadric of PG(2n+1, q). A relative m–
+ovoid of Q− (2n + 1, q) (with respect to a parablic section Q := Q(2n, q) ⊂
+Q− (2n + 1, q)) is a subset R of points of Q− (2n + 1, q) \ Q such that
+every generator of Q− (2n + 1, q) not contained in Q meets R in precisely
+m points. A relative m–ovoid having the same size as its complement
+(in Q− (2n + 1, q) \ Q) is called a relative hemisystem. We show that
+a nontrivial relative m–ovoid of Q− (2n + 1, q) is necessarily a relative
+
+1
+
+hemisystem, forcing q to be even. Also, we construct an infinite family of
+relative hemisystems of Q− (4n + 1, q), n ≥ 2, admitting PSp(2n, q 2 ) as
+an automorphism group. Finally, some applications are given.
+
+Keywords: elliptic quadric, relative hemisystem, strongly regular graph
+MSC 2010: 05B25, 51A50, 51E20, 05E30
+
+1
+
+Introduction
+
+In 2011 Penttila and Williford [12] introduced the notion of relative hemisystem
+of a Hermitian surface H(3, q 2 ), q even. A relative hemisystem of H(3, q 2 ) with
+respect to a symplectic subgeometry W(3, q) ⊂ H(3, q 2 ) is a set S of generators
+of H(3, q 2 ) disjoint from W(3, q) such that each point of H(3, q 2 ) \ W(3, q) lies
+on q/2 generators of S. Relative hemisystems are interesting in view of their
+connection with primitive Q–polynomial association schemes not arising from
+distance regular graphs [12, Theorem 3]. Up to date, three infinite families of
+relative hemisystems of H(3, q 2 ) and a sporadic example are known [12], [4], [5],
+[6].
+In a recent paper Bamberg and Lee [1] generalized the concept of a relative
+hemisystem to a relative m–cover of a generalized quadrangle. Let Γ be a
+generalized quadrangle with a subquadrangle Γ′ . A relative m–cover of Γ is a
+set S of external lines with respect to Γ′ such that each point of Γ \ Γ′ lies on m
+members of S. Bamberg and Lee showed that a relative m–cover of a generalized
+quadrangle of order (q 2 , q) with respect to a subquadrangle of order (q, q) must
+be a hemisystem. In particular, they were able to prove an analogue of Segre’s
+result [13], [8, Section 19.3]. See also [7]. Indeed they showed that a nontrivial
+relative m–cover of H(3, q 2 ), with respect to a symplectic subgeometry W(3, q)
+is a relative hemisystem, forcing q to be even [1, Theorem 1.1, Corollary 1.2].
+An m–ovoid of a finite polar space P is a set of points which meets every
+generator of P in precisely m points [2].
+Dual of the generalized quadrangles H(3, q 2 ) and W(3, q) are the elliptic
+quadric Q− (5, q) and the parabolic quadric Q(4, q), respectively. A relative m–
+2
+
+cover of H(3, q 2 ) corresponds then to a set of points R of Q− (5, q) \ Q(4, q) such
+that each generator of Q− (5, q) not on Q(4, q) meets R in m points. In this
+way, the dual of a relative m–cover of H(3, q 2 ) can be considered an “affine”
+m–ovoid of Q− (5, q).
+In this paper we introduce the concept of relative m–ovoid of Q− (2n +
+1, q) with respect to a parabolic section Q := Q(2n, q) ⊂ Q− (2n + 1, q) as a
+generalization of the dual of a relative m–cover of H(3, q 2 ). A relative m–ovoid
+of Q− (2n + 1, q) (with respect to Q) is a subset R of points of Q− (2n + 1, q) \ Q
+such that every generator of Q− (2n + 1, q) not contained in Q meets R in
+precisely m points. A relative m–ovoid having the same size as its complement
+(in Q− (2n + 1, q) \ Q) is called a relative hemisystem.
+The paper is organized as follows. In Section 2 we show that a nontrivial
+relative m–ovoid of Q− (2n + 1, q) is necessarily a relative hemisystem, forcing
+q to be even. This generalizes the main result of [1]. In Section 3 we construct
+an infinite family of relative hemisystems of Q− (4n + 1, q), n ≥ 2, admitting
+PSp(2n, q 2 ) as an automorphism group. In Section 4 we show that a relative
+hemisystem of Q− (2n + 1, q) gives rise to non–classical (q n − 1)/(q − 1)–ovoids
+of the symplectic polar space W(2n + 1, q), generalizing [6, Proposition 3.1,
+Corollary 3.2] and, assuming q = 2 and n ≥ 3, to a strongly regular graph with
+parameters v = 2n−1 (2n − 1), k = (2n−2 − 1)(2n + 1), λ = 2(2n−1 + 1)(2n−3 − 1),
+µ = 2n−1 (2n−2 − 1).
+Throughout the paper we will use the term n–space to refer to an n–
+dimensional projective space.
+
+2
+
+Relative m–ovoids of Q−(2n + 1, q)
+
+Let PG(2n + 1, q) be the projective space over the finite field GF(q) and let
+Q− (2n + 1, q) be an elliptic quadric of PG(2n + 1, q). Let Q = Q(2n, q) be
+a parabolic quadric embedded in Q− (2n + 1, q). Let ⊥ denote the polarity of
+PG(2n+ 1, q) induced by Q− (2n+ 1, q). A generator of Q− (2n+ 1, q) is a totally
+singular (n − 1)–space. A generator of Q− (2n + 1, q) either is contained in Q or
+3
+
+meets Q in an (n − 2)–space. Let B denote the set of generators of Q− (2n + 1, q)
+Q
+not contained in Q. Then |B| = q(q n − 1) ni=2 (q i + 1).
+Definition 2.1. A relative m–ovoid of Q− (2n + 1, q) (with respect to Q) is a
+
+subset R of points of Q− (2n+1, q)\Q such that every generator of Q− (2n+1, q)
+not contained in Q meets R in m points.
+A relative m–ovoid is said to be nontrivial or proper if m 6= 0 or m 6= q n−1 . A
+relative m–ovoid having the same size as its complement (in Q− (2n + 1, q) \ Q)
+is called a relative hemisystem.
+Lemma 2.2. A relative m–ovoid R of Q− (2n + 1, q) has size mq(q n − 1).
+Proof. We count in two ways the pairs (P, b), where P ∈ R, b ∈ B and P ∈ b:
+|R|
+
+n
+Y
+
+(q i + 1) = mq(q n − 1)
+
+n
+Y
+
+(q i + 1)
+
+i=2
+
+i=2
+
+and hence |R| = mq(q n − 1).
+Lemma 2.3. Let Q′ be a parabolic quadric Q(2n, q) embedded in Q− (2n + 1, q)
+and let P be a point of Q− (2n + 1, q).
+a) If Q ∩ Q′ is an elliptic quadric Q− (2n − 1, q), then |R ∩ Q′ | = m(q n + 1).
+b) If Q ∩ Q′ is a hyperbolic quadric Q+ (2n − 1, q), then |R ∩ Q′ | = m(q n − 1).
+c) If Q ∩ Q′ is a cone, then |R ∩ Q′ | = mq n .
+d) If P ∈ R, then |R ∩ P ⊥ | = m(q n + 1) − q n .
+e) If P ∈
+/ Q ∪ R, then |R ∩ P ⊥ | = m(q n + 1).
+f ) If P ∈ Q, then |R ∩ P ⊥ | = m(q n − q).
+Proof. In the first three cases, we count in two ways the pairs (P, b), where
+P ∈ R ∩ Q′ , b ∈ B is a generator of Q′ and P ∈ b:
+a)
+|R ∩ Q′ |
+
+n−1
+Y
+
+(q i + 1) = m
+
+n
+Y
+
+(q i + 1)
+
+i=1
+
+i=1
+
+4
+
+and hence |R ∩ Q′ | = m(q n + 1).
+b)
+′
+
+|R ∩ Q |
+
+n−1
+Y
+
+i
+
+(q + 1) = m
+
+n
+Y
+
+n−1
+Y
+
+i
+
+(q + 1)
+
+(q + 1) − 2
+
+i=1
+
+i=1
+
+i=1
+
+and hence |R ∩ Q′ | = m(q n − 1).
+
+!
+
+i
+
+c)
+|R ∩ Q′ |
+
+n−1
+Y
+
+(q i + 1) = m
+
+n
+Y
+
+(q i + 1) −
+
+!
+
+(q i + 1)
+
+i=1
+
+i=1
+
+i=1
+
+and hence |R ∩ Q′ | = mq n .
+
+n−1
+Y
+
+d) We count in two ways the pairs (T, b), where T ∈ R ∩ (P ⊥ \ {P }), b ∈ B,
+P ∈ b and T ∈ b:
+|R ∩ (P ⊥ \ {P })|
+
+n−1
+Y
+
+(q i + 1) = (m − 1)
+
+n
+Y
+
+(q i + 1)
+
+i=2
+
+i=2
+
+and hence |R ∩ P ⊥ | = m(q n + 1) − q n .
+In the remaining two cases, we count in two ways the pairs (T, b), where
+T ∈ R ∩ P ⊥ , b ∈ B, P ∈ b and T ∈ b:
+e)
+|R ∩ P ⊥ |
+
+n−1
+Y
+
+(q i + 1) = m
+
+(q i + 1)
+
+i=2
+
+i=2
+
+n
+
+⊥
+
+n
+Y
+
+and hence |R ∩ P | = m(q + 1).
+f)
+⊥
+
+|R ∩ P |
+
+n−1
+Y
+
+n
+Y
+
+i
+
+(q + 1) = m
+
+i=2
+
+i=2
+
+and hence |R ∩ P ⊥ | = m(q n − q).
+
+i
+
+(q + 1) −
+
+n−1
+Y
+
+i
+
+!
+
+(q + 1)
+
+i=1
+
+Theorem 2.4. Let R be a proper relative m–ovoid of Q− (2n + 1, q). Then q is
+even and R is a relative hemisystem.
+Proof. Let Q− (2n − 1, q) be an elliptic quadric contained in Q. Let F be the
+pencil of quadrics embedded in Q− (2n+1, q) having as base locus Q− (2n−1, q).
+Then F contains, apart from Q, q − 2 parabolic quadrics and two cones. Let
+P1 , P2 be the vertices of the two cones. We distinguish three cases according as
+
+5
+
+P1 , P2 ∈ R, P1 , P2 6∈ R, P1 ∈ R, P2 6∈ R, respectively. If the first case occurs
+then, from Lemma 2.3 a), d), we have
+(q − 2)m(q n + 1) + 2m(q n + 1) − 2q n = mq(q n − 1)
+and hence m = q n−1 . If the second case occurs then, from Lemma 2.3 a), e),
+we have
+(q − 2)m(q n + 1) + 2m(q n + 1) = mq(q n − 1)
+and hence m = 0. If the third case occurs then, from Lemma 2.3 a), d), e), we
+have
+(q − 2)m(q n + 1) + 2m(q n + 1) − q n = mq(q n − 1)
+and hence 2m = q n−1 . It follows that q is even and m = q n−1 /2.
+Remark 2.5. Theorem 2.4 does not hold true for hyperbolic quadrics as shown
+in the following example. Let Q− (3, q) ⊂ Q := Q(4, q) ⊂ Q+ (5, q), q even.
+There exists a pencil P of parabolic quadrics having Q− (3, q) as base locus. A
+plane of Q+ (5, q) meets a parabolic quadric of P in a line having necessarily
+a point on Q− (3, q) and hence meets each of the q sets Q(4, q) \ Q− (3, q) in
+q points, i.e., each of them is a “relative q–ovoid” of Q+ (5, q) with respect to
+Q. Of course, gluing together i of such sets, a “relative iq–ovoid” is obtained,
+1 ≤ i ≤ q. Hence there exist “relative m–ovoids” of Q+ (5, q) with respect to Q
+that are not relative hemisystems.
+In view of Theorem 2.4, we will assume for the remaining part of the paper
+that q is even.
+Let G denote the stabilizer of Q− (2n + 1, q) in PGL(2n + 2, q). Let Σ be the
+hyperplane of PG(2n + 1, q) containing Q and let N = Σ⊥ . Note that N is the
+nucleus of Q. Let τ be the involution of G fixing Σ pointwise and N linewise.
+Corollary 2.6. If R is a relative hemisystem of Q− (2n + 1, q), then |R ∩ Rτ | =
+0.
+Proof. With the same notation introduced in the proof of Theorem 2.4 we only
+observe that the line P1 P2 contains N .
+6
+
+Remark 2.7. Note that Theorem 2.4 and Corollary 2.6 generalize [1, Theorem
+1.1 (a), (b)] when the generalized quadrangle is classical.
+
+3
+
+Relative hemisystems of Q− (4n + 1, q)
+
+In this Section we construct a relative hemisystem of Q− (4n + 1, q) admitting
+the group PSp(2n, q 2 ) as an automorphism group.
+Let V be a 2n–dimensional vector space over GF(q 2 ) and let k be an alternating form with associated polar space W(2n − 1, q 2). The vector space V can
+be considered as a 4n–dimensional vector space V ′ over GF(q) via the inclusion
+GF(q) ⊂ GF(q 2 ). Composition of k with the trace map T : z ∈ GF(q 2 ) 7→
+z + z q ∈ GF(q) provides a new alternating form k ′ on V ′ and so we obtain a
+new polar space W(4n−1, q). Now each point in PG(2n−1, q 2) corresponds to a
+1–dimensional vector space in V , which in turn corresponds to a 2–dimensional
+vector space in V ′ , that is a 1–dimensional projective space of PG(4n − 1, q).
+Extending this map from points of PG(2n−1, q 2 ) to subspaces of PG(2n−1, q 2 ),
+we obtain an injective map from subspaces of PG(2n−1, q 2) to certain subspaces
+of PG(4n − 1, q):
+φ : PG(2n − 1, q 2 ) → PG(4n − 1, q).
+The map φ is called the GF(q)–linear representation of PG(2n − 1, q 2 ).
+A line spread of a polar space P is a collection S of mutually disjoint lines
+of P such that each point of P is contained in an element of S. The set D =
+{φ(P ) | P ∈ W(2n − 1, q 2 )} is an example of line spread of W(4n − 1, q). The
+incidence structure whose points are the elements of D and whose lines are the
+generators of W(4n − 1, q) spanned by two distinct elements of D, is isomorphic
+to W(2n−1, q 2 ). Denote by ρ the symplectic polarity of PG(2n−1, q 2 ) associated
+with W(2n − 1, q 2) and by ρ′ the symplectic polarity of PG(4n − 1, q) associated
+with W(4n − 1, q)
+Since q is even, the symplectic polar space W(4n − 1, q) is isomorphic to the
+parabolic quadric Q = Q(4n, q). This isomorphism can be realized by projection
+7
+
+of Q from its nucleus N onto a hyperplane not containing N [14]. Denote by
+µ the bijection between W(4n − 1, q) and Q. Thus, µ(D) is a line spread of Q
+admitting PSp(2n, q 2 ) as an automorphism group.
+Let Σ be the ambient projective space of Q and consider Σ as a hyperplane
+of a PG(4n + 1, q). Let Q− (4n + 1, q) be an elliptic quadric of PG(4n + 1, q)
+such that Q− (4n + 1, q) ∩ Σ = Q. In this way, if G denotes the stabilizer of
+Q− (4n + 1, q) in PGL(4n + 2, q), by Witt’s theorem, we can say that there exists
+a subgroup K of G, isomorphic to PSp(2n, q 2 ), that stabilizes the line spread
+µ(D) of Q.
+Let ⊥ denote the orthogonal polarity of PG(4n+1, q) associated with Q− (4n+
+1, q). Then N = Σ⊥ . Let τ be the involution of G fixing Σ pointwise and N
+linewise. We are interested in the action of K on points of Q− (4n + 1, q) \ Q.
+Proposition 3.1. The group K has two orbits O1 , O2 of the same size on points
+of Q− (4n + 1, q) \ Q. Moreover, O1τ = O2 .
+Proof. Let P1 ∈ Q− (4n + 1, q) \ Q, then P1⊥ meets Q in an elliptic quadric
+Q− (4n − 1, q). An easy counting argument shows that Q− (4n − 1, q) contains
+exactly |Q− (2n−1, q 2 )| lines of µ(D). If E is an elliptic quadric of PG(2n−1, q 2 )
+inducing the polarity ρ, then φ(E) defines a set consisting of |E| lines of D that
+are contained in an elliptic quadric E ′ of PG(4n − 1, q) that in turn induces the
+polarity ρ′ . Note that µ(E ′ ) is an elliptic quadric Q− (4n − 1, q) contained in
+Q. Moreover, the lines of µ(D) contained in µ(E ′ ) span a PG(4n − 1, q). On
+the other hand the number of elliptic quadrics of PG(2n − 1, q 2 ) inducing the
+polarity ρ equals the number of elliptic quadrics of PG(4n − 1, q) contained in
+Q, indeed
+|PSp(2n, q 2 ) : PGO− (2n, q 2 )| = |PSp(4n, q) : PGO− (4n, q)| =
+
+q 2n (q 2n − 1)
+.
+2
+
+It follows that there exists a one-to-one correspondence between the elliptic
+quadrics of PG(2n − 1, q 2 ) inducing the polarity ρ and the elliptic quadrics of
+PG(4n − 1, q) contained in Q. Since PGO− (2n, q 2 ) is maximal in K [9], we have
+that the stabilizer of P1 in K is isomorphic to PGO− (2n, q 2 ) and hence from
+the Orbit–Stabilizer theorem |P1K | = q 2n (q 2n − 1)/2.
+8
+
+Let ℓ be the line joining P1 and N and let ℓ∩Q− (4n+1, q) = {P1 , P2 }. Since
+K fixes N , if there was an element α ∈ K such that P1α = P2 , then α would fix
+ℓ and hence α would lie in the stabilizer of ℓ in K. On the other hand, since
+P1⊥ ∩ Σ = ℓ⊥ , the stabilizer of ℓ in K coincides with the stabilizer of P1 in K,
+which acts identically on ℓ. It follows that P2 ∈
+/ P1K . In particular K has two
+orbits O1 and O2 on points of Q− (4n + 1, q) \ Q, both of size q 2n (q 2n − 1)/2, and
+if ℓ is a secant line to Q− (4n−1, q) containing N , then |ℓ∩O1 | = |ℓ∩O2 | = 1.
+From now on we assume that n ≥ 2. We are now interested in determining
+the orbits of the group K on the set L consisting of lines of Q− (4n + 1, q) not
+contained in Q.
+Proposition 3.2. The group K has three orbits on lines of L.
+Proof. With the same notation introduced in Proposition 3.1, let P1 ∈ O1 and
+let P2 = P1τ . Through P1 there pass |Q− (4n − 1, q)| lines of L and, as already
+observed, Γ = P1⊥ ∩ Σ meets Q− (4n + 1, q) in a Q− (4n − 1, q) that corresponds
+to an elliptic quadric Q− (2n − 1, q 2 ) inducing the polarity ρ. Note that N 6∈ Γ.
+Hence Q− (4n − 1, q) contains |Q− (2n − 1, q 2 )| lines of µ(D). Let X denote the
+set of points covered by the lines of µ(D) that are contained in Q− (4n − 1, q).
+Let ℓ be a line of Q− (4n + 1, q) passing through P1 and meeting Q at the
+point P . Let ℓP be the unique line of µ(D) through P and let ℓ′ = P2 P . The
+plane π = hℓ, ℓP i is either contained in Q− (4n+1, q) or shares with Q− (4n+1, q)
+the 2q + 1 points of ℓ ∪ ℓP . Let π ′ = hℓP , P2 i
+If P ∈ X, then π is contained in Q− (4n + 1, q) and the solid hπ, P2 i meets
+Q− (4n + 1, q) in the union of the two planes, π and π ′ . Let L = φ−1 (µ−1 (ℓP )).
+Then L ∈ Q− (2n − 1, q 2 ). If r is a secant line to Q− (2n − 1, q 2 ) through L,
+then µ(φ(r)) is a set of q 2 + 1 lines of µ(D) partitioning the point set of a
+Q(4, q) contained in Q. In particular ℓP ∈ µ(φ(r)) and Q(4, q) meets Q− (4n −
+1, q) in a hyperbolic quadric Q+ (3, q). Indeed, since a line of µ(D) is either
+contained in Q− (4n − 1, q) or it is tangent to it and Q(4, q) contains q 2 + 1
+lines of µ(D), it follows that |Q(4, q) ∩ Q− (4n − 1, q)| = q 2 − 1 + 2(q + 1) =
+(q + 1)2 . Let E = Q− (4n − 5, q) be the elliptic quadric hQ+ (3, q)i⊥|Γ and
+9
+
+let Q+ (5, q) = hEi⊥ ∩ Q− (4n + 1, q). By construction π and π ′ are planes
+of Q+ (5, q) and Q(4, q) ⊂ Q+ (5, q). The stabilizer of Q(4, q) in K certainly
+contains a group H ≃ PSp(2, q 2 ) × 1 ≤ PSp(2, q 2 ) × PSp(2n − 2, q 2 ) acting in
+its natural representation on the q 2 + 1 lines of µ(D) contained in Q(4, q). Since
+N ∈ hQ(4, q)i, we have that hQ(4, q)i⊥ is contained in Σ. Also, since H fixes
+hQ(4, q)i⊥ pointwise, it follows that H stabilizes Q+ (5, q). Under the Klein map,
+the action of H on points of Q+ (5, q) corresponds to the action of the stabilizer
+of an elliptic quadric Q− (3, q) in PGL(4, q) on lines of PG(3, q). Then H has
+two orbits of size q 2 (q 2 + 1)/2 on points of Q+ (5, q) \ Q(4, q) corresponding to
+lines of PG(3, q) that are secant or external to Q− (3, q), respectively. Since π
+and π ′ share a line, they belong to different systems of generators of Q+ (5, q).
+We may assume, that π is a Latin plane and π ′ is a Greek plane. Hence the
+q 2 points of π \ Q(4, q) (resp. π ′ \ Q(4, q)) correspond to q 2 secant lines (resp.
+external lines) to Q− (3, q) and therefore they lie in the same H–orbit. Since
+H ≤ K, the line ℓ contains q points of O1 . Analogously, the line ℓ′ contains q
+points of O2 .
+If P 6∈ X, then π shares with Q− (4n + 1, q) the 2q + 1 points of ℓ ∪ ℓP .
+Let L = φ−1 (µ−1 (ℓP )). Then L 6∈ Q− (2n − 1, q 2 ). If r is an external line to
+Q− (2n−1, q 2) through L, then µ(φ(r)) is a set of q 2 +1 lines of µ(D) partitioning
+the point set of a Q(4, q) contained in Q. In particular ℓP ∈ µ(φ(r)) and Q(4, q)
+meets Q− (4n−1, q) in an elliptic quadric Q− (3, q). Indeed, since a line of µ(D) is
+either contained in Q− (4n− 1, q) or it is tangent to it and Q(4, q) contains q 2 + 1
+lines of µ(D), it follows that |Q(4, q)∩Q− (4n−1, q)| = q 2 +1. Let H = Q+ (4n−
+5, q) be the quadric hQ− (3, q)i⊥|Γ and let Q− (5, q) = hHi⊥ ∩ Q− (4n + 1, q).
+By construction ℓ and ℓ′ are lines of Q− (5, q) and Q(4, q) ⊂ Q− (5, q). The
+stabilizer of Q(4, q) in K certainly contains a group H ≃ PSp(2, q 2 ) × 1 ≤
+PSp(2, q 2 ) × PSp(2n − 2, q 2 ) acting in its natural representation on the q 2 + 1
+lines of µ(D) contained in Q(4, q). Since N ∈ hQ(4, q)i, we have that hQ(4, q)i⊥
+is contained in Σ. Also, since H fixes hQ(4, q)i⊥ pointwise, it follows that
+H stabilizes Q− (5, q). Under the Klein map, the action of H on points of
+Q− (5, q) corresponds to the action of the stabilizer of an elliptic quadric Q− (3, q)
+10
+
+contained in a symplectic polar space W(3, q) embedded in a Hermitian surface
+H(3, q 2 ) in PGU(4, q 2 ) on lines of H(3, q 2 ). From [12], H has two orbits, R1
+and R2 , of size q 2 (q 2 − 1)/2 on points of Q− (5, q) \ Q(4, q) and each of them
+is a relative hemisystem of Q− (5, q) with respect to Q(4, q). In particular, we
+may assume that Pi ∈ Ri , i = 1, 2 and, since H ≤ K, we have that Ri ⊂ Oi ,
+i = 1, 2. Also, from [12], the group H acts transitively on lines of Q− (5, q) that
+are not contained in Q(4, q). Therefore ℓ and ℓ′ lie in the same H–orbit and
+both contain q/2 points of O1 and q/2 points of O2 .
+Let Li be the set of lines of L containing q points of Oi , i = 1, 2 and L3 be
+the set of lines of L containing q/2 points of O1 and O2 . Through the point P1
+(resp. P2 ), there pass (q 2n−2 − 1)(q 2n + 1)/(q − 1) lines of L1 (resp. L2 ) and
+q 2n−2 (q 2n + 1) lines of L3 . From Proposition 3.1, the stabilizer of P1 (resp. P2 )
+in K is a group J isomorphic to PGO− (2n, q 2 ). The group J has two orbits
+on points of Q− (4n − 1, q), namely X and its complement. Therefore J (and
+hence K) permutes in a single orbit the lines of Li passing through P1 (resp.
+P2 ), i = 1, 2, 3. Hence, if ℓi ∈ Li , we have that
+|ℓK
+i | =
+
+q 2n−1 (q 2n−2 − 1)(q 4n − 1)
+q 2n (q 2n − 1)(q 2n−2 − 1)(q 2n + 1)
+=
+, i = 1, 2,
+2q(q − 1)
+2(q − 1)
+
+whereas, if ℓ3 ∈ L3 , we have that
+|ℓK
+3 |=
+
+2q 2n (q 2n − 1)q 2n−2 (q 2n + 1)
+= q 4n−3 (q 4n − 1).
+2q
+
+On the other hand,
+3
+X
+i=1
+
+|ℓK
+i | = |L| =
+
+q 2n−1 (q 2n−1 − 1)(q 4n − 1)
+q−1
+
+and hence Li = ℓK
+i is an orbit under the action of K, i = 1, 2, 3.
+We are ready to prove the main result of this Section.
+Theorem 3.3. Oi is a relative hemisystem of Q− (4n + 1, q), i = 1, 2.
+Proof. Let g be a generator of Q− (4n+1, q) not contained in Q and let g ′ be the
+(2n−2)–space obtained by intersecting g with Q. Let P be a point of g\g ′ and let
+11
+
+Q− (4n − 1, q) = P ⊥ ∩ Q. Then g ′ is a generator of Q− (4n − 1, q) and, as already
+observed, Q− (4n − 1, q) contains |Q− (2n − 1, q 2 )| lines of µ(D). Let X denote
+the set of points covered by the lines of µ(D) that are contained in Q− (4n−1, q).
+From [11, Theorem 1.1, Table 1], the set X is a (q 2n−2 − 1)/(q − 1)–ovoid of
+Q− (4n−1, q), i.e., every generator of Q− (4n−1, q) meets X in (q 2n−2 −1)/(q−1)
+points. If P ∈ O1 , then g contains (q 2n−2 −1)/(q−1) lines of L1 passing through
+P and q 2n−2 lines of L3 passing through P . It follows that g contains
+
+(q − 1)(q 2n−2 − 1)  q
+q 2n−1
++
+− 1 q 2n−2 + 1 =
+q−1
+2
+2
+
+points of O1 and
+
+q 2n−2
+q 2n−1
+q
+=
+2
+2
+points of O2 . Analogously, if P ∈ O2 .
+Remark 3.4. The relative hemisystems of Q− (4n + 1, q) constructed in Theorem 3.3 admit PSp(2n, q 2 ) as an automorphism group.
+Remark 3.5. With the aid of Magma [3] we checked that Q− (7, 2) has no
+relative hemisystems.
+
+4
+
+Applications
+
+In this section we show that associated to a relative hemisystem of Q− (2n+1, q),
+ n 
+−1
+n ≥ 2, is a qq−1
+–ovoid of W(2n + 1, q). Also, we provide a construction of a
+strongly regular graph with parameters v = 2n−1 (2n −1), k = (2n−2 −1)(2n +1),
+
+λ = 2(2n−1 + 1)(2n−3 − 1), µ = 2n−1 (2n−2 − 1) from a relative hemisystem of
+Q− (2n + 1, 2), n ≥ 3. Note that, when n is even, this graph has the same
+parameters as the strongly regular graph constructed in [10], by considering as
+vertices the elliptic sections of a parabolic quadric of PG(n, 4).
+
+4.1
+
+ n
+
+q −1
+q−1
+
+
+
+–ovoids of W(2n + 1, q), q even
+
+In W(2n + 1, q), q even, the classical example of
+
+ n
+
+q −1
+q−1
+
+
+–ovoid is an elliptic
+
+quadric Q− (2n + 1, q) polarizing to the symplectic polarity of W(2n + 1, q).
+12
+
+Our examples of
+
+ n
+
+q −1
+q−1
+
+
+–ovoids are examples of quasi–quadrics in the sense
+
+that they have the same size and the same intersection numbers with respect to
+hyperplanes of a non–degenerate quadric of PG(2n + 1, q).
+Let Q− (2n + 1, q), n ≥ 2, be an elliptic quadric of PG(2n + 1, q), let Q =
+
+Q(2n, q) be a parabolic quadric embedded in Q− (2n+1, q) and let R be a relative
+hemisystem of Q− (2n + 1, q) with respect to Q. Since q is even, the polarity
+induced by Q− (2n + 1, q) gives rise to a symplectic polar space W(2n + 1, q). If
+δ is a non–zero element of GF(q) such that X 2 + X + δ = 0 is irreducible over
+GF(q), then we may assume that Q− (2n + 1, q) is given by
+2
+2
+X1 X2n+2 + X2 X2n+1 + . . . + Xn Xn+3 + Xn+1
++ Xn+1 Xn+2 + δXn+2
+= 0,
+
+whereas Q is given by
+2
+X1 X2n+2 + X2 X2n+1 + . . . + Xn Xn+3 + Xn+1
+= 0.
+
+Let Q+ (2n + 1, q) be the hyperbolic quadric given by
+2
+X1 X2n+2 + X2 X2n+1 + . . . + Xn Xn+3 + Xn+1
++ Xn+1 Xn+2 = 0.
+
+Then the quadrics Q− (2n + 1, q) and Q+ (2n + 1, q) share Q(2n, q) and generate
+a pencil P comprising q/2 elliptic quadrics, q/2 hyperbolic quadrics and a cone
+C having as basis the parabolic quadric Q(2n, q) and as vertex its nucleus N .
+Since q is even, an orthogonal polarity gives rise to a symplectic polarity. In
+particular, the orthogonal polarities induced by the non–degenerate quadrics of
+P in PG(2n+1, q) all polarize to the same symplectic polarity ⊥ of PG(2n+1, q)
+which defines the symplectic polar space W(2n + 1, q).
+−
+τ
+Each elliptic quadric Q−
+i of P is partitioned as follows: Qi = Ri ∪ Ri ∪
+
+Q, i = 1 . . . q/2, where with Ri and Rτi we have denoted the points on Q−
+i
+corresponding to R and its complement in Q−
+i \ Q, respectively.
+−
+Let Q−
+i and Qj be two elliptic quadrics of P. Let A be one of the two subsets
+−
+c
+Ri and Rci on Q−
+i and let B be one of the two subsets Rj and Rj on Qj , i 6= j.
+
+We show that X = A ∪ B ∪ Q is a (q n − 1)/(q − 1)–ovoid of W(2n + 1, q). Let
+π be a totally isotropic n–space of W(2n + 1, q). Three possibilities occur:
+13
+
+1. π meets Q in an (n − 1)–space and π is contained in N ⊥ . There are
+Qn
+i
+i=1 (q + 1) such n–spaces and none of these meets X furtherly.
+2. π meets Q in an (n − 1)–space and π is not contained in N ⊥ . Then π
+will be contained in a hyperbolic quadric of P and π does not meet X
+furtherly.
+3. π meets Q in an (n − 2)–space σ. Then π ∩ Q−
+i is an (n − 1)–space σi and
+π ∩ Q−
+j is an (n − 1)–space σj , i 6= j. In this case σi ∩ σj = σ. Since A
+and B are relative hemisystems of Qi and Qj , respectively, we have that
+σi meets A in q n−1 /2 points and σj meets B in q n−1 /2 points. Then, π
+meets X in (q n − 1)/(q − 1) points.
+We have proved the following proposition.
+Proposition 4.1. A relative hemisystem of Q− (2n + 1, q) gives rise to 2q/2
+non–classical (q n − 1)/(q − 1)–ovoids of W(2n + 1, q).
+Corollary 4.2. The set X is an elliptic quasi–quadric.
+Proof. The set X has the same size of an elliptic quadric Q− (2n + 1, q) of
+PG(2n + 1, q) and from [2, Theorem 11] is a two–character set with intersection
+numbers h1 = (q n − 1)(q n + 1)/(q − 1) and h2 = (q n − 1)(q n + 1)/(q − 1)− q n .
+The above construction of non-classical (q n −1)/(q−1)-ovoids of W(2n+1, q)
+−
+could be realized by taking on the two elliptic quadrics Q−
+i and Qj two subsets
+
+A and B corresponding to two non–isomorphic relative hemisystems.
+
+4.2
+
+A strongly regular graph
+
+Let R be a relative hemisystem of Q− (2n + 1, 2), n ≥ 3. Here ⊥ denotes the
+orthogonal polarity of PG(2n + 1, 2) induced by Q− (2n + 1, 2). Let G be the
+graph having as vertices the points of R with two vertices x, y being adjacent
+if xy is a line of Q− (2n + 1, 2).
+Proposition 4.3. The graph G is strongly regular with parameters v = 2n−1 (2n −
+1), k = (2n−2 − 1)(2n + 1), λ = 2(2n−1 + 1)(2n−3 − 1), µ = 2n−1 (2n−2 − 1).
+14
+
+Proof. The number of vertices is v = 2n−1 (2n − 1) and from Lemma 2.3 d) we
+have that k = (2n−2 − 1)(2n + 1). Let x, y ∈ R such that x is not adjacent to
+y. Then y ∈ (xτ )⊥ \ {xτ }. We have that µ = |x⊥ ∩ y ⊥ ∩ R| and x⊥ ∩ y ⊥ is
+an elliptic quadric Q− (2n − 1, 2) meeting Q in the cone P Q− (2n − 3, 2), where
+P = xτ y ∩Q. There are three hyperplanes through x⊥ ∩y ⊥ , namely, x⊥ , y ⊥ and
+T ⊥ , where T = Σ ∩ xy and Σ = hQi. Then T ⊥ meets Q in a cone P Q(2n − 2, 2)
+containing P Q− (2n − 3, 2). Hence, from Lemma 2.3 c), d), |T ⊥ ∩ R| = 22n−2
+and |x⊥ ∩ R| = |y ⊥ ∩ R| = 2n−2 (2n + 1) − 2n . It follows that
+µ + 2(2n−2 (2n + 1) − 2n − µ) + 22n−2 − µ = 2n−1 (2n − 1)
+and hence µ = 2n−1 (2n−2 − 1). Let x, y ∈ R such that x is adjacent to y. Then
+y ∈ x⊥ ∩ R \ {x}. We have that λ = |x⊥ ∩ y ⊥ ∩ R \ {x, y}| and x⊥ ∩ y ⊥ is
+a cone ℓQ− (2n − 3, 2), where ℓ = xy, meeting Q in the cone T Q− (2n − 3, 2),
+with T = ℓ ∩ Q. There are three hyperplanes through x⊥ ∩ y ⊥ , namely, x⊥ ,
+y ⊥ and T ⊥ . Hence, from Lemma 2.3 d), f ), |T ⊥ ∩ R| = 2n−1 (2n−1 − 1) and
+|x⊥ ∩ R| = |y ⊥ ∩ R| = 2n−2 (2n + 1) − 2n . It follows that
+λ + 2 + 2(2n−2 (2n + 1) − 2n − λ − 2) + (2n−1 (2n−1 − 1) − λ − 2) = 2n−1 (2n − 1)
+and hence λ = 22n−3 − 2n + 2n−2 − 2 = 2(2n−1 + 1)(2n−3 − 1).
+Remark 4.4. The graph G arising from the relative hemisystem of Q− (9, 2)
+constructed in Theorem 3.3 has the same parameters of the graph constructed
+in [10] by considering the elliptic sections of a parabolic quadric of PG(4, 4).
+With the aid of Magma [3] we checked that the two graphs have the same
+automorphism group isomorphic to 2 · PSp(4, 4). Hence it is plausible that the
+two graphs are isomorphic.
+
+References
+[1] J. Bamberg, M. Lee, A relative m–cover of a Hermitian surface is a relative
+hemisystem, arXiv 1608.03055v1.
+
+15
+
+[2] J. Bamberg, S. Kelly, M. Law, T. Penttila, Tight sets and m–ovoids of
+finite polar spaces, J. Combin. Theory Ser. A 114 (7) (2007), 1293-1314.
+[3] J. Cannon, C. Playoust, An introduction to MAGMA, University of Sidney,
+Sidney, Australia, 1993.
+[4] A. Cossidente, Relative hemisystems on the Hermitian surface, J. Algebraic
+Combin. 38 (2013) 2, 275-284.
+[5] A. Cossidente, A new family of relative hemisystems on the Hermitian
+surface, Des. Codes Cryptogr. 75 (2015) 2, 213-221.
+[6] A. Cossidente, F. Pavese, Intriguing sets of W(5, q), q even, J. Combin.
+Theory Ser. A 127 (2014), 303-313.
+[7] A. Cossidente, T. Penttila, Hemisystems on the Hermitian surface, J. Lond.
+Math. Soc. 72 (2005), 731-741.
+[8] J. W. P. Hirschfeld, Finite Projective Spaces of Three Dimensions, Oxford
+University Press, Oxford, 1991.
+[9] R.H. Dye, On the maximality of the orthogonal groups in the symplectic
+groups in characteristic two, Math. Z. 172 (1980) 3, 203-212.
+[10] X. Hubaut, R. Metz, A class of strongly regular graphs related to orthogonal
+groups, Combinatorics 1981 (Rome, 1981), 469-472, Ann. Discrete Math.,
+18, North-Holland, Amsterdam-New York, 1983.
+[11] S. Kelly, Constructions of intriguing sets of polar spaces from field reduction
+and derivation, Des. Codes Cryptogr. 43 (2007) 1, 1-8.
+[12] T. Penttila, J. Williford, New families of Q–polynomial association schemes,
+J. Combin. Theory Ser. A 118 (2011), 502-509.
+[13] B. Segre, Forme e geometrie Hermitiane con particolare riguardo al caso
+finito, Ann. Mat. Pura Appl. 70 (1965), 1-201.
+[14] J.A. Todd, As it might have been, Bull. London Math. Soc. 2 (1970) 4, 1-4.
+
+16
+
+

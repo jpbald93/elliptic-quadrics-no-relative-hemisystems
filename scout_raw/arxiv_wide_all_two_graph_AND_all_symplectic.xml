@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/35UEsiNhOD3k4w49+d+o9Ehe84U</id>
+  <title>arXiv Query: search_query=all:"two-graph" AND all:symplectic&amp;id_list=&amp;start=0&amp;max_results=150</title>
+  <updated>2026-12-29T18:31:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22two-graph%22+AND+all:symplectic&amp;start=0&amp;max_results=150&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>150</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01241v2</id>
+    <title>Representability of Graphical Symplectic Matroids</title>
+    <updated>2026-11-06T06:20:42Z</updated>
+    <link href="https://arxiv.org/abs/2611.01241v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01241v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chow associated with every finite multigraph $G$ a symplectic matroid $\GraphS{G}$ on the signed edge set $E\sqcup E^{*}$, whose restrictions to transversals are frame matroids of signed graphs, and Sarvepalli asked which of these matroids are representable. For a connected graph containing a cycle, we show that every isotropic representation of $S(G)$ admits an incidence-flow normal form. The remaining representation conditions are expressed through its admissible minors. Consequently, if $\GraphS{G}$ is $\F$-representable, then the bridgeless part of $G$ has a nowhere-zero $(\F,+)$-flow. In characteristic other than two, $\GraphS{G}$ is representable if and only if every non-loop edge on a cycle has a parallel mate. In characteristic two, we characterize the loopless graphs without two vertex-disjoint cycles by the existence of a nowhere-zero $(\F,+)$-flow, and we show that rigidly linked short cycles, and hence subdivisions of the prism, are obstructions. For $3$-connected simple graphs this gives a complete answer: $\GraphS{G}$ is $\F$-representable if and only if $\F$ has characteristic two, $G$ has no two vertex-disjoint cycles, and either $|\F|&gt;2$ or $G\cong K_5$. In particular, the matroid of the Petersen graph is representable over no field. Finally, the admissible corank--nullity polynomial of an arbitrary symplectic matroid is intrinsic and satisfies a three-term contraction identity. For graphical symplectic matroids, this becomes a deletion-contraction recursion that closes up once marked vertices are allowed, and polynomials built from enveloping matroids agree with it exactly for sheltering envelopes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-31T20:09:09Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sayantan Ganguly</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.07798v1</id>
+    <title>Square pegs between two graphs</title>
+    <updated>2024-07-10T16:15:47Z</updated>
+    <link href="https://arxiv.org/abs/2407.07798v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.07798v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that there always exists an inscribed square in a Jordan curve given as the union of two graphs of functions of Lipschitz constant less than $1 + \sqrt{2}$. We are motivated by Tao's result that there exists such a square in the case of Lipschitz constant less than $1$. In the case of Lipschitz constant $1$, we show that the Jordan curve inscribes rectangles of every similarity class. Our approach involves analysing the change in the spectral invariants of the Jordan Floer homology under perturbations of the Jordan curve.</summary>
+    <category term="math.SG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-10T16:15:47Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="math.SG"/>
+    <author>
+      <name>Joshua Evan Greene</name>
+    </author>
+    <author>
+      <name>Andrew Lobb</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1712.05259v1</id>
+    <title>Poisson brackets symmetry from the pentagon-wheel cocycle in the graph complex</title>
+    <updated>2017-12-14T14:52:32Z</updated>
+    <link href="https://arxiv.org/abs/1712.05259v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1712.05259v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kontsevich designed a scheme to generate infinitesimal symmetries $\dot{\mathcal{P}} = \mathcal{Q}(\mathcal{P})$ of Poisson brackets $\mathcal{P}$ on all affine manifolds $M^r$; every such deformation is encoded by oriented graphs on $n+2$ vertices and $2n$ edges. In particular, these symmetries can be obtained by orienting sums of non-oriented graphs $γ$ on $n$ vertices and $2n-2$ edges. The bi-vector flow $\dot{\mathcal{P}} = \text{Or}(γ)(\mathcal{P})$ preserves the space of Poisson structures if $γ$ is a cocycle with respect to the vertex-expanding differential in the graph complex.
+  A class of such cocycles $\boldsymbolγ_{2\ell+1}$ is known to exist: marked by $\ell \in \mathbb{N}$, each of them contains a $(2\ell+1)$-gon wheel with a nonzero coefficient. At $\ell=1$ the tetrahedron $\boldsymbolγ_3$ itself is a cocycle; at $\ell=2$ the Kontsevich--Willwacher pentagon-wheel cocycle $\boldsymbolγ_5$ consists of two graphs. We reconstruct the symmetry $\mathcal{Q}_5(\mathcal{P}) = \text{Or}(\boldsymbolγ_5)(\mathcal{P})$ and verify that $\mathcal{Q}_5$ is a Poisson cocycle indeed: $[\![\mathcal{P},\mathcal{Q}_5(\mathcal{P})]\!]\doteq 0$ via $[\![\mathcal{P},\mathcal{P}]\!]=0$.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-12-14T14:52:32Z</published>
+    <arxiv:comment>Int. workshop "Supersymmetries and quantum symmetries -- SQS'17" (July 31 -- August 5, 2017 at JINR Dubna, Russia), 4+v pages, 2 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>Physics of Particles and Nuclei (2018) Vol. 49, No. 5, 924--928</arxiv:journal_ref>
+    <author>
+      <name>Ricardo Buring</name>
+    </author>
+    <author>
+      <name>Arthemy V. Kiselev</name>
+    </author>
+    <author>
+      <name>Nina J. Rutten</name>
+    </author>
+    <arxiv:doi>10.1134/S1063779618050118</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S1063779618050118" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.00658v2</id>
+    <title>The heptagon-wheel cocycle in the Kontsevich graph complex</title>
+    <updated>2017-11-24T18:51:05Z</updated>
+    <link href="https://arxiv.org/abs/1710.00658v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.00658v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The real vector space of non-oriented graphs is known to carry a differential graded Lie algebra structure. Cocycles in the Kontsevich graph complex, expressed using formal sums of graphs on $n$ vertices and $2n-2$ edges, induce -- under the orientation mapping -- infinitesimal symmetries of classical Poisson structures on arbitrary finite-dimensional affine real manifolds. Willwacher has stated the existence of a nontrivial cocycle that contains the $(2\ell+1)$-wheel graph with a nonzero coefficient at every $\ell\in\mathbb{N}$. We present detailed calculations of the differential of graphs; for the tetrahedron and pentagon-wheel cocycles, consisting at $\ell = 1$ and $\ell = 2$ of one and two graphs respectively, the cocycle condition $d(γ) = 0$ is verified by hand. For the next, heptagon-wheel cocycle (known to exist at $\ell = 3$), we provide an explicit representative: it consists of 46 graphs on 8 vertices and 14 edges.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-02T14:07:06Z</published>
+    <arxiv:comment>Special Issue JNMP 2017 `Local and nonlocal symmetries in Mathematical Physics'; 17 journal-style pages, 54 figures, 3 tables; v2 accepted</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>J. Nonlin. Math. Phys. (2017) Vol.24 Suppl.1, 157--173</arxiv:journal_ref>
+    <author>
+      <name>Ricardo Buring</name>
+    </author>
+    <author>
+      <name>Arthemy Kiselev</name>
+    </author>
+    <author>
+      <name>Nina Rutten</name>
+    </author>
+    <arxiv:doi>10.1080/14029251.2017.1418060</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/14029251.2017.1418060" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01067v2</id>
+    <title>Double Covers of Symplectic Dual Polar Graphs</title>
+    <updated>2015-09-21T14:55:27Z</updated>
+    <link href="https://arxiv.org/abs/1504.01067v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01067v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $Γ=Γ(2n,q)$ be the dual polar graph of type $Sp(2n,q)$. Underlying this graph is a $2n$-dimensional vector space $V$ over a field ${\mathbb F}_q$ of odd order $q$, together with a symplectic (i.e. nondegenerate alternating bilinear) form $B:V\times V\to{\mathbb F}_q$. The vertex set of $Γ$ is the set ${\mathcal V}$ of all $n$-dimensional totally isotropic subspaces of $V$. If $q\equiv1$ mod 4, we obtain from $Γ$ a nontrivial two-graph $Δ=Δ(2n,q)$ on ${\mathcal V}$ invariant under $PSp(2n,q)$. This two-graph corresponds to a double cover $\widehatΓ\toΓ$ on which is naturally defined a $Q$-polynomial $(2n+1)$-class association scheme on $2|{\mathcal V}|$ vertices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-04T22:56:09Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>G. Eric Moorhouse</name>
+    </author>
+    <author>
+      <name>Jason Williford</name>
+    </author>
+  </entry>
+</feed>

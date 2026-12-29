@@ -1,0 +1,8 @@
+revision: r1 (frozen for review round 1)
+frozen_at: 2026-12-29T19:42:25Z
+PAPER.md sha256: 05a43faa3b324ecbcabb2555280c1d006681e21d2cfa39ec6aaf0308984d4faf
+paper.pdf sha256: 14bbb1c107a62d4c2b33d1940237d5607b02dc131c6af0c694e79bc176655aa5
+paper.tex sha256: eb19c7c0e67f77c145352cf9ef97800c9602d225690e698a6d51506ff7e3e16e
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: house format of the author's Draft v4; verification record with battery numbers; review round 1 frozen

@@ -1,0 +1,2240 @@
+VERTEX-TRANSITIVE STRONGLY REGULAR GRAPHS IN THE
+SWITCHING CLASS OF DOUBLY TRANSITIVE TWO-GRAPHS
+
+arXiv:2608.30330v2 [math.CO] 25 Nov 2026
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+Abstract. Let T be a finite two-graph whose full automorphism group G is 2transitive. Up to complementation, we classify the primitive strongly regular graphs
+with associated two-graph T whose full automorphism group is a transitive maximal
+subgroup of G and does not contain the largest perfect subgroup of G. In doing so,
+we obtain a new family of vertex-transitive strongly regular graphs whose associated
+two-graph arises from P ΣL(2, q).
+
+Contents
+1. Introduction
+2. Preliminaries
+2.1. Group actions and 2-transitivity
+2.2. Two-graphs
+2.3. 2-transitive two-graphs
+3. Known graphs and their two-graphs in Table 1
+±
+3.1. Affine polar graphs V O2m
+(2)
+±
+3.2. Graphs N O2m (2) on nonsingular points over F2
+±
+3.3. Graphs N O2m+1
+(4) on nonsingular points of one type
+3.4. Sporadic and exceptional graphs
+3.5. Identifying the associated two-graphs
+4. The coboundary operator
+5. Linear and affine actions on the switching class
+6. Linear type two-graphs and their graphs
+6.1. Parameters of linear type SRGs
+6.2. Transitive subgroups of P ΣL(2, q)
+6.3. Linear type SRGs with a transitive automorphism group
+7. Nonexistence results
+7.1. Parameters of graphs and two-graphs of symplectic type
+7.2. Field extension subgroup H = Sp(2a, 2b ) ⋊ Cb
+7.3. Stabilizer H = Pm of a maximal totally isotropic subspace
+7.4. Stabilizer H = (Sp(m, 2) × Sp(m, 2)) ⋊ C2 of a decomposition
+7.5. Proof of the main nonexistence result
+8. Uniqueness results
+8.1. Uniqueness of affine polar graphs
+8.2. Uniqueness in two-graphs of symplectic type
+8.3. Proof of the main theorem
+Acknowledgments
+AI Declaration
+References
+
+2
+3
+3
+4
+5
+6
+6
+6
+7
+7
+8
+9
+10
+12
+13
+13
+15
+16
+18
+19
+21
+21
+22
+22
+22
+23
+25
+25
+25
+26
+
+2020 Mathematics Subject Classification. 05E30, 20B20.
+Key words and phrases. 2-transitive permutation groups, Regular two-graphs, Strongly regular
+graphs, Vertex-transitive graphs, Seidel switching, Automorphism group, Finite classical groups.
+1
+
+2
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+1. Introduction
+A strongly regular graph with parameters (v, k, λ, µ) is a k-regular graph with v vertices, where any two adjacent vertices have λ common neighbours, and any two nonadjacent vertices have µ common neighbours. A strongly regular graph is said to be
+primitive if both it and its complement are connected, and is imprimitive otherwise; it
+is well-known that the only imprimitive strongly regular graphs are the complete multipartite graphs Kt,t,...,t or their complements. We refer to the monograph of Brouwer
+and Van Maldeghem [4] for more details.
+A two-graph is a pair (V, T ), where T is a set of unordered triples of a vertex set
+V , such that every (unordered) quadruple from V contains an even number of triples
+in T ; see [3, Chapter 10] for more information. Given a graph Γ = (V, E), the set of
+triples T of the vertex set V whose induced subgraph has an odd number of edges is
+the associated two-graph of Γ. A two-graph is trivial if either T is empty or contains all
+unordered triples of V . Two-graphs were introduced by G. Higman and studied in more
+detail by Taylor [22, 23].
+Two simple graphs are said to be switching equivalent if we can obtain one from the
+other by Seidel switching, which exchanges edges and nonedges across a partition of the
+vertex set [20]. This operation preserves the spectrum of the Seidel matrix. Two simple
+graphs on the same vertex set are switching equivalent if and only if they have the same
+associated two-graph.
+Finite nontrivial two-graphs with 2-transitive automorphism groups G have been
+classified by Taylor [24]:
+∼ F2m ⋊ Sp(2m, 2), m ≥ 2;
+1) Affine polar type: G =
+2
+∼ Sp(2m, 2), m ≥ 3;
+2) Symplectic type: G =
+3) Linear type: G ∼
+= P ΣL(2, q), for q ≡ 1 (mod 4);
+4) Unitary type: G ∼
+= P ΓU (3, q), for q ≥ 5 odd;
+5) Ree type: G ∼
+= Ree(q) ⋊ Aut(Fq ), for q = 32e+1 , e ≥ 1;
+6) Sporadic type: G ∼
+= Co3 .
+= HS or G ∼
+In particular, G is either almost simple or a primitive group of affine type. We note that
+some restrictions are imposed to ensure that there are no overlaps between the six classes.
+We exclude Sp(4, 2) since Sp(4, 2) ∼
+= P ΣL(2, 9) ∼
+= S6 , which acts 2-transitively on 10
+points; this action yields the two-graph of the Petersen graph (in our language, this is a
+two-graph of linear type). We also exclude the unitary group P ΓU (3, 3) and the smallest
+Ree group Ree(3): both are maximal subgroups of Sp(6, 2), and the corresponding twographs are, in fact, a symplectic type two-graph on 28 points.
+Let G(∞) denote the unique largest perfect subgroup of G. Equivalently, G(∞) is the
+smallest normal subgroup of G with a solvable factor group. The main result of this
+paper is the following.
+Theorem 1.1. Let Γ = (V, E) be a primitive strongly regular graph with associated twograph T = (V, T ). Write H = Aut(Γ) and G = Aut(T ). Assume that G is 2-transitive
+and that H is a transitive maximal subgroup of G that does not contain G(∞) . Then, up
+to isomorphism and graph complementation, G, H, and Γ are as in Table 1.
+Complementing Γ complements its associated two-graph and leaves both automorphism groups unchanged. The Goethals graph provides a related example outside Theorem 1.1. Its automorphism group is S7 , which is maximal in the index-three subgroup
+P SU (3, 5) ⋊ C2 of the full two-graph automorphism group P ΓU (3, 5). See Section 3.4.3.
+All the graphs in Table 1 are known, with the exception of the infinite family associated with P ΣL(2, q); to the authors’ knowledge these graphs are new, and the existence
+of these graphs is established in Section 6. ASp(2m, 2) denotes the affine symplectic
+group, i.e. the semidirect product G ∼
+= F2m
+2 ⋊Sp(2m, 2). The term parameter uniqueness
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+3
+
+Table 1. Vertex-transitive strongly regular graphs in 2-transitive twographs, up to graph complementation
+G
+ASp(2m, 2)
+
+H
+±
+F2m
+2 ⋊ O (2m, 2)
+
+Γ
+±
+V O2m
+(2)
+
+Sp(2m, 2)
+
+O± (2m, 2)
+
+±
+N O2m
+(2)
+
+Sp(m, 4) ⋊ C2
+
+±
+N Om+1
+(4)
+
+C q+1 ⋊ C4e
+
+new strongly regular graph
+U3 (3)-graph
+
+P ΣL(2, q)
+
+2
+
+Sp(6, 2)
+
+G2 (2)
+
+Sp(8, 2)
+
+S10
+
+P ΣL(2, 9)
+
+P SL(2, 17)
+S5
+
+generalized
+Johnson
+graph
+J(10, 3, 1)
+srg(136, 63, 30, 28)
+Petersen graph
+
+HS
+
+M22
+
+srg(176, 70, 18, 34)
+
+Properties
+for m ≥ 2; affine polar
+graph
+for m ≥ 3; nonsingular points
+for m ≥ 4 even; two
+classes of graphs
+q = p2e > 9, p ≡ 3
+(mod 4)
+|V | = 36; subconstituent of the Hall–
+Janko graph
+|V | = 120
+
+|V | = 136
+P ΣL(2, 9) has two
+conjugacy classes of
+S5
+parameter uniqueness
+
+References
+[4, Sec. 3.3]
+[4, Sec. 3.1.2]
+[4, Sec. 3.1.4]
+Section 6
+
+[1, 8]
+
+[7], [9], [12,
+Thm. 5.2]
+
+used in Table 1 means that the parameters determine the strongly regular graph up to
+isomorphism.
+The paper is organized as follows. In Section 2, we will give all the necessary preliminaries on (finite) 2-transitive groups and two-graphs. Section 3 reviews the known
+infinite families of strongly regular graphs which appear in the paper, along with the
+associated groups, as well as the sporadic and exceptional examples. In Section 4, we
+explain the algebraic language of cocycles and coboundaries to represent graphs and twographs, while in Section 5, we define the linear and affine actions of the automorphism
+groups on the switching class. Section 6 is devoted to the new infinite family of graphs
+with linear type two-graphs. Finally, Sections 7 and 8 contain proofs of the nonexistence
+of certain graphs, using deep results on the classification of maximal subgroups of almost
+simple groups.
+2. Preliminaries
+2.1. Group actions and 2-transitivity. A permutation group G on a set A is a
+subgroup of the symmetric group Sym(A). An action of G on A may be regarded as
+a homomorphism from G into the symmetric group. The image of an element a ∈ A
+under the permutation corresponding to g ∈ G will be written ag . We say that G is
+transitive in its action on A if for all a1 , a2 ∈ A, there exists g ∈ G with ag1 = a2 . The
+relation ∼ on A where a1 ∼ a2 if and only if ag1 = a2 for some g ∈ G is an equivalence
+relation, whose equivalence classes are called orbits. Therefore, G is transitive on each
+of its orbits. For a positive integer t, a permutation group G is t-transitive on A if
+its induced action on the set of ordered t-tuples of distinct elements of A is transitive.
+The orbitals of G are the orbits of its action on A × A, and the number of orbitals is
+called the rank of G. For |A| ≥ 1, G has rank at least 2, with equality if and only if G
+is 2-transitive. Moreover, G is 2-transitive if and only if the stabilizer of each element
+a ∈ A is transitive on A\{a}. We will not need the full classification of finite 2-transitive
+groups: Table 2 lists the 2-transitive actions that occur in the present paper; for the full
+
+4
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+classification, we refer to Cameron [5]. For finite simple groups, we follow the notation
+used in the Atlas [25] (see also Wilson [26]). Extensions of groups will be written as
+follows: H × K will denote a direct product; H ⋊ K will denote a semidirect product
+with normal subgroup H and complement K.
+Table 2. The 2-transitive groups occurring in the paper.
+Type
+Affine polar
+Symplectic
+Linear
+Unitary
+Ree
+Sporadic
+Sporadic
+
+G
+Degree
+ASp(2m, 2)
+22m
+2m−1
+Sp(2m, 2)
+2
+± 2m−1
+P ΣL(2, q)
+q+1
+P ΓU (3, q)
+q3 + 1
+Ree(q) ⋊ Aut(Fq )
+q3 + 1
+HS
+176
+Co3
+276
+
+Point stabilizer Gv
+Sp(2m, 2)
+O± (2m, 2)
+P1
+P1
+P
+P SU (3, 5) ⋊ C2
+M cL ⋊ C2
+
+2.2. Two-graphs.
+Definition 2.1 (Two-graph). A two-graph is a pair (V, T ), where T is a set of unordered
+triples of a vertex set V , such that every (unordered) quadruple from V contains an even
+number of triples from T . The two-graph is called regular if each pair of vertices is in a
+constant number of triples.
+Definition 2.2 (Associated two-graph). Given a graph Γ = (V, E), the set of triples
+T of the vertex set V , whose induced subgraph has an odd number of edges, forms a
+two-graph on the set V . The two-graph Ω(Γ) = (V, T ) is called the associated two-graph
+of Γ.
+Let T = (V, T ) be a two-graph. The descendant of T with respect to the vertex v ∈ V
+is the graph Tv = (V, E) where E consists of pairs {w, z} such that {v, w, z} ∈ T . By
+definition, v is an isolated vertex of the descendant. It is not hard to see that Ω(Tv ) = T ,
+which shows that every two-graph can be represented as the associated two-graph of a
+graph.
+Definition 2.3 (Seidel switching [20]). Given a graph Γ = (V, E) and a subset Y of
+the vertex set V , the operation of switching Γ with respect to Y consists of replacing all
+edges from Y to V \ Y by nonedges, and all such nonedges by edges, while leaving the
+edges within Y or outside Y unchanged.
+The subset Y is called a switching set. We say that a switching set Y is regular of
+degree d if the subgraph induced by Y is d-regular. Switching defines an equivalence
+relation on the set of all graphs with a given n-element vertex set, each equivalence
+class containing 2n−1 graphs (since switching with respect to a set and its complement
+yield the same graph, while switching with respect to two sets is the same as switching
+with respect to their symmetric difference). The equivalence classes are called switching
+classes. It is well known that a pair of graphs are switching equivalent if and only if
+they have the same associated two-graph. Consequently, it is meaningful to speak of
+the switching class of a two-graph.
+We now give a few important results regarding the parameters of two-graphs and
+related strongly regular graphs.
+Result 2.4 ([4, Proposition 1.1.2]). Let Γ be a strongly regular graph with parameters
+(v, k, λ, µ) and spectrum k 1 rf sg . Let ∆ be a strongly regular graph of valency ℓ > k
+switching equivalent to Γ. Then:
+(1) ∆ has spectrum ℓ1 rf −1 sg+1 ,
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+5
+
+(2) v2 = k − s = ℓ − r,
+(3) k − r = 2µ,
+(4) v2 = 2k − λ − µ.
+(5) Any switching set from Γ to ∆ has size 12 v and is regular of degree k − µ.
+Result 2.5 ([3, Proposition 10.3.3]). Let Γ be a strongly regular graph with parameters
+(v, k, λ, µ) associated with a regular two-graph. Then either:
+(1) the graph Γ is switched into a strongly regular graph with the same parameters
+if and only if every vertex outside the switching set S is adjacent to half of the
+vertices of S,
+(2) the graph Γ is switched into a strongly regular graph with parameters (v, k +
+c, λ + c, µ + c) where c = v2 − 2µ if and only if the switching set S has size v2
+and is regular of degree k − µ.
+Result 2.6 ([3, Theorems 10.3.1 and 10.3.2]). Let T be a nontrivial regular two-graph
+on v vertices and regularity a.
+
+a
+(i) For any descendant Tv , Tv − v is a srg v − 1, a, 3a−v
+2 , 2 .
+(ii) Any k-regular graph Γ in the switching class of T is strongly regular, and k is a
+root of the polynomial
+
+v
+a
++ a X + (v − 1),
+X2 −
+2
+2
+and
+a
+a−v
+,
+µ=k− .
+λ=k+
+2
+2
+For the strong regularity assertion in (ii), count triples through a pair of vertices. If
+the pair has c common neighbours, it belongs to v −2k +2c triples of the two-graph when
+it is adjacent and to 2(k − c) when it is nonadjacent. Thus c depends only on adjacency.
+The same count gives the formulas for λ and µ, and k(k − λ − 1) = (v − k − 1)µ gives
+the polynomial.
+2.3. 2-transitive two-graphs. In this section, we review Taylor’s classification of finite
+two-graphs with 2-transitive automorphism groups.
+Trivially, the only graphs with 2-transitive automorphism groups are complete graphs
+or their complements, since edges cannot be mapped to non-edges and vice-versa. However, regular two-graphs may have 2-transitive automorphism groups; see [23, Theorem
+6.1]. Let G be a (finite) group acting 2-transitively on a set V of vertices and consider
+a (regular) two-graph T on V such that G ≤ Aut(T ). By [24], we know a complete
+classification of such two-graphs, by their automorphism groups.
+Result 2.7 ([24, Theorem 1]). If (V, T ) is a nontrivial two-graph admitting an automorphism group G acting 2-transitively on V , then one of the following occurs:
+(1) G has a normal subgroup N , and letting n = |V |:
+• N∼
+= P SL(2, q), q ≡ 1 (mod 4), n = q + 1;
+• N∼
+= P SU (3, q), q odd, n = q 3 + 1;
+• N∼
+= Ree(q), q = 32e+1 , n = q 3 + 1;
+∼
+• N = Sp(2m, 2), m ≥ 3, n = 22m−1 ± 2m−1 ;
+• N∼
+= HS, n = 176;
+• N∼
+= Co3 , n = 276.
+(2) G is of affine type.
+Result 2.8 ([24, Theorem 2]). For each permutation action in the classification there
+is a unique pair of complementary nontrivial two-graphs. The full automorphism groups
+in the respective actions are as follows.
+(1) Linear type: G ∼
+= P ΣL(2, q), for q ≡ 1 (mod 4);
+
+6
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+Table 3. The parameters v, a and a′ of 2-transitive two-graphs
+Type
+Affine
+Symplectic
+Linear
+Unitary
+Ree
+Sporadic
+
+(2)
+
+G
+v
+ASp(2m, 2) 22m
+Sp(2m, 2)
+22m−1 ± 2m−1
+P ΣL(2, q)
+q+1
+P ΓU (3, q)
+q3 + 1
+Ree(q)
+q3 + 1
+HS
+176
+Co3
+276
+
+a
+a′
+22m−1 − 2
+22m−1
+2m−2
+m−1
+2
+±2
+− 2 22m−2
+(q − 1)/2
+(q − 1)/2
+(q − 1)(q 2 + 1)/2 (q + 1)(q 2 − 1)/2
+(q − 1)(q 2 + 1)/2 (q + 1)(q 2 − 1)/2
+72
+102
+162
+112
+
+Unitary type: G ∼
+= P ΓU (3, q), for q ≥ 5 odd;
+Ree type: G ∼
+= Ree(q) ⋊ Aut(Fq ), for q = 32e+1 , e ≥ 1;
+Symplectic type: G ∼
+= Sp(2m, 2), m ≥ 3;
+Sporadic type: G ∼
+= HS or G ∼
+= Co3 .
+Affine polar type: The automorphism group is the semidirect product F2m
+2 ⋊
+Sp(2m, 2), where F2m
+is the additive group of the vector space of dimension
+2
+2m over F2 .
+
+The symplectic groups Sp(2, 2) ∼
+= S6 act 3-transitively on 3 and 6
+= S3 and Sp(4, 2) ∼
+points; hence, the associated two-graphs are trivial. The 2-transitive actions of degree
+10 of Sp(4, 2) and P ΣL(2, 9) are equivalent, and the corresponding two-graphs are the
+same. In their 2-transitive actions of degree 28, P ΓU (3, 3) and Ree(3) ∼
+= P ΓL(2, 8) are
+(maximal) subgroups of P Sp(6, 2). The two-graphs obtained from these three groups
+are isomorphic.
+The 2-transitive automorphism group G does not define the regular two-graph T
+uniquely, only up to taking the complement. If v = |V | is the number of vertices, then
+one has two choices a, a′ for the regularity of T ; a + a′ = v − 2. Typically, one uses the
+values for a and a′ as listed in Table 3.
+3. Known graphs and their two-graphs in Table 1
+In this section, we present the known graphs in Table 1 and the related example of
+the Goethals graph. At the end of the section, we identify their associated two-graphs
+(Proposition 3.1).
+±
+3.1. Affine polar graphs V O2m
+(2). Let m ≥ 2. Let Q be a nondegenerate quadratic
+form of type ±1 in the vector space V = F2m
+2 , and let ⟨x, y⟩ = Q(x + y) + Q(x) + Q(y)
+±
+be the associated symplectic bilinear form. In V O2m
+(2), two different vectors x, y are
+adjacent when Q(x + y) = 0. This yields a strongly regular graph with parameters
+
+v = 22m ,
+
+k = (2m ∓ 1)(2m−1 ± 1),
+
+λ = 2(2m−1 ∓ 1)(2m−2 ± 1),
+
+µ = 2m−1 (2m−1 ± 1).
+
+±
+±
+The full automorphism group is Aut(V O2m
+(2)) ∼
+= F2m
+2 ⋊ O (2m, 2), consisting of the
+semidirect product of the orthogonal group and the additive translation group, as in the
+first row of Table 1. See [4, Section 3.3] for more information.
+±
+3.2. Graphs N O2m
+(2) on nonsingular points over F2 . Let m ≥ 3. The graph
+±
+N O2m (2) is the graph whose vertex set is P G(2m − 1, 2) \ Q± (2m − 1, 2), and two
+vertices are adjacent if and only if the corresponding points lie on a line tangent to
+±
+the quadric Q± (2m − 1, 2). N O2m
+(2) is a strongly regular graph with the following
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+7
+
+parameters:
+v = 22m−1 ∓ 2m−1 ,
+
+k = 22m−2 − 1,
+
+λ = 22m−3 − 2,
+
+µ = 22m−3 ± 2m−2 .
+
+±
+The automorphism group of N O2m
+(2) is the orthogonal group O± (2m, 2). See [4, Section
+3.1.2] for more information on this graph.
+±
+3.3. Graphs N O2m+1
+(4) on nonsingular points of one type. Let Q(2m, 4) be a
+nonsingular parabolic quadric in P G(2m, 4). Let H± be the set of nontangent hyperplanes intersecting the quadric in a nonsingular quadric of type ±1. The graph
+±
+N O2m+1
+(4) is the graph whose vertex set is H± , and two vertices H1 and H2 are adja±
+cent if and only if H1 ∩ H2 ∩ Q(2m, 4) is degenerate. The graph N O2m+1
+(4) is strongly
+±
+regular, and its automorphism group is Aut(N O2m+1 (4)) ∼
+= Sp(2m, 4) ⋊ C2 . This graph
+is described in [4, Section 3.1.4].
+∓
+±
+In [19], the authors proved that the two families N O4m
+(2) and N O2m+1
+(4) are switch±
+ing equivalent. The parameters of N O2m+1 (4) are:
+
+v = 24m−1 ± 22m−1 ,
+
+k = (22m−2 ± 1)(22m ∓ 1),
+
+λ = 24m−3 ± 3 · 22m−2 − 2,
+
+µ = 24m−3 ± 22m−1 .
+
+For a nondegenerate quadratic form Θ of type ± on F2d
+2 , define the symplectic two-graph
+±
+X2d
+= (X, T ) by
+X = {a ∈ F2d
+2 | Θ(a) = 1},
+T = {{a, b, c} | a, b, c ∈ X distinct, ⟨a, b⟩ + ⟨a, c⟩ + ⟨b, c⟩ = 0},
+where ⟨·, ·⟩ is the polar form of Θ. For d = 2m, this is the two-graph common to
+±
+∓
+N O4m
+(2) and N O2m+1
+(4).
+3.4. Sporadic and exceptional graphs.
+3.4.1. The S5 -invariant graph: The Petersen graph and its complement. The Petersen
+graph with parameters (10, 3, 0, 1) and its complement with parameters (10, 6, 3, 4) are
+the only primitive strongly regular graphs on 10 vertices. The Petersen graph is isomorphic to the tangent graph N O4− (2), while its complement is isomorphic to both N O3+ (4)
+and the triangular graph T (5); see Sections 3.2 and 3.3. The automorphism groups
+of both graphs are isomorphic to S5 ∼
+= O− (4, 2) ∼
+= Sp(2, 4) ⋊ C2 . Their associated
+two-graphs are complementary and isomorphic, with 60 unordered triples each and full
+automorphism group P ΣL(2, 9) ∼
+= Sp(4, 2) ∼
+= S6 .
+3.4.2. The G2 (2)-invariant graph. The group G2 (2) ∼
+= P SU (3, 3) ⋊ C2 has a primitive
+permutation representation on 36 vertices. An srg(36, 14, 4, 6) is known to exist with
+automorphism group G2 (2) and point stabilizer P GL(2, 7). This graph is also called
+the U3 (3)-graph; see [4, Section 10.14] for further details. Although the graph is not
+determined by its parameters alone, it is the unique graph with these parameters that
+admits a transitive rank-3 action of G2 (2) of degree 36.
+3.4.3. Goethals’ S7 -invariant graph. There is a unique strongly regular graph with parameters (v, k, λ, µ) = (126, 50, 13, 24). The full automorphism group is S7 . Existence is
+due to Goethals; uniqueness is due to Coolsaet and Degraer (see [4, Section 10.42], [6]
+and [14]). Its associated two-graph is the Hermitian two-graph on 126 vertices, with full
+automorphism group P ΓU (3, 5). Every S7 subgroup of this group lies in an index-three
+subgroup P SU (3, 5) ⋊ C2 , since the image of S7 in the outer group S3 has order at most
+two. The Goethals graph therefore lies outside the scope of Theorem 1.1.
+
+8
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+3.4.4. The S10 -invariant graph. When H = S10 , we obtain the strongly regular generalized Johnson graph J(10, 3, 1). Recall that the generalized Johnson graphs are the
+graphs J(n, k, m) whose vertices are the k subsets of {1, 2, . . . , n}, with two vertices
+A, B joined by an edge if and only if |A ∩ B| = m. The graphs J(n, k, 1) are typically not strongly regular, but Mathon and Klin showed that J(10, 3, 1) is an exception
+(see [4, Section 1.3.6]). In particular, J(10, 3, 1) is strongly regular with parameters
+(120, 63, 30, 36), and is therefore cospectral to N O8+ (2), but is not isomorphic to it since
+the automorphism group is S10 .
+3.4.5. The P SL(2, 17)-invariant graph. Let G = Sp(8, 2), in its 2-transitive action of
+degree 136. Then the group H = P SL(2, 17) is a transitive maximal subgroup. In
+[1] the first author and his students obtained a strongly regular graph with parameters
+(136, 63, 30, 28) and full automorphism group P SL(2, 17) (acting primitively with rank
+12), as a result of a computer search using the GRAPE package for GAP [10, 21];
+the existence of such a graph was also established independently in [8]. The graph is
+cospectral with but is not isomorphic to N O8− (2).
+3.4.6. The M22 -invariant graph. Let G = HS be the Higman–Sims group in its action of degree 176. Its maximal Mathieu subgroup M22 is the automorphism group of
+an srg(176, 70, 18, 34). This graph was constructed by Goethals and Seidel [12, Theorem 5.2]; see also [4, Section 10.51] and [7] for further details. The graph is uniquely
+determined by its parameters [9]. This graph is an induced subgraph of the strongly
+regular McLaughlin graph srg(275, 112, 30, 56). Indeed, M22 is a maximal subgroup of
+the McLaughlin group M cL with orbit lengths 22, 77 and 176.
+We note that the Higman–Sims group HS has a maximal subgroup isomorphic to
+S8 . Starting from the Higman symmetric design on 176 points (which has HS as its
+automorphism group) Brouwer [2] constructed a srg(176, 49, 12, 14) with this action
+of S8 as its automorphism group (see also [4, Section 10.50]. However, this action is
+intransitive, so this graph cannot arise in our classification. Furthermore, its associated
+two-graph is not regular (this can be seen from the eigenvalues of the graph) and thus
+cannot be the Higman–Sims two-graph.
+3.5. Identifying the associated two-graphs.
+Proposition 3.1. The strongly regular graphs described in this section have the following associated two-graphs:
+±
+(i) The affine polar graphs V O2m
+(2) have the affine two-graph with full automorphism group ASp(2m, 2).
+∓
+±
+(ii) The graph N O2m
+(2) and, when m is even, the graph N Om+1
+(4) have the sym∓
+plectic two-graph X2m .
+(iii) The Petersen graph and its complement have isomorphic linear two-graphs on
+10 vertices, with full automorphism group P ΣL(2, 9) ∼
+= Sp(4, 2) ∼
+= S6 .
+(iv) The complement of the U3 (3)-graph has the symplectic two-graph T + on 36
+vertices of regularity 18, with full automorphism group Sp(6, 2). The graph itself
+has the complementary two-graph.
+(v) The Goethals graph has the Hermitian two-graph on 126 vertices, whose full
+automorphism group is P ΓU (3, 5).
+(vi) The graph J(10, 3, 1) has the symplectic two-graph on 120 vertices, whose full
+automorphism group is Sp(8, 2).
+(vii) The P SL(2, 17)-invariant srg(136, 63, 30, 28) has the symplectic two-graph on
+136 vertices, whose full automorphism group is Sp(8, 2).
+(viii) The M22 -invariant srg(176, 70, 18, 34) has the Higman-Sims two-graph on 176
+vertices, whose full automorphism group is HS.
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+9
+
+Proof. Part (i) follows from the affine model in Section 4, and (ii) follows from [19,
+Proposition 4.1 and Theorem 4.7]. Part (iii) follows from the Petersen graph’s polar
+model, and (v) follows from [14, 24].
+For (vi), realize the symplectic space over F2 as the even-weight subspace of F10
+2
+modulo the all-one vector, with the form induced by the dot product. Fix a singleton
+R ⊆ {1, . . . , 10}. The hyperbolic quadratic form
+X
+xi (mod 2)
+QR ([x]) = 21 wt(x) +
+i∈R
+
+is well defined on the quotient. Its nonsingular vectors are precisely the 120 vectors
+uT = [1T △R ] for triples T . In fact, each coset admits a representative 1T △R with T of
+odd size at most five, and substitution gives QR (uT ) = 1 exactly when |T | = 3. For
+distinct triples T, U adjacency in the polar graph N O8+ (2) on these vectors is given by
+1 + ⟨uT , uU ⟩ = 1 + QR (uT + uU ) = |T ∩ U | + |R ∩ T | + |R ∩ U |
+
+(mod 2).
+
+Since |T ∩ U | ∈ {0, 1, 2}, the first term gives adjacency in J(10, 3, 1). The remaining
+terms constitute a switching cut. This proves (vi).
+The claims in (iv), (vii), and (viii) can be verified by computation in GAP [10]. □
+We conclude this section by remarking that parts (vi) and (vii) of Proposition 3.1
+identify new switching equivalences with N O8+ (2) and N O8− (2), respectively.
+4. The coboundary operator
+Taylor [24] introduced the notion of the coboundary operator to study graphs and
+their two-graphs in an algebraic language. To provide a uniform algebraic framework
+for describing switching classes, we will adopt this concept.
+In this section, V is a nonempty finite set, and F2 = {0, 1} is the finite field of order 2.
+For a nonnegative integer k, a k-cochain is a totally symmetric mapping f : V k+1 → F2
+such that f (x0 , . . . , xk ) = 0 whenever two of x0 , . . . , xk are equal. The set V (k,∗) of
+
+|V |
+k-cochains is an F2 -linear space of dimension k+1
+. Their support
+supp(f ) = {{x0 , . . . , xk } | f (x0 , . . . , xk ) = 1}
+uniquely defines the k-cochains. Following Taylor [23], we define the coboundary operator
+∂ : V (k,∗) → V (k+1,∗)
+by
+∂f (x0 , . . . , xk+1 ) =
+
+k+1
+X
+
+f (x0 , . . . , xi−1 , xi+1 , . . . , xk+1 ).
+
+i=0
+
+A k-cochain of the form ∂f is called a k-coboundary, and a k-cochain f such that ∂f = 0
+is called a k-cocycle. An easy calculation shows that ∂ 2 f = 0, so every coboundary is a
+cocycle. For k ≥ 1, every k-cocycle is also a k-coboundary. To see this, choose v ∈ V and
+define the contraction ∆v : V (k+1,∗) → V (k,∗) by (∆v f )(x0 , . . . , xk ) = f (x0 , . . . , xk , v)
+for every k ≥ 0. For f ∈ V (k,∗) with k ≥ 1 we have
+f = ∆v (∂f ) + ∂(∆v f ).
+In particular, if ∂f = 0, then f = ∂(∆v f ).
+Now observe that a graph with vertex set V can be regarded as a 1-cochain f : V 2 →
+F2 , where f (x, y) = 1 if and only if x and y are adjacent. A 2-cochain τ defines a
+two-graph T = (V, supp(τ )) precisely when ∂τ = 0. For such a τ , the 1-cochain ∆v τ is
+the descendant at v. More precisely, the graph of the 1-cochain f has T as its associated
+two-graph if and only if ∂f = τ . In other words, the switching class of τ consists of the
+1-cochains f such that ∂f = τ .
+
+10
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+Let G be a group acting on V . Then G has an induced action on cochains:
+−1
+
+−1
+
+f g (x0 , . . . , xk ) = f (xg0 , . . . , xgk ).
+This action is F2 -linear, and it is equivalent to the natural action of G on graphs and
+two-graphs with vertex set V . The automorphism group of f is the set Aut(f ) of those
+permutations π of V for which f = f π .
+Evidently, ∂(f g ) = (∂f )g , which implies that G acts on cocycles. The following
+proposition demonstrates the action of G on switching classes.
+Proposition 4.1. Let τ ∈ V (k+1,∗) be a cocycle and define
+W(τ ) = {h ∈ V (k,∗) | ∂h = τ }.
+Then W(0) and W(0) ∪ W(τ ) are F2 -linear spaces and Aut(τ ) induces a linear action
+on them.
+Proof. We only have to show that any g ∈ Aut(τ ) preserves W(τ ). This follows from
+∂(hg ) = (∂h)g , 0g = 0, and τ g = τ .
+□
+±
+We illustrate this method on the class of affine polar graphs V O2m
+(2); see [4, Section
+±
+3.3] and Section 3.1. V O2m (2) is a strongly regular graph with parameters
+
+v = 22m ,
+
+k = (2m ∓ 1)(2m−1 ± 1),
+
+λ = 2(2m−1 ∓ 1)(2m−2 ± 1),
+
+µ = 2m−1 (2m−1 ± 1).
+
+±
+The vertex set of V O2m
+(2) is F2m
+2 , and adjacency is defined by Q(x + y) = 0, where
+Q(x) is a nondegenerate quadratic form of type ±1. Q(x) linearizes to the symplectic
+bilinear form
+⟨x, y⟩ = Q(x + y) + Q(x) + Q(y).
+±
+(2) has parameters
+The complement graph V O2m
+
+(22m , 2m−1 (2m ∓ 1), 2m−1 (2m−1 ∓ 1), 2m−1 (2m−1 ∓ 1)),
+and can be given by the cochain
+f (x, y) = Q(x + y) = Q(x) + Q(y) + ⟨x, y⟩.
+Applying the coboundary operator, we get the 2-cocycle
+∂f (x, y, z) = ⟨x, y⟩ + ⟨x, z⟩ + ⟨y, z⟩
+of the associated two-graph T . The descendant T0 is the graph on the set of vertices
+F2m
+2 , where x and y are adjacent whenever ⟨x, y⟩ = 1. By deleting the isolated vertex
+0 of T0 , we obtain the complement of the symplectic graph over F2 , which is strongly
+regular with parameters (22m − 1, 22m−1 , 22m−2 , 22m−2 ); see [4, Section 2.5].
+The automorphism group of the two-graph T , that is, the stabilizer of ∂f is the
+semidirect product G = F2m
+⋊ Sp(2m, 2) with its 2-transitive action on F2m
+2
+2 . The
+±
+automorphism group of the affine polar graph V O2m
+(2) is the semidirect product H =
+±
+F2m
+2 ⋊ O (2m, 2). H is a transitive maximal subgroup of G.
+5. Linear and affine actions on the switching class
+Let W be a vector space over a field K. An affine combination of w0 , . . . , wm ∈ W
+is c0 w0 + · · · + cm wm , where c0 , . . . , cm ∈ K with c0 + · · · + cm = 1. The set of all
+affine combinations of w0 , . . . , wm is the affine subspace W ′ spanned by w0 , . . . , wm . Its
+dimension is one less than the size of a smallest affine generating set. Any affine subspace
+is obtained as a translate of a linear subspace. Invertible affine maps x 7→ xA+b permute
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+11
+
+the affine subspaces, where b ∈ W and x 7→ xA is invertible and linear. Affine maps
+may be represented by matrices of the form
+
+
+A 0
+(1)
+.
+b 1
+This representation allows us to compute fixed points and invariant subspaces of affine
+linear maps using linear algebra tools.
+Proposition 5.1. Let τ be a 2-coboundary, T = (V, T ) the associated two-graph, and
+G = Aut(T ). Fix a 1-cochain s ∈ V (1,∗) such that ∂s = τ . Define
+W(τ ) = {h ∈ V (1,∗) | ∂h = τ }.
+For v ∈ V , write
+V(v) = {f ∈ V (0,∗) | f (v) = 0}.
+For g ∈ G and f ∈ V(v), define
+(2)
+(3)
+
+f [g] (x) = f (xg
+
+−1
+
+f {g} (x) = f (xg
+
+−1
+
+) + f (v g
+
+−1
+
+) + f (v g
+
+−1
+
+),
+) + s(xg
+
+−1
+
+, vg
+
+−1
+
+) + s(x, v).
+
+Then:
+(i) f [g] is a linear action of G on V(v);
+(ii) f {g} is an affine linear action of G on V(v);
+(iii) the map u : f 7→ ∂f + s is an isomorphism between V(v) with the affine action and
+W(τ ) with the natural action.
+Proof. (i) is straightforward. By ∂s = τ = τ g = ∂sg , we have
+(4)
+
+s(x, y) + s(x, v) + s(y, v) = sg (x, y) + sg (x, v) + sg (y, v)
+
+for all x, y ∈ V . We obtain (ii) from
+−1
+
+−1
+
+−1
+
+−1
+
+(f {g} ){h} (x) = f {g} (xh ) + f {g} (v h ) + s(xh , v h ) + s(x, v)
+−1 −1
+
+= f (xh
+
+g
+
+) + f (v g
+
+−1
+
+−1 −1
+
+) + s(xh
+
+−1 −1
+
+) + f (v g
+
+−1
+
+−1
+
++ f (v h
+
+g
+
+−1
+
+g
+
+, vg
+
+−1
+
+−1 −1
+
+) + s(v h
+
+g
+
+−1
+
+) + s(xh , v)
+
+, vg
+
+−1
+
+−1
+
+) + s(v h , v)
+
++ s(xh , v h ) + s(x, v)
+−1 −1
+
+= f (xh
+
+g
+
+−1 −1
+
+) + f (v h
+
+g
+
+−1
+
+−1
+
+) + sg (xh , v) + sg (v h , v)
+
+−1
+
+−1
+
+−1 −1
+
+−1 −1
+
+−1
+
+−1
+
++ s(xh , v) + s(xh , v h ) + s(v h , v) + s(x, v)
+(4)
+
+= f (xh
+
+g
+
+−1
+
+) + f (v h
+
+g
+
+−1
+
+−1
+
+−1
+
+) + sg (xh , v h ) + s(x, v)
+−1
+
+−1
+
+= f (x(gh) ) + f (v (gh) ) + s(x(gh) , v (gh) ) + s(x, v)
+= f {gh} (x).
+We show (iii). Since ∂(u(f )) = ∂s = τ , u maps V(v) to W(τ ). If h ∈ W(τ ), then
+∂(h − s) = 0, and h − s = ∂f with f ∈ V (0,∗) . Replacing f with f + f (v), we can assume
+that f (v) = 0; therefore, u is surjective. If u(f1 ) = u(f2 ), then ∂(f1 − f2 ) = 0, which
+implies f1 = f2 by f1 (v) = f2 (v) = 0. It remains to show that u is an isomorphism
+between G-sets. Fix f ∈ V(v), g ∈ G and define
+φ(x) = f {g} (x) = f g (x) + f g (v) + sg (x, v) + s(x, v).
+
+12
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+Then,
+(∂φ + s)(x, y) = f g (x) + f g (y) + sg (x, v) + sg (y, v) + s(x, v) + s(y, v) + s(x, y)
+(4)
+
+= f g (x) + f g (y) + sg (x, y)
+
+= (∂f + s)g (x, y).
+This proves u(f {g} ) = u(f )g .
+
+□
+
+We will call the actions (2) and (3) the square bracket action and the curly bracket
+action. When the element v ∈ V is fixed, the natural choice for the 1-cochain s is the
+−1
+−1
+contraction s(x, y) = ∆v τ (x, y) = τ (x, y, v). In this case, s(x, v) = 0, s(xg , v g ) =
+−1
+−1
+τ (xg , v g , v) = τ g (x, v, v g ) = τ (x, v, v g ). The curly bracket action is
+(5)
+
+f {g} (x) = f g (x) + f g (v) + τ (x, v, v g ).
+
+We finish this section with an invariant of the curly bracket action for a regular twograph of even order and even regularity. With s = ∆v τ , define the sign of f ∈ V(v)
+by
+X
+(6)
+sgn(f ) =
+f (x).
+x∈V
+
+For any g ∈ G, equation (5) gives
+sgn(f {g} ) = sgn(f ) + |V |f (v g
+
+−1
+
+X
+
+)+
+
+τ (x, v, v g ).
+
+x∈V
+
+The middle term vanishes in F2 because |V | is even. The last term is zero if v g = v and
+is the regularity modulo two otherwise. Hence sgn is an invariant, and it is additive by
+definition.
+6. Linear type two-graphs and their graphs
+In this section, we classify the vertex-transitive strongly regular graphs in the switching classes of the linear-type two-graphs with full automorphism group P ΣL(2, q). For
+q = 9 the graphs are the Petersen graph and its complement. For q > 9 they occur
+precisely when q = p2e and p ≡ 3 (mod 4). In each of those cases a fixed switching
+class contains precisely two isomorphism types, represented by graphs isomorphic to
+complements of one another. We determine the feasible parameter sets, classify the
+relevant transitive maximal subgroups H (Section 6.2), and construct graphs from the
+fixed points of the curly bracket action of H (Section 6.3).
+Strongly regular graphs with these parameters are already known to exist by the
+construction in Section 6.1. Its graphs are intransitive for q > 9. To our knowledge, the
+vertex-transitive family for q > 9 is new.
+Let p be a prime, f a positive integer, and q = pf . We represent the projective general
+linear group P GL(2, q) as the group of fractional
+ linear maps acting on V = Fq ∪ {∞}.
+For a, b, c, d ∈ Fq , ad − bc ̸= 0, we denote by ac db the fractional linear mapping
+j
+
+a b
+
+m
+
+z 7→ z c d =
+
+az + b
+.
+cz + d
+
+ 
+The projective special linear group P SL(2, q) consists of the maps ac db with ad − bc ∈
+i
+Sq , where Sq is the set of nonzero squares in Fq . The field automorphisms V 7→ xp act
+on V as well. The groups P ΓL(2, q) and P ΣL(2, q) are the closure groups of P GL(2, q)
+and P SL(2, q) with the group of field automorphisms. If q is even, then P GL(2, q) =
+P SL(2, q), while for odd q, P SL(2, q) is a normal subgroup of index 2 in P GL(2, q).
+The projective general linear group P GL(2, q) acts 3-transitively on V ; hence, it also
+acts transitively on the set of unordered triples of V . If q is odd, then both P SL(2, q) and
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+13
+
+P ΣL(2, q) act 2-transitively on V . If q ≡ 3 (mod 4), then P SL(2, q) acts transitively
+on the set of unordered triples of V ; this explains the fact that in this case, there is no
+underlying two-graph. If q ≡ 1 (mod 4), then both P SL(2, q) and P ΣL(2, q) have two
+orbits T and T ′ in their action on unordered triples, and the two orbits are swapped by
+P GL(2, q). This means that (V, T ) and (V, T ′ ) are isomorphic regular two-graphs with
+parameters |V | = q + 1 and regularity a = 12 (q − 1). For the remainder of this section,
+we assume that q ≡ 1 (mod 4), G = P ΣL(2, q), and {0, 1, ∞} ∈ T . We use the notation
+T = (V, T ) for the regular two-graph of linear type.
+Fix a triple Z = {x, y, ∞} ∈ T . As |P SL(2, q)| = 3|T |, the setwise stabilizer of Z
+in G acts transitively on Z. Swapping x and y if needed, we find an element g ∈ G
+with 0g = x, 1g = y, and ∞g = ∞. These conditions imply that g has the form
+i
+g : z 7→ (y − x)z p + x with y − x ∈ Sq . Conversely, if y − x ∈ Sq , then g ∈ G exists and
+{x, y, ∞} ∈ T . This shows that the descendant T∞ is the Paley graph P aley(q) plus the
+isolated vertex ∞.
+6.1. Parameters of linear type SRGs. Let us assume that Γ is a strongly regular
+graph in the switching class of T . Result 2.6 implies that Γ has parameters
+
+
+√
+√
+√
+( q ± 1)2
+q ± q ( q ± 1)2
+(7)
+,
+− 1,
+.
+q + 1,
+2
+4
+4
+√
+In particular, q is a square. Write r = q and view Fq as the affine plane AG(2, r). Since
+∗
+∗
+Fr consists of squares in Fq , a direction is either entirely square or entirely nonsquare on
+its nonzero vectors. Exactly (r + 1)/2 of the directions are square. The lines of a square
+direction are cliques in the Paley graph, and each vertex has (r − 1)/2 neighbours on
+every other line of that direction. The lines of a nonsquare direction are independent
+sets, and the corresponding number of neighbours is (r + 1)/2.
+For the plus sign, take Y to be the union of t = (r + 1)/2 parallel lines of a square
+direction. For the minus sign, take t = (r − 1)/2 parallel lines of a nonsquare direction.
+Switch the Paley descendant T∞ with respect to Y . The vertex ∞ acquires degree tr,
+and a finite vertex outside Y has degree (q − 1)/2 ± t = tr. For a vertex in Y , the degree
+is
+(
+(t + 1)(r − 1)/2 + (r − t)(r + 1)/2 + 1 for a square direction,
+(t − 1)(r + 1)/2 + (r − t)(r − 1)/2 + 1 for a nonsquare direction.
+Both expressions equal tr for the respective choice of t. The resulting graph P (q, Y ) is
+therefore strongly regular by Result 2.6(ii), with parameters (7).
+The translations along the chosen direction fix ∞ and preserve P (q, Y ), so its automorphism group contains a subgroup of order r = pe . For q > 9, Lemma 6.3 implies
+that a transitive automorphism group would be contained in the torus normalizer of
+order (q + 1)2e. Indeed, the automorphism group avoids P SL(2, q) because P SL(2, q)
+is 2-transitive. As pe does not divide 2e, this is impossible.
+6.2. Transitive subgroups of P ΣL(2, q). Even though the subgroup structure of
+P SL(2, q) has been known since the beginning of the 20th century, the existence of
+transitive subgroups of P ΣL(2, q) is somewhat complicated. Our primary reference is
+Giudici [11].
+Fix a nonsquare element s ∈ Fq . Then
+
+Cq−1 = ⌊ a0 10 ⌉ | a ∈ F∗q ,
+ a b 
+Cq+1 = sb
+a | a, b ∈ Fq , (a, b) ̸= (0, 0)
+are cyclic subgroups of order q − 1 and q + 1 of P GL(2, q). Cq−1 has two fixed points
+0, ∞, and Cq+1 acts regularly on V . Both of these groups have a unique subgroup of
+
+14
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+index 2:
+C q−1 = {⌊ a0 10 ⌉ | a ∈ Sq } ,
+2
+ a b  2
+2
+C q+1 = sb
+a | a − sb ∈ Sq .
+2
+
+Their normalizers in P SL(2, q) are the dihedral groups
+ 0 1
+ 0 
+Dq−1 = C q−1 ⋊ −1
+,
+Dq+1 = C q+1 ⋊ 10 −1
+.
+0
+2
+
+2
+
+f
+
+Lemma 6.1. Let G = P ΣL(2, q), where q = p ≡ 1 (mod 4) and f ≥ 2. Write
+C = C q+1 and let ϕ : z 7→ z p . For the fixed nonsquare s, put
+2
+j p−1 m
+p−1
+α = ϕ s 2 0 : z 7→ s 2 z p ,
+0 1
+j
+m
+1
+0 1
+β = ϕ p+1
+: z 7→ p+1 .
+2
+s
+0
+2
+s
+zp
+Then
+(
+C ⋊ ⟨α⟩ if p ≡ 1 (mod 4),
+NG (C) = NG (Dq+1 ) =
+C ⋊ ⟨β⟩ if p ≡ 3 (mod 4).
+In both cases the cyclic complement has order 2f .
+√
+Proof. Identify the point with coordinate z = x/y with the Fq -line spanned by x s + y
+in Fq2 . The torus Cq+1 acts by multiplication on these lines. The map α is
+√ induced
+by the pth-power map, and ρ : z 7→ 1/(sz) is induced by multiplication by s. Thus
+α normalizes Cq+1 , and ρ is the unique involution of Cq+1 . In particular, α commutes
+with ρ and β = αρ.
+The determinants of the linear parts of α and β are s(p−1)/2 and −s(p+1)/2 , respectively. Since −1 is a square in Fq , exactly the indicated generator lies in G. We have
+√
+√
+αf : z 7→ −z, since the qth-power map sends s to − s. Also β 2 = α2 . When p ≡ 3
+(mod 4), f is even, so β f = αf . In either case the indicated generator has order 2f ,
+projects onto the field automorphism group, and its f th power is the involution in the
+displayed complement of C in Dq+1 .
+The group Dq+1 is the normalizer of C in P SL(2, q), and C is characteristic in Dq+1 .
+As P SL(2, q) ◁ G, their normalizers in G coincide. The kernel of the field automorphism
+projection on this normalizer is Dq+1 , so adjoining the indicated generator gives the
+entire normalizer. Its cyclic subgroup intersects C trivially, since any element of the
+intersection has trivial field part and must lie in ⟨αf ⟩.
+□
+Result 6.2 ([11, Theorem 1.3]). Let G = P ΣL(2, q) for q = pf , p an odd prime and
+f ≥ 2. Then the maximal subgroups of G which do not contain P SL(2, q) are:
+(1) the stabilizer of a point of the projective line,
+(2) NG (Dq−1 ) for q ̸= 9,
+(3) NG (Dq+1 ) for q ̸= 9,
+(4) S5 for p ≡ ±3 (mod 10) and f = 2,
+(5) NG (P SL(2, q0 )) with q = q0r for some prime r (2 conjugacy classes if r = 2).
+The following lemma also treats transitive subgroups that need not be maximal in G.
+Lemma 6.3. Let G = P ΣL(2, q), where q = pf ≡ 1 (mod 4) and f ≥ 2.
+(i) If p ≡ 1 (mod 4), every transitive subgroup of G contains P SL(2, q).
+(ii) If q = 9, there are two conjugacy classes of transitive maximal subgroups of G
+avoiding P SL(2, q), both isomorphic to S5 .
+(iii) If q > 9 and p ≡ 3 (mod 4), then H = NG (Dq+1 ) is a transitive maximal subgroup
+of G. Every transitive subgroup avoiding P SL(2, q) is conjugate into H, and every
+transitive subgroup of H contains C q+1 .
+2
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+15
+
+Proof. For q = 9, Result 6.2 and [11, Proposition 3.1] leave only the two classes of S5 .
+One acts on the Petersen graph, hence transitively, and the classes fuse in P ΓL(2, 9).
+The point stabilizer and the subfield normalizers in Result 6.2 preserve proper projective
+sublines or a single point.
+For q > 9, let A be transitive and put L = P SL(2, q). Suppose that A does not
+contain L. In G0 = LA, choose a maximal subgroup M containing A. Since M projects
+onto G0 /L, it cannot contain L. Giudici’s list of novelties contains no such G0 between
+L and P ΣL(2, q) for these values of q [11, Theorem 1.1 and Table 1]. Thus M ∩ L is
+maximal in L and M ≤ NG (M ∩ L).
+By Dickson’s list [11, Theorem 2.2], the possibilities for M ∩L are a point stabilizer, a
+split or nonsplit dihedral normalizer, a subfield subgroup, or A5 when q = p2 and p ≡ ±3
+(mod 10). The point stabilizer and the split torus normalizer fix a point or a pair of
+points, respectively. A subfield subgroup determines its proper projective subline as the
+set of fixed points of its elements of order p, so its normalizer preserves that subline. In
+the A5 case, the normalizer in G has order dividing 120, whereas q + 1 does not divide
+120 for an odd square q > 9.
+It follows that A lies in a conjugate of NG (Dq+1 ). Write C = C q+1 . Its orbits P0 and
+2
+P∞ are the orbits of 0 and ∞ and have equal size, since Cq+1 is regular and its involution
+ρ interchanges 0 and ∞. The map α fixes 0 and preserves P0 , whereas β interchanges
+the two orbits. Lemma 6.1 now gives (i) and the transitivity in (iii). Maximality follows
+from Result 6.2.
+For the final assertion of (iii), let A ≤ H be transitive, let r = (q + 1)/2 and put
+C0 = A ∩ C. Identify V with Z/(2r)Z using a generator of Cq+1 and the base point
+0. In these coordinates, C acts by even translations, α acts by multiplication by p, and
+β acts by x 7→ px + r. The image of A in H/C is generated by β j C for some odd j,
+since A interchanges the two C-orbits. If C0 < C, choose a prime ℓ dividing [C : C0 ].
+Reduction modulo ℓ gives a transitive action of A on Z/ℓZ, with C0 acting trivially. Its
+image is therefore generated by one affine map x 7→ pj x + b for some b. The order of p
+modulo ℓ is even, since pf ≡ −1 (mod ℓ) and ℓ is odd. Hence pj ̸= 1 (mod ℓ), and the
+displayed affine map has a fixed point, a contradiction. Thus C0 = C.
+□
+6.3. Linear type SRGs with a transitive automorphism group.
+Theorem 6.4. Let q = p2e > 9, where p ≡ 3 (mod 4) is prime, and let T be the
+linear two-graph with full automorphism group G = P ΣL(2, q). The switching class of
+T contains exactly two isomorphism types of vertex-transitive strongly regular graphs.
+They have the two parameter sets in (7) and are isomorphic to complements of one
+another. Their full automorphism groups are conjugate in G to C q+1 ⋊ C4e .
+2
+
+Proof. Let C = C q+1 , v = ∞ and s = ∆v τ . For a generator g of C, a function fixed
+2
+
+−1
+
+−1
+
+in the square bracket action satisfies f (xg ) = f (x) + f (v g ) for all x. Iterating this
+−1
+identity |C| times shows that f (v g ) = 0, since |C| is odd. Consequently the fixed
+subspace consists of the functions that are constant on each of P0 and P∞ and zero on
+P∞ . Its unique nonzero element f0 is the indicator of P0 and has sgn(f0 ) = 1.
+Every C-orbit in the curly bracket action has odd size, so the sum of its elements is
+an affine combination fixed by C. The difference of any two affine fixed points is fixed by
+the square bracket action. Thus the affine fixed points are exactly f1 and f2 = f1 + f0 ,
+for either choice of an affine fixed point f1 . The normalizer H = NG (C) permutes these
+two functions. Their signs differ, and the sign is invariant because |V | = q + 1 and the
+regularity (q − 1)/2 are both even. Hence H fixes each function.
+Proposition 5.1(iii) gives the two H-invariant graphs Γ1 , Γ2 with edge cochains ∂fi +s.
+They are regular by transitivity of H and strongly regular by Result 2.6(ii). Their
+
+16
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+automorphism groups equal H, since H is maximal in G and neither graph can admit
+the 2-transitive group G.
+The involution ρ from Lemma 6.1 centralizes H and lies in P GL(2, q) \ P SL(2, q).
+It therefore sends the complementary two-graph T to T . The relabelled complement
+(Γ1 )ρ is H-invariant and lies in the switching class of T . Its valency differs from that of
+Γ1 by (7), so it equals Γ2 . This also shows that both parameter sets occur.
+Finally, any transitive automorphism group of a graph in this switching class avoids
+P SL(2, q), which is 2-transitive. By Lemma 6.3(iii) it contains a G-conjugate of C.
+After relabelling within G, the graph is C-invariant and therefore equals Γ1 or Γ2 . □
+7. Nonexistence results
+Recall that our aim is to classify all triples (G, H, Γ), where G is a finite 2-transitive
+permutation group, H is a maximal transitive subgroup of G, Γ is a primitive strongly
+regular graph, H = Aut(Γ), and G is the automorphism group of the associated twograph of Γ. (To be more precise, we also require that H does not contain the maximal
+perfect subgroup of G.) Taylor’s theorem [24] restricts the possibilities of G to the
+groups ASp(2m, 2), Sp(2m, 2), P ΓU (3, q), Ree(q), P ΣL(2, q), HS, and Co3 . In this
+section, we prove the following nonexistence results:
+Theorem 7.1. Let the triple (G, H, Γ) be as in Theorem 1.1. Then the following cases
+are not possible.
+(i) q ≥ 5 is odd and P SU (3, q) ◁ G.
+(ii) q = 32e+1 , e ≥ 1, and Ree(q) ◁ G.
+(iii) Co3 ◁ G.
+(iv) G = P Sp(2m, 2), ab = m, b > 1 odd, H = Sp(2a, 2b ) ⋊ Cb .
+(v) G = P Sp(2m, 2), H = Pm is the stabilizer of a maximally totally isotropic subspace.
+(vi) m even, G = P Sp(2m, 2), H = (Sp(m, 2) × Sp(m, 2)) ⋊ C2 .
+Table 4 summarizes the exclusions and the candidates that give the graphs in Table 1.
+Our primary tool is the seminal paper [17] by Liebeck, Praeger, and Saxl, in which
+they list all triples (G, A, B), where G is an almost simple group with socle L, and A
+and B are maximal subgroups of G that do not contain L, and G = AB holds. Here,
+AB = {ab | a ∈ A, b ∈ B}, and G = AB is called a factorization of G. If G acts on
+V , and H is a transitive subgroup of G, then we have the factorization G = Gv H for
+any v ∈ V . Moreover, if G acts primitively and H is maximal, then both factors are
+maximal subgroups. In [17], the authors split the classification of factorizations G = AB
+of almost simple groups into the following subcases:
+(1) infinite families of factorizations with L classical ([17, Tables 1, 2 and 4]);
+(2) exceptional factorizations with L classical ([17, Table 3]);
+(3) factorizations of exceptional simple groups of Lie type ([17, Table 5]);
+(4) factorizations of sporadic groups ([17, Table 6]).
+We focus on almost simple finite groups G acting 2-transitively on V , and we require
+the subgroup H not to contain the socle L of G. In the 2-transitive groups that are
+relevant from our point of view, the stabilizers are as follows:
+G
+Gv
+Sp(2m, 2) O± (2m, 2)
+P ΓU (3, q) parabolic subgroup P1 of order q 3 (q 2 − 1)| Aut(Fq2 )|
+Ree(q)
+parabolic subgroup P of order q 3 (q − 1)| Aut(Fq )|
+P ΣL(2, q) parabolic subgroup P1 of order 12 q(q − 1)| Aut(Fq )|
+HS
+P SU (3, 5) ⋊ C2
+Co3
+M cL ⋊ C2 .
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+17
+
+Table 4. Elimination of candidate triples (G, H, Γ) versus Table 1
+Type
+Affine polar
+Symplectic
+
+Linear
+Unitary
+Ree
+Sporadic
+
+G, H
+ASp(2m, 2),
+H = F2m
+⋊ O± (2m, 2)
+2
+Sp(2m, 2), H = O± (2m, 2)
+Sp(2m, 2), H = Sp(m, 4) ⋊ C2 ,
+m even
+Sp(2m, 2), H = Sp(2a, 2b ) ⋊ Cb ,
+b > 1 odd divisor of m
+Sp(2m, 2), H = Pm
+Sp(2m, 2), H = (Sp(m, 2) ×
+Sp(m, 2)) ⋊ C2 , m even
+Sp(6, 2), H = G2 (2)
+
+Outcome
+survives
+
+Reference
+Table 1, row 1
+
+survives
+survives
+
+Table 1, row 2
+Table 1, row 2
+
+excluded
+
+Thm. 7.1(iv)
+
+excluded
+excluded
+
+Thm. 7.1(v)
+Thm. 7.1(vi)
+
+survives
+
+Sp(8, 2), H = S10
+Sp(8, 2), H = P SL(2, 17)
+
+survives
+survives
+
+P ΣL(2, q), H = C q+1 ⋊ C4e (or
+2
+S5 for q = 9)
+P ΓU (3, q)
+Ree(q) ⋊ Aut(Fq )
+HS, H = M22
+Co3
+
+survives
+
+Table 1, U3 (3)graph
+Table 1, J(10, 3, 1)
+Table 1, graph on
+136 vertices
+Section 6
+
+excluded (q ≥ 5)
+excluded
+survives
+excluded
+
+Thm. 7.1(i)
+Thm. 7.1(ii)
+Table 1, M22 -graph
+Thm. 7.1(iii)
+
+The following two lemmas summarize the relevant information on transitive subgroups
+of these 2-transitive groups. As we can see, the richest subgroup structure belongs to
+the symplectic group P Sp(2m, 2).
+Lemma 7.2. Let L be a finite simple group. Let G be a group such that L ≤ G ≤
+Aut(L). Assume that G acts 2-transitively on the set X.
+(i) If G = HS is the Higman–Sims sporadic simple group and |X| = 176, then, up to
+conjugacy, the unique transitive maximal subgroup of G is M22 .
+(ii) If G = P ΓU (3, 5) = P SU (3, 5) ⋊ S3 acts on its 126 isotropic projective points, no
+maximal subgroup of G avoiding L = P SU (3, 5) is transitive.
+(iii) In the following cases, no maximal subgroup of G avoiding L acts transitively on
+X:
+(a) q > 5 is an odd prime power, L = P SU (3, q), and |X| = q 3 + 1.
+(b) q = 32e+1 , e ≥ 1, L is the Ree group Ree(q), and |X| = q 3 + 1.
+(c) L is Conway’s sporadic simple group Co3 , and |X| = 276.
+Proof. Parts (i) and (iii)(c) follow from Table 6 of [17]. The unitary exclusion for q > 5
+follows from its Tables 1 and 3.
+For (ii), the maximal-subgroup list for P SU (3, 5) ⋊ S3 [25] has only one candidate
+avoiding the socle with order divisible by 126. It is the subgroup of order 126 and
+structure (7:3 × 3):2, the normalizer of a Sylow 7-subgroup. To see that its action is
+intransitive, model the unitary space as F56 over F25 with Hermitian form h(x, y) =
+TrF56 /F25 (xy 125 ). Multiplication by an element of order 7 generates a Sylow 7-subgroup,
+normalized by the semilinear involution x 7→ x125 . This involution fixes F125 pointwise.
+The restriction h(x, x) = TrF125 /F5 (x2 ) on F125 is a ternary quadratic form over F5 and
+has a nonzero zero. Hence the involution fixes an isotropic point. A transitive action of
+a group of order 126 on 126 points would be regular, so this subgroup is intransitive.
+For (iii)(b), write q = 3f with f = 2e + 1 ≥ 3. If a transitive subgroup H avoids L,
+its intersection with L lies in some maximal subgroup M of L, and q 3 + 1 divides f |M |
+
+18
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+since |G/L| divides f . By the maximal-subgroup list in [16], the possible orders of M
+divide
+p
+q 3 (q − 1),
+q(q 2 − 1),
+6(q + 1),
+6(q + 1 ± 3q),
+or |Ree(q0 )| for a proper subfield Fq0 . The factor q 2 − q + 1 of q 3 + 1 is coprime to the
+first three orders and exceeds f . Moreover,
+p
+p
+q 2 − q + 1 = (q + 1 + 3q)(q + 1 − 3q),
+where the two factors are coprime, coprime to 6, and both exceed f . This excludes the
+two torus normalizers. Finally q0 ≤ q 1/3 and |Ree(q0 )| < q07 , giving f |M | < f q 7/3 <
+q 3 + 1. Thus no candidate can be transitive, including when q = 27.
+□
+Lemma 7.3. Let G = Sp(2m, 2) act 2-transitively on V ε of size 22m−1 + ε2m−1 , where
+ε = ±1. Let H be a transitive maximal subgroup of G. Then one of the following occurs:
+(i) H = O−ε (2m, 2);
+(ii) ab = m, b prime, and H = Sp(2a, 2b ) ⋊ Cb ;
+(iii) ε = −1, and H = Pm is the stabilizer of a maximal totally isotropic subspace;
+(iv) ε = −1, m is even, and H = (Sp(m, 2) × Sp(m, 2)) ⋊ C2 is the stabilizer of a
+⊥
+decomposition F2m
+2 = U ⊕ U , where U is a nondegenerate subspace of dimension
+m;
+(v) m = 3 and H = G2 (2) ∼
+= P SU (3, 3) ⋊ C2 ;
+(vi) ε = −1, m = 4, and H = S10 ;
+(vii) ε = +1, m = 4, and H = P SL(2, 17).
+Proof. (i)-(iv) are infinite classes given in [17, Table 1]. [17, Table 2] tells us that for
+q = 2e , A = G2 (q), B = O± (6, q) is an infinite class of maximal factorizations G = AB
+of G = P Sp(6, q). This gives (v) with q = 2 for both ε = ±1. (For ε = −1, |V − | = 28,
+and H = G2 (2) ∼
+= P SU (3, 3) ⋊ C2 is doubly transitive.) (vi) and (vii) are exceptional
+factorizations given in [17, Table 4].
+□
+7.1. Parameters of graphs and two-graphs of symplectic type. The rest of this
+section is devoted to showing that certain classes of transitive subgroups of P Sp(2m, 2)
+cannot act on strongly regular graphs admitting two-graphs of symplectic type.
+Our notation is as usual: m ≥ 3 is an integer, ⟨·, ·⟩ is a nondegenerate symplectic
+bilinear form on F2m
+2 , and G = Sp(2m, 2) is the symplectic group preserving ⟨·, ·⟩.
+We denote by V ± the set of quadratic forms of type ±1, linearizing to ⟨·, ·⟩; G acts
+doubly transitively on both V + and V − . Let T ± = (V ± , T ± ) denote the two-graphs of
+symplectic type with G = Aut(T ± ); their parameters are v ± = |V ± | = 22m−1 ± 2m−1
+and a± = 22m−2 ± 2m−1 − 2; see Table 3. By Result 2.6, the parameters of T ± allow
+for two sets of parameters of strongly regular graphs in the switching class of T ± :
+k1± = 22m−2 − 1,
+
+2m−3
+λ±
+− 2,
+1 =2
+
+2m−3
+µ±
+∓ 2m−2 ;
+1 =2
+
+k2± = 22m−2 ± 3 · 2m−2 − 1,
+
+2m−3
+λ±
+± 3 · 2m−2 − 2,
+2 =2
+
+2m−3
+µ±
+± 2m−1 .
+2 =2
+
+±
+∓
+The first quadruple (v ± , k1± , λ±
+1 , µ1 ) gives the parameters of N O2m (2). If m is even,
+±
+±
+±
+± ±
+then the second quadruple (v , k2 , λ2 , µ2 ) gives the parameters of N Om+1
+(4). If m is
+±
+±
+± ±
+odd, then, in general, it is not known if an srg(v , k2 , λ2 , µ2 ) exists.
+In both cases, the eigenvalues are ∓2m−2 − 1 and ±2m−1 − 1. The corresponding
+multiplicities are
+1
+4
+(8)
+g1± = (2m−1 ± 1)(2m ± 1),
+f1± = (22m−2 − 1),
+3
+3
+1 2m
+2
+±
+±
+±
+±
+(9)
+f2 = f1 + 1 = (2 − 1),
+g2 = g1 − 1 = (2m−2 ± 1)(2m ∓ 1).
+3
+3
+We will use the following observation. If two distinct graphs in the same switching
+class admit a common transitive automorphism group A, the switching set between them
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+19
+
+and its complement form an A-invariant partition into two nonempty parts. Indeed,
+the symmetric difference of the edge sets is the complete bipartite graph across that
+partition. In particular, the action of A admits a system of two blocks and A has a
+quotient of order two.
+7.2. Field extension subgroup H = Sp(2a, 2b ) ⋊ Cb . For each positive divisor b of m,
+write H(b) = Sp(2m/b, 2b ) ⋊ Cb for the field extension subgroup. We choose compatible
+embeddings by viewing the underlying space as F22m and using the trace to F2b of its
+determinant form. In particular, L0 = Sp(2, 2m ) ∼
+= P GL(2, 2m ) is contained in every
+±
+H(b). It acts transitively on V with stabilizers O± (2, 2m ), by the trace identification
+of quadratic forms used in Lemma 8.4. These stabilizers are the dihedral subgroups of
+orders 2(2m ∓ 1).
+Proposition 7.4. Assume that m = ab, b > 1 is odd, and H = Sp(2a, 2b ) ⋊ Cb . There
+is no H-invariant strongly regular graph in the switching class of T ± .
+The cases when m is even or odd require different approaches; the odd case is harder.
+Our method relies on the irreducible characters of P GL(2, q), q even. Jordan and Schur
+computed the character table of P GL(2, q) in 1907, and it appears in many textbooks
+ 
+(see [15]). We use the notation and terminology of [18]. As above, we denote by ac db
+the elements of P GL(2, q). Table 5 shows the structure of the conjugacy classes; Table
+6 is the character table of P GL(2, q), q even. The maps β : F∗q2 /F∗q → C and γ : F∗q → C
+are nontrivial homomorphisms from the cyclic groups of order q ± 1. Moreover, ηβ = ηβ ′
+and νγ = νγ ′ if and only if β ′ (x) = β(x−1 ) and γ ′ (x) = γ(x−1 ). Therefore, the number
+of these characters is 2q and 2q − 1, respectively.
+Table 5. Conjugacy classes in P GL(2, q), q even
+Representative of the
+conjugacy class
+Condition of conjugacy
+
+⌊ 10 01 ⌉
+
+u = ⌊ 10 11 ⌉
+
+dx = ⌊ 10 x0 ⌉
+x ∈ Fq \ {0, 1}
+x = y or x = y −1
+
+Number of such classes
+Size of the conjugacy class
+
+1
+1
+
+1
+q2 − 1
+
+1
+q−1
+2
+q(q + 1)
+
+ 0
+1 
+hr = rq+1
+r+r q
+r ∈ Fq2 \ Fq
+rF∗q = sF∗q or
+rF∗q = s−1 F∗q
+1
+q
+2
+q(q − 1)
+
+Table 6. Character table of P GL(2, q), q even
+
+λ1
+ψ1
+ηβ (β : F∗q2 /F∗q → C)
+νγ (γ : F∗q → C)
+
+1
+1
+q
+q−1
+q+1
+
+u
+1
+0
+-1
+1
+
+dx
+1
+1
+0
+γ(x) + γ(x−1 )
+
+hr
+1
+−1
+−β(r) − β(r−1 )
+0
+
+Table 7. Values of the permutation characters
+
+−
+
+π
+π+
+
+1
+
+u
+
+1
+2 q(q − 1)
+1
+2 q(q + 1)
+
+1
+2q
+1
+2q
+
+dx
+0
+1
+
+hr
+1
+0
+
+20
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+Lemma 7.5. Let U ± be the dihedral subgroup D2(q∓1) of L = P GL(2, q), where q ≥ 8
+is even. Let π ± = 1L
+U ± be the permutation characters of the action of L on the right
+cosets of U ± . Then
+X
+X
+π − = λ1 +
+νγ ,
+π + = λ1 + ψ1 +
+νγ ,
+γ
+
+γ
+
+where the summation is over the nontrivial homomorphisms γ : F∗q → C up to inversion.
+Proof. Table 7 displays the values of the permutation characters π ± . We immediately
+have π + − π − = ψ1 . Straightforward computation shows
+⟨π − , λ1 ⟩ = ⟨π − , νγ ⟩ = 1
+for all nontrivial homomorphisms γ : F∗q → C. Since the number of characters νγ is
+P
+q
+−
+□
+γ νγ .
+2 − 1, and their degree is q + 1, we have π = λ1 +
+Proposition 7.6. Let q ≥ 8 be a power of 2, and let Γ be a strongly regular graph
+admitting the coset action of P GL(2, q) on U ± from Lemma 7.5. Write v = 12 q(q ± 1)
+and let f, g be the multiplicities of the restricted eigenvalues of Γ.
+(1) If v = 21 q(q − 1), then both f, g are divisible by q + 1.
+(2) If v = 12 q(q + 1), then exactly one of f, g is divisible by q + 1.
+Proof. Let r, s be restricted eigenvalues of Γ, with eigenspaces R, S. Then R, S are
+P GL(2, q)-modules, and we have the decomposition Cv = ⟨j⟩ ⊕ R ⊕ S, where j is the
+all-one vector of dimension v. In particular, R and S do not have the trivial module
+as an irreducible summand. If v = 12 q(q − 1), then both characters χR , χS are the sum
+of irreducible characters of degree q + 1 by Lemma 7.5. Therefore, f = dim(S) and
+g = dim(R) are divisible by q + 1. If v = 21 q(q + 1), then exactly one of χR , χS has a
+q-dimensional irreducible summand, while the other has only irreducible summands of
+degree q + 1. This proves the proposition.
+□
+We are now able to prove the nonexistence result for H(b) when b is an odd integer.
+Proof of Proposition 7.4. Let b > 1 be an odd divisor of the integer m, and Γ be a
+putative H(b)-invariant strongly regular graph in the switching class of T ± .
+Case 1: m is odd. The coset action of L0 = Sp(2, 2m ) satisfies the hypotheses of
+Proposition 7.6. The possible multiplicities of the eigenvalues of Γ are given in (8) and
+(9). The numerator of f1± = (2m − 2)(2m + 2)/3 is congruent to −3 modulo 2m + 1, so
+f1± is not divisible by 2m + 1. Also,
+1
+f2± = (2m − 1)(2m + 1) is divisible by 2m + 1 ⇐⇒ 3 | 2m − 1 ⇐⇒ m is even.
+3
+This shows that Γ cannot be in the switching class of T − . Assume that Γ is in the
+switching class of T + . Then g2+ = 23 (2m−2 + 1)(2m − 1) is not divisible by 2m + 1, and
+1 m−1
+(2
++ 1)(2m + 1) is divisible by 2m + 1 ⇐⇒ 3 | 2m−1 + 1 ⇐⇒ m is even.
+3
+Hence, we have a contradiction to Proposition 7.6.
+±
+Case 2: m is even. The switching class of T ± contains ∆ = N Om+1
+(4) with
+automorphism group H(2) = Sp(m, 4) ⋊ C2 . By the compatible embeddings above, L0
+fixes both Γ and ∆. The dihedral point stabilizers are maximal in L0 by Dickson’s list
+[11, Theorem 2.1], so L0 acts primitively. The observation at the end of the preceding
+subsection implies Γ = ∆.
+However, Sp(2a, 2b ) is simple and could lie in H(2) only by lying in its F4 -linear
+subgroup Sp(m, 4). The centralizer of Sp(2a, 2b ) in the F2 -endomorphism algebra is the
+scalar field F2b . Indeed, an endomorphism commuting with all symplectic transvections
+preserves every F2b -line, since each line occurs as the image of a transvection minus the
+g1+ =
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+21
+
+identity. Additivity applied to two independent vectors then forces the endomorphism
+to be scalar. If Sp(2a, 2b ) lay in Sp(m, 4), its centralizer would contain the F4 scalars,
+which is impossible for odd b. Thus H(b) cannot fix ∆.
+□
+7.3. Stabilizer H = Pm of a maximal totally isotropic subspace. We say that a
+subspace U ≤ F2m
+is totally isotropic if, for any two vectors x, y ∈ U , the bilinear form
+2
+⟨x, y⟩ = 0 holds. Then dim(U ) ≤ m, and if dim(U ) = m, then U is a maximal totally
+isotropic subspace. Maximal totally isotropic subspaces are in the same G-orbit. The
+stabilizer of a maximal totally isotropic subspace in G is the mth parabolic subgroup
+Pm of G. By Lemma 7.3(iii), Pm is a maximal subgroup acting transitively on V − .
+Proposition 7.7. There is no Pm -invariant strongly regular graph in the switching class
+of T − .
+Proof. The main ingredient of the proof is a subgroup L of G with the following properties:
+(1) L is contained in a (conjugate of) Pm and O+ (2m, 2).
+(2) L is simple.
+(3) L is transitive on V − .
+We first show that (1)-(3) imply the proposition. Suppose that Γ is a Pm -invariant graph
++
+in the switching class of T − . In the same switching class, let ∆ = N O2m
+(2) with full
++
+automorphism group O (2m, 2). A suitable conjugate of Pm may be used by relabelling
+Γ inside G. The group L fixes both graphs. By the switching-set observation above,
+simplicity and transitivity of L imply Γ = ∆. But Pm cannot lie in O+ (2m, 2), since
+2
+the powers of 2 dividing their orders are 2m and 2m(m−1)+1 , respectively.
+To construct L, we use the hyperbolic quadratic form
+Q+ (x1 , . . . , x2m ) = x1 xm+1 + · · · + xm x2m .
+Put
+L=
+
+
+
+
+A
+0
+|
+A
+∈
+GL(m,
+2)
+.
+0 A−t
+
+Clearly, L ∼
+= GL(m, 2) is simple, L preserves Q+ , and L fixes the maximal totally
+isotropic subspace x1 = · · · = xm = 0. To show (3), we compute the stabilizer K of the
+elliptic quadratic form
+Q− (x1 , . . . , x2m ) = x21 + x1 xm+1 + x2m+1 + x2 xm+2 + · · · + xm x2m
+
+
+A
+0
+in L. The element M =
+preserves Q− if and only if both A and At preserve
+0 A−t
+
+
+1 0
+m
+the hyperplane x1 = 0 of F2 . This happens if and only if A =
+with B ∈
+0 B
+m
+m−1
+GL(m − 1, 2). As |GL(m, 2) : GL(m − 1, 2)| = (2 − 1)2
+, the L-orbit of Q− has
+−
+2m−1
+m−1
+length |V | = 2
+−2
+, proving transitivity.
+□
+7.4. Stabilizer H = (Sp(m, 2) × Sp(m, 2)) ⋊ C2 of a decomposition. The subspace
+U ≤ F2m
+is nondegenerate if the restriction of ⟨·, ·⟩ to U is nondegenerate. Equivalently,
+2
+U ∩ U ⊥ = 0. Such a subspace has even dimension. Assume that m is even, and let U be
+a nondegenerate subspace of dimension m. Then F2m
+= U ⊕ U ⊥ . Let S{U,U ⊥ } denote
+2
+∼
+the stabilizer of this decomposition. Then S{U,U ⊥ } = (Sp(m, 2) × Sp(m, 2)) ⋊ C2 . By
+Lemma 7.3(iv), it is a maximal subgroup acting transitively on V − .
+Proposition 7.8. Assume that m is even. There is no S{U,U ⊥ } -invariant primitive
+strongly regular graph in the switching class of T − .
+
+22
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+⊥
+Proof. In this proof, we will use quadratic forms on F2m
+2 , U , and U . We always assume
+that these forms linearize to ⟨·, ·⟩ or its restriction. Any quadratic form Q defines the
+forms Q1 = Q|U and Q2 = Q|U ⊥ . All vectors x decompose as x = u1 + u2 with u1 ∈ U ,
+u2 ∈ U ⊥ , and Q(x) = Q1 (u1 ) + Q2 (u2 ). This implies that Q1 , Q2 determine Q uniquely.
+Using the standard form of quadratic forms over finite fields, it is immediate that Q is
+elliptic whenever Q1 and Q2 have different types. Counting the pairs (Q1 , Q2 ) of different
+˙ 2 , where P1 is the set
+type quadratic forms, we obtain a bijection between V − and P1 ∪P
+of pairs (Q1 , Q2 ) with Q1 an elliptic quadratic form on U , Q2 a hyperbolic quadratic
+form on U ⊥ , and P2 is the set of pairs (Q1 , Q2 ) with Q1 a hyperbolic quadratic form
+on U , Q2 an elliptic quadratic form on U ⊥ . The group S{U,U ⊥ } preserves the partition
+˙ 2 and acts transitively on P1 and P2 . Even more is true: fix a pair (Q1 , Q2 ) ∈ P1 ;
+P1 ∪P
+it has a stabilizer H = O− (m, 2) × O+ (m, 2) in S{U,U ⊥ } . As O− (m, 2) is transitive on
+the set of hyperbolic quadric forms on U , and O+ (m, 2) is transitive on the set of elliptic
+quadratic forms on U ⊥ , we obtain that H acts transitively on P2 .
+Let Γ be an S{U,U ⊥ } -invariant primitive strongly regular graph in the switching class
+of T − . By the last observation, a vertex in P1 is adjacent to all or none of P2 . The
+subgroup Sp(m, 2) × Sp(m, 2) is transitive on each part, so there are either no edges or
+all edges across the partition. In the first case Γ is disconnected, and in the second case
+Γ is disconnected. Each contradicts primitivity.
+□
+
+7.5. Proof of the main nonexistence result.
+Proof of Theorem 7.1. Parts (i), (ii) and (iii) follow from Lemma 7.2(ii) and (iii). For
+(iv)–(vi), replace Γ by its complement if needed to work with the indicated symplectic
+two-graph T ± . Now apply Propositions 7.4, 7.7, and 7.8, respectively.
+□
+8. Uniqueness results
+In this section, we deal with the question of the uniqueness of the strongly regular
+graph Γ when its associated two-graph T , the automorphism group G = Aut(T ), and the
+transitive maximal subgroup H ≤ G are given. At the end of the section, we complete
+the proof of the main result Theorem 1.1.
+8.1. Uniqueness of affine polar graphs. Let T be the affine two-graph with G =
+ASp(2m, 2) for m ≥ 2. When we plug in the two-graph parameters v = 22m , a =
+22m−1 − 2 from Table 3 into the formulas of Result 2.6(ii), we obtain the parameters
+v = 22m ,
+
+k = 22m−1 ± 2m−1 − 1,
+
+λ = 22m−2 ± 2m−1 − 2,
+
+µ = 22m−2 ± 2m−1
+
+±
+±
+of the affine polar graphs V O2m
+(2). Recall that the vertex set of V O2m
+(2) is F2m
+2 , and
+adjacency is defined by Q(x + y) = 0, where Q(x) is a nondegenerate quadratic form of
+type ±1; see Section 4. We aim to show that these graphs are the only strongly regular
+graphs Γ in the switching class of T such that Aut(Γ) is a transitive maximal subgroup
+of G. We first classify the transitive maximal subgroups of G.
+
+Lemma 8.1. Let G = ASp(2m, 2) act 2-transitively on V = F2m
+2 . Let N be the regular
+normal subgroup of G, and S = G0 ∼
+= Sp(2m, 2) the stabilizer of 0 ∈ V . If H is
+a transitive maximal subgroup of G, then N ≤ H, H = N T , where T is a maximal
+subgroup of S.
+Proof. Assume that N ̸≤ H. As H is maximal, G = N H. The intersection N ∩ H is
+normal in both N and H, hence in G. Since N is minimal normal, N ∩ H = 1 and
+H ∼
+= Sp(2m, 2). If m ≥ 3, an index 22m subgroup of the simple group Sp(2m, 2) is
+ruled out by [13, Theorem 1]. If m = 2, an index 16 subgroup of Sp(4, 2) ∼
+= S6 would
+have order 45. Its Sylow 5-subgroup would be normal, which is impossible since the
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+23
+
+normalizer of a subgroup generated by a 5-cycle in S6 has order 20. Thus N ≤ H. The
+quotient H/N corresponds to a maximal subgroup T of S and H = N T .
+□
+Proposition 8.2. Let m ≥ 2, G = ASp(2m, 2), and H a transitive maximal subgroup
+of G. Let T be the affine two-graph of regularity 22m−1 − 2, and Γ a strongly regular
+graph in its switching class with Aut(Γ) = H. Then, for some ϕ ∈ {±1}, we have
+ϕ
+ϕ
+∼
+H∼
+= F2m
+2 ⋊ O (2m, 2) and Γ = V O2m (2).
+Proof. Choose ϵ such that Γ has parameters
+(22m , 22m−1 + ϵ2m−1 − 1, 22m−2 + ϵ2m−1 − 2, 22m−2 + ϵ2m−1 ).
+−ϵ
+Having the same associated two-graph, we can switch Γ to V O2m
+(2) using a set S.
+We can assume 0 ∈ S by taking the complement of S if necessary. By Result 2.4, the
+valencies differ and |S| = 22m−1 .
+−ϵ
+By Lemma 8.1, both Aut(Γ) and Aut(V O2m
+(2)) contain the minimal normal sub−ϵ
+group N of G. This means that N leaves the two edge sets E(Γ), E(V O2m
+(2)) invariant.
+−ϵ
+This implies that the symmetric difference of E(Γ) and E(V O2m (2)) is N -invariant as
+˙
+well. Since S is a switching set, this implies that N preserves the partition V = S ∪S.
+Fix arbitrary elements w, z ∈ S. The translation x 7→ x + w is an element of N , which
+leaves S invariant by 0, w ∈ S. Hence, w + z ∈ S, and S is an F2 -linear subspace. As
+|S| = 22m−1 , S has codimension 1, and there is a linear functional α : V → F2 such that
+S = ker(α).
+−ϵ
+Adjacency in V O2m
+(2) is given by Q(x + y) = 0, where Q(x) is a nondegenerate
+quadratic form of type −ϵ. Define the quadratic form
+
+Q∗ (x) = Q(x) + α(x)2 = Q(x) + α(x).
+On the one hand, Q and Q∗ polarize to the same symplectic form; hence, Q∗ defines a
+ϕ
+strongly regular affine polar graph ∆ ∼
+= V O2m (2) in the switching class of T , ϕ = ±1.
+On the other hand,
+0 = Q∗ (x + y) = Q(x + y) + α(x) + α(y)
+−ϵ
+if and only if either x, y are adjacent in V O2m
+(2) and lie in the same part of the partition,
+−ϵ
+or they are nonadjacent in V O2m (2) and lie in different parts. For distinct x, y, this is
+ϕ
+ϕ
+□
+exactly adjacency in Γ. Hence Γ ∼
+= V O2m (2) and H ∼
+= F2m
+2 ⋊ O (2m, 2).
+
+8.2. Uniqueness in two-graphs of symplectic type. We already know four infinite
+±
+classes of strongly regular graphs associated with symplectic two-graphs: N O2m
+(2) and
+±
+N O2m+1 (4). In this subsection, we prove that, besides these classes, precisely three
+further graphs exist. By Section 7, we have a relatively short list of transitive maximal
+subgroups of P Sp(2m, 2). To find the graphs that admit these subgroups as the automorphism groups, we will determine their rank and the orbit lengths of the stabilizers.
+As in Section 7, m ≥ 3 is an integer, ⟨·, ·⟩ is a nondegenerate symplectic bilinear form
+±
+on F2m
+2 , and G = Sp(2m, 2) is the symplectic group preserving ⟨·, ·⟩. We denote by V
+the set of quadratic forms of type ±1, linearizing to ⟨·, ·⟩; G acts doubly transitively on
+both V + and V − .
+Let H be a transitive maximal subgroup of G. By Theorem 7.1 and Lemma 7.3, one
+of the following holds:
+(A) H = O± (2m, 2).
+(B) m is even, and H = Sp(m, 4) ⋊ C2 .
+(C) m = 3, and H = G2 (2) ∼
+= P SU (3, 3) ⋊ C2 .
+(D) m = 4, G acts on 120 points, and H = S10 .
+(E) m = 4, G acts on 136 points, and H = P SL(2, 17).
+
+24
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+Consider the exceptional cases (C), (D), and (E). The action of G2 (2) on 28 vertices
+is 2-transitive, which leaves its primitive action on 36 vertices. The action of S10 on
+the 3-subsets of a 10-set is primitive. The switching-set observation in Section 7 gives
+uniqueness for each of these two primitive actions once the graph has been identified. For
+P SL(2, 17), GAP [10] computations give uniqueness up to isomorphism. Proposition 3.1
+identifies the associated two-graphs, with the complement of the U3 (3)-graph used for
+the representative T + . We now treat the infinite classes (A) and (B).
+Lemma 8.3. The subgroup A = O± (2m, 2) of P Sp(2m, 2) is transitive of rank 3 on
+V ∓.
+Proof. Let Q be the quadratic form associated with A = Oϵ (2m, 2). The action of A
+on V −ϵ is equivalent to its linear action on {x | Q(x) = 1}. Take vectors x, y, x′ , y ′
+with x ̸= y, x′ ̸= y ′ , and Q(x) = Q(y) = Q(x′ ) = Q(y ′ ) = 1. By Witt’s lemma, the
+map x 7→ x′ , y 7→ y ′ extends to an element of A if and only if Q(x + y) = Q(x′ + y ′ ).
+These two values both occur because the tangent graph is nontrivial. Thus there are
+two off-diagonal orbitals and the rank is three.
+□
+Lemma 8.4. Let m = ab, q = 2b , and ϵ ∈ {1, −1}.
+(i) The field extension subgroup B = Sp(2a, q) acts transitively on both V + and V − .
+(ii) For xϵ ∈ V ϵ , the stabilizer Bxϵ is isomorphic to Oϵ (2a, q).
+(iii) On V ϵ , the point stabilizer has the singleton orbit, a nonzero singular orbit of size
+(q a−1 + ϵ)(q a − ϵ) if this number is positive, and q/2 − 1 further orbits of size
+q a−1 (q a − ϵ).
+Proof. Let Q be a quadratic form of type ϵ over Fq , with associated symplectic form
+⟨·, ·⟩q . Taking the absolute trace gives a bijection from the Fq -quadratic forms with
+this polar form to the F2 -quadratic forms with polar form Tr⟨·, ·⟩q . This bijection is
+B-equivariant and preserves type [19, Lemma 4.6]. Transitivity and the point stabilizer
+follow from the classification of the forms over Fq .
+In the linear coordinates given by
+Qu (x) = Q(x) + ⟨u, x⟩2q ,
+the stabilizer of Q is Oϵ (2a, q) acting on u. The sign of the character sum of Tr Qu is the
+sign of that of Tr Q multiplied by (−1)Tr Q(u) . Indeed, Tr(z 2 ) = Tr(z), and completing
+the square replaces x by x + u in the sum. Thus Qu belongs to the same type as Q if
+and only if Tr Q(u) = 0.
+By Witt’s lemma, the orbits of Oϵ (2a, q) on vectors are the singleton {0} and the
+nonempty level sets of Q on nonzero vectors. The number of nonzero singular vectors is
+(q − 1)|Qϵ | = q 2a−1 − 1 + ϵq a−1 (q − 1) = (q a−1 + ϵ)(q a − ϵ),
+where Qϵ is the projective quadric of Q. All nonzero levels have the same size because
+squaring permutes F∗q . Subtracting the zero level from q 2a and dividing by q − 1 gives
+q a−1 (q a − ϵ). Of these nonzero levels, exactly q/2 − 1 have absolute trace zero.
+□
+Proposition 8.5. Let Γ be a strongly regular graph in the switching class of T ϵ on V ϵ ,
+with m ≥ 3 and ϵ ∈ {1, −1}.
+(i) If Aut(Γ) is conjugate in G to the orthogonal subgroup O−ϵ (2m, 2) from Lemma 7.3,
+−ϵ
+then Γ ∼
+(2).
+= N O2m
+(ii) If m is even and Aut(Γ) is conjugate in G to the field extension subgroup Sp(m, 4)⋊
+ϵ
+C2 , then Γ ∼
+(4).
+= N Om+1
+Proof. In (i), the subgroup is of rank three by Lemma 8.3. Its nontrivial invariant graphs
+−ϵ
+are the known graph N O2m
+(2) and its complement. Exactly one has two-graph T ϵ .
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+25
+
+In (ii), set a = m/2 and q = 4 in Lemma 8.4. The Sp(m, 4) point stabilizer has two
+nontrivial orbits, of sizes
+22m−2 + ϵ 3 · 2m−2 − 1
+
+and
+
+2m−2 (2m − ϵ).
+
+The first size is k2ϵ . Neither size equals the other feasible valency k1ϵ = 22m−2 − 1. Thus
+ϵ
+the neighbourhood is precisely the first orbit. Since N Om+1
+(4) realizes that orbit, this
+determines Γ up to isomorphism.
+□
+8.3. Proof of the main theorem.
+Proof of Theorem 1.1. Let Γ, T , H, and G satisfy the hypotheses of the theorem. If T
+were trivial, then Γ would be switching equivalent to the empty or complete graph. It
+would be complete bipartite or a union of at most two cliques, contrary to primitivity.
+We may therefore apply Taylor’s classification. We may also replace Γ by its complement
+to work with the representative T of either complementary pair in that classification.
+In affine polar type the assertion follows from Proposition 8.2. In linear type, (7)
+forces q to be a square, and Lemma 6.3 forces the characteristic to be 3 modulo 4. For
+q = 9 the result is the Petersen graph up to complementation. For q > 9 it follows
+from Theorem 6.4. Theorem 7.1(i)–(iii) excludes the unitary type, the Ree type, and
+the action of Co3 . For G = HS, the only transitive maximal subgroup up to conjugacy
+is M22 . The known graph from Section 3.4.6 has the required two-graph. Since M22 is
+simple and transitive, the switching-set observation in Section 7 shows that it fixes only
+that graph in this switching class.
+For symplectic type, Lemma 7.3 gives the transitive maximal subgroups and Theorem 7.1(iv)–(vi) excludes three families. Proposition 8.5 treats the orthogonal and F4
+field extension subgroups. The remaining cases are G2 (2) on 36 vertices, S10 on 120 vertices, and P SL(2, 17) on 136 vertices. Proposition 3.1 identifies their switching classes.
+The prescribed subgroup fixes only one graph in the indicated switching class in each
+case, as shown in Section 8.2.
+□
+Acknowledgments
+We thank Pál Hegedüs (Budapest University of Technology and Economics, Hungary)
+and Peter Müller (University of Würzburg, Germany) for helpful discussions. The first
+author is supported by an NSERC Discovery Grant. The second author is supported by
+the National Research, Development and Innovation Fund of the Ministry for Innovation
+and Technology of Hungary under grant SNN 152582. The research of the third author
+was supported by the Italian National Group for Algebraic and Geometric Structures
+and their Applications (GNSAGA - INdAM) and by the project SID Linear Algebra
+methods in Combinatorics and Industrial Engineering: Coding Theory, Graphs and their
+interest in Assembly Line Problems CUP C33C25001110005 of Dipartimento di Tecnica
+e Gestione dei Sistemi Industriali of the Università degli Studi di Padova.
+AI Declaration
+The authors used OpenAI’s ChatGPT (Codex) in revising this manuscript. It reviewed the mathematical arguments, identified gaps, and helped develop and draft revised proofs. This included the uniqueness proof for the linear family, the treatment of
+the unitary case q = 5 and the Ree case q = 27, and the symplectic orbit count. It also
+contributed the direct switching argument for J(10, 3, 1), and assisted with editing the
+LATEX source. The authors are responsible for the final manuscript, including its proofs
+and computational claims.
+
+26
+
+ROBERT F. BAILEY, GÁBOR P. NAGY, AND VALENTINO SMALDORE
+
+References
+[1] R. F. Bailey. On strongly regular graphs with 136 vertices, 2022. Talk given in Combinatorics 2022,
+Mantua.
+[2] A. E. Brouwer. Polarities of G. Higman’s symmetric design and a strongly regular graph on 176
+vertices. Aequationes Math., 25(1):77–82, 1982.
+[3] A. E. Brouwer and W. H. Haemers. Spectra of graphs. Universitext. Springer, New York, 2012.
+[4] A. E. Brouwer and H. Van Maldeghem. Strongly regular graphs, volume 182 of Encyclopedia of
+Mathematics and its Applications. Cambridge University Press, Cambridge, 2022.
+[5] P. J. Cameron. Finite permutation groups and finite simple groups. Bull. London Math. Soc.,
+13(1):1–22, 1981.
+[6] K. Coolsaet and J. Degraer. Using algebraic properties of minimal idempotents for exhaustive
+computer generation of association schemes. Electron. J. Combin., 15(1):Research Paper 30, 16,
+2008.
+[7] D. Crnković, N. Mostarac, and A. Švob. Distance-regular graphs and new block designs obtained
+from the Mathieu groups. Appl. Algebra Engrg. Comm. Comput., 35(2):177–194, 2024.
+[8] D. Crnković and A. Švob. Transitive t-designs and strongly regular graphs constructed from linear
+groups L(2, q), q ≤ 23. Int. J. Group Theory, 8(3):43–64, 2019.
+[9] J. Degraer and K. Coolsaet. Classification of some strongly regular subgraphs of the McLaughlin
+graph. Discrete Math., 308(2-3):395–400, 2008.
+[10] The GAP Group. GAP – Groups, Algorithms, and Programming, Version 4.16.1, 2026. https:
+//www.gap-system.org.
+[11] M. Giudici. Maximal subgroups of almost simple groups with socle PSL(2, q). https://arxiv.org/
+abs/math/0703685, 2007. ArXiv preprint.
+[12] J.-M. Goethals and J. J. Seidel. Strongly regular graphs derived from combinatorial designs. Canadian J. Math., 22:597–614, 1970.
+[13] R. M. Guralnick. Subgroups of prime power index in a simple group. J. Algebra, 81(2):304–311,
+1983.
+[14] W. H. Haemers and E. Kuijken. The Hermitian two-graph and its code. Linear Algebra Appl.,
+356(1):79–93, 2002.
+[15] G. D. James and M. W. Liebeck. Representations and characters of groups. Cambridge Mathematical Textbooks. Cambridge University Press, Cambridge, 2nd ed., digit. pr. edition, 2009. Includes
+bibliographical references and index. - Previous ed.: 1993.
+[16] P. B. Kleidman. The maximal subgroups of the Chevalley groups G2 (q) with q odd, the Ree groups
+2 G (q), and their automorphism groups. J. Algebra, 117(1):30–71, 1988.
+2
+[17] M. W. Liebeck, C. E. Praeger, and J. Saxl. The maximal factorizations of the finite simple groups
+and their automorphism groups. Mem. Amer. Math. Soc., 86(432):iv+151, 1990.
+[18] K. Meagher and P. Spiga. An Erdős–Ko–Rado theorem for the derangement graph of P GL(2, q)
+acting on the projective line. J. Combin. Theory Ser. A, 118(2):532–544, Feb. 2011.
+[19] G. P. Nagy and V. Smaldore. Switching equivalence of strongly regular polar graphs. Algebr. Comb.,
+9(1):289–305, 2026.
+[20] J. J. Seidel. Graphs and two-graphs. In Proceedings of the Fifth Southeastern Conference on Combinatorics, Graph Theory and Computing (Florida Atlantic Univ., Boca Raton, Fla., 1974), Congress. Numer., No. X, pages 125–143. Utilitas Math., Winnipeg, MB, 1974.
+[21] L. H. Soicher. GRAPE, GRaph Algorithms using PErmutation groups, Version 4.9.3. https://
+gap-packages.github.io/grape, 2025. GAP package.
+[22] D. E. Taylor. Some topics in the theory of finite groups. D.Phil. thesis, University of Oxford, 1971.
+[23] D. E. Taylor. Regular 2-graphs. Proc. London Math. Soc. (3), 35(2):257–274, 1977.
+[24] D. E. Taylor. Two-graphs and doubly transitive groups. J. Combin. Theory Ser. A, 61(1):113–122,
+1992.
+[25] R. Wilson, P. Walsh, J. Tripp, I. Suleiman, R. Parker, S. Norton, S. Nickerson, S. Linton, J. Bray,
+and R. Abbott. Atlas of finite group representations - version 3. https://brauer.maths.qmul.ac.
+uk/Atlas/v3, 2005. Last updated September 2022, no longer maintained.
+[26] R. A. Wilson. The finite simple groups, volume 251 of Graduate Texts in Mathematics. SpringerVerlag London, Ltd., London, 2009.
+
+STRONGLY REGULAR GRAPHS WITH 2-TRANSITIVE TWO-GRAPHS
+
+27
+
+School of Science and the Environment (Mathematics), Memorial University–Grenfell
+Campus, 20 University Drive, Corner Brook, NL A2H 6P9, Canada.
+Email address: robert.bailey@mun.ca
+Bolyai Institute, University of Szeged, Aradi Vértanúk tere 1, H-6720 Szeged, Hungary.
+Email address: nagyg@math.u-szeged.hu
+Dipartimento di Tecnica e Gestione dei Sistemi Industriali, Università degli Studi di
+Padova, Stradella S. Nicola 3, 36100 Vicenza, Italy.
+Email address: valentino.smaldore@unipd.it
+
+

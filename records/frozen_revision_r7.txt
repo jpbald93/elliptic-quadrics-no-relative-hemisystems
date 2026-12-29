@@ -1,0 +1,8 @@
+revision: r7 (round-4 full review of the r6 text by claude-fable-5-2 applied; Corollary 7.6 added; no other numbered statement's mathematical content changed; not re-reviewed)
+frozen_at: 2026-12-29T22:26:36Z
+PAPER.md sha256: 6489d1de6181f3a0910c47629596f029dd8f80dcaf8fcef518139b9fc283b277
+paper.pdf sha256: e245916a27ba32273a650d5b2d158e5efe01b779950f7ebce8ce949498026936
+paper.tex sha256: 30818ef5526a22ab134ef15f761cc36bf073dea0e4683355857024e41fdb9388
+lean commit: 49bc185b28e961eade1435813016d40bda7e8228
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: r7 applies the round-4 Fable 5.2 full review of the frozen r6 text (21 findings, REVIEW_TRIAGE.md Round 4): q=2 case of Theorem 1.7 cited [T; NS] and multiplicities an independent derivation with no novelty claim; Proposition 7.4 an explicit description (relation to [CP, Theorem 3.3] not determined); Corollary 7.6 added; record/pointer/wording fixes; no other statement's mathematical content changed

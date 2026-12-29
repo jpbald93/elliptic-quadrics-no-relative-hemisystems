@@ -1,0 +1,5 @@
+/home/jackagent/relhemi_repro/mB/relhemi-v4/code/q2_and_q4_v1/relhemi.py:3: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+  |P^perp ∩ R \ {P}| + (q^n+1) [P in R] = (q^n+1) q^(n-1)/2      (eigenvector criterion)
+q=2 n=3: |Q^-|=119 |Q|=63 |O|=56 deg={np.int64(27)} (0.0s)
+spectrum: [(-9.0, 7), (-1.0, 27), (3.0, 21), (27.0, 1)]
+multiplicity of -9 : 7

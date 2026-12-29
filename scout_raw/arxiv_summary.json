@@ -1,0 +1,133 @@
+{
+ "all:\"relative hemisystem\"": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ],
+  [
+   "2016-08-10",
+   "1608.03055v1",
+   "A relative $m$-cover of a Hermitian surface is a relative hemisystem"
+  ],
+  [
+   "2015-04-14",
+   "1504.03435v2",
+   "A note on relative hemisystems of Hermitian generalised quadrangles"
+  ]
+ ],
+ "all:\"relative hemisystems\"": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ],
+  [
+   "2016-08-10",
+   "1608.03055v1",
+   "A relative $m$-cover of a Hermitian surface is a relative hemisystem"
+  ],
+  [
+   "2015-04-14",
+   "1504.03435v2",
+   "A note on relative hemisystems of Hermitian generalised quadrangles"
+  ]
+ ],
+ "all:\"relative m-ovoid\"": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ]
+ ],
+ "all:\"relative m-ovoids\"": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ]
+ ],
+ "all:\"elliptic quadric\" AND all:hemisystem": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ]
+ ],
+ "all:\"Q^-(4n-1\"": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ],
+  [
+   "2016-01-14",
+   "1601.03543v1",
+   "The second largest Erd\u0151s-Ko-Rado sets of generators of the hyperbolic quadrics $\\mathcal{Q}^{+}(4n+1,q)$"
+  ]
+ ],
+ "all:\"Bamberg\" AND all:\"Lansdown\"": [
+  [
+   "2024-07-10",
+   "2407.07352v1",
+   "The synchronisation hierarchy via coherent configurations"
+  ],
+  [
+   "2024-03-26",
+   "2403.17576v2",
+   "Tactical decompositions in finite polar spaces and non-spreading classical group actions"
+  ],
+  [
+   "2023-05-02",
+   "2305.01349v1",
+   "On Bruen chains"
+  ],
+  [
+   "2022-11-04",
+   "2211.02326v2",
+   "Separating rank 3 graphs"
+  ],
+  [
+   "2021-07-12",
+   "2107.05207v2",
+   "Implications of vanishing Krein parameters on Delsarte designs, with applications in finite geometry"
+  ],
+  [
+   "2021-04-27",
+   "2104.13355v2",
+   "Synchronising primitive groups of diagonal type exist"
+  ],
+  [
+   "2017-09-15",
+   "1709.05145v2",
+   "The binary $q$-analogue of the Fano plane has a trivial automorphism group"
+  ],
+  [
+   "2016-12-21",
+   "1612.07187v2",
+   "On $m$-ovoids of regular near polygons"
+  ],
+  [
+   "2016-01-27",
+   "1601.07231v2",
+   "Bruck nets and partial Sherk planes"
+  ]
+ ],
+ "au:Cossidente_A AND all:hemisystem": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ]
+ ],
+ "au:Pavese_F AND all:hemisystem": [
+  [
+   "2016-10-03",
+   "1610.00570v1",
+   "Relative $m$-ovoids of elliptic quadrics"
+  ]
+ ],
+ "au:Smaldore_V": [],
+ "all:\"two-graph\" AND all:\"symplectic\" AND all:\"strongly regular\"": [],
+ "all:\"intriguing set\" AND all:\"elliptic quadric\"": []
+}

@@ -1,0 +1,1 @@
+q=4 N=2: n=120, dim ker(T mod 5)=102, dim (L mod 5)=18 (expected rank of L: multiplicity of -17), Gram mod 5 all zero: True  (0.0s)

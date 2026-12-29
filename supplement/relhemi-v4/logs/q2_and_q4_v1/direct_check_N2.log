@@ -1,0 +1,4 @@
+points of Q^-(5,2): 27
+totally singular subspaces of vector dim 2 : 45
+S y = -(2^N+1) y : True
+(|G minus Pi|, |G ∩ R|) : number of generators -> {(2, 1): 30}  expected |G ∩ R| = 1

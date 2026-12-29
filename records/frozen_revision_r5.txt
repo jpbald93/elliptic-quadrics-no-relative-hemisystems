@@ -1,0 +1,8 @@
+revision: r5 (final; layer 13 redone on the r3 reviewed text, verification paragraph updated; no numbered statement changed; not re-reviewed)
+frozen_at: 2026-12-29T20:58:34Z
+PAPER.md sha256: ebef4a07efe40d0ff9d4a73dd6ea8f3c9bbf7d5b9eb00adea7a8a6a499b24185
+paper.pdf sha256: 1dc196a13a078065abadfea327bc27c54f25d00bdfdc2fe7c6400d905e3f564f
+paper.tex sha256: 5d3a3936d1e1281a45384f4ca94bcbe2dd23d2adcf1f5c0c130e27b733b295c2
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: r4 round-3 review fixes kept; r5 changes only the verification paragraph (§11.1, §11.4) reporting the layer-13 blind restatement redone on r3 (LAYER13_BLIND.md) and the record pointers; no numbered statement changed

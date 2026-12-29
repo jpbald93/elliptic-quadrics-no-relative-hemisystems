@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/R0UneCWtrUi1eUS/K7qBiqKXm8A</id>
+  <title>arXiv Query: search_query=all:"Krein parameters" AND all:Delsarte&amp;id_list=&amp;start=0&amp;max_results=150</title>
+  <updated>2026-12-29T18:31:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Krein+parameters%22+AND+all:Delsarte&amp;start=0&amp;max_results=150&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>150</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2107.05207v2</id>
+    <title>Implications of vanishing Krein parameters on Delsarte designs, with applications in finite geometry</title>
+    <updated>2022-05-05T04:45:36Z</updated>
+    <link href="https://arxiv.org/abs/2107.05207v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.05207v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we show that if $θ$ is a $T$-design of an association scheme $(Ω, \mathcal{R})$, and the Krein parameters $q_{i,j}^h$ vanish for some $h \not \in T$ and all $i, j \not \in T$ ($i, j, h \neq 0$), then $θ$ consists of precisely half of the vertices of $(Ω, \mathcal{R})$ or it is a $T'$-design, where $|T'|&gt;|T|$. We then apply this result to various problems in finite geometry. In particular, we show for the first time that nontrivial $m$-ovoids of generalised octagons of order $(s, s^2)$ do not exist. We give short proofs of similar results for (i) partial geometries with certain order conditions; (ii) thick generalised quadrangles of order $(s,s^2)$; (iii) the dual polar spaces $\mathsf{DQ}(2d, q)$, $\mathsf{DW}(2d-1,q)$ and $\mathsf{DH}(2d-1,q^2)$, for $d \ge 3$; (iv) the Penttila-Williford scheme. In the process of (iv), we also consider a natural generalisation of the Penttila-Williford scheme in $\mathsf{Q}^-(2n-1, q)$, $n\geqslant 3$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-12T05:50:14Z</published>
+    <arxiv:comment>This paper builds on part of the doctoral work of the second author under the supervision of the first. The second author acknowledges the support of an Australian Government Research Training Program Scholarship and Australian Research Council Discovery Project DP200101951</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Jesse Lansdown</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.5383v1</id>
+    <title>Bounds on $s$-distance sets with strength $t$</title>
+    <updated>2010-08-31T18:40:18Z</updated>
+    <link href="https://arxiv.org/abs/1008.5383v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.5383v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A finite set $X$ in the Euclidean unit sphere is called an $s$-distance set if the set of distances between any distinct two elements of $X$ has size $s$. We say that $t$ is the strength of $X$ if $X$ is a spherical $t$-design but not a spherical $(t+1)$-design. Delsarte-Goethals-Seidel gave an absolute bound for the cardinality of an $s$-distance set. The results of Neumaier and Cameron-Goethals-Seidel imply that if $X$ is a spherical 2-distance set with strength 2, then the known absolute bound for 2-distance sets is improved. This bound are also regarded as that for a strongly regular graph with the certain condition of the Krein parameters.
+  In this paper, we give two generalizations of this bound to spherical $s$-distance sets with strength $t$ (more generally, to $s$-distance sets with strength $t$ in a two-point-homogeneous space), and to $Q$-polynomial association schemes.
+  First, for any $s$ and $s-1 \leq t \leq 2s-2$, we improve the known absolute bound for the size of a spherical $s$-distance set with strength $t$. Secondly, for any $d$, we give an absolute bound for the size of a $Q$-polynomial association scheme of class $d$ with the certain conditions of the Krein parameters.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-31T18:40:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Hiroshi Nozaki</name>
+    </author>
+    <author>
+      <name>Sho Suda</name>
+    </author>
+  </entry>
+</feed>

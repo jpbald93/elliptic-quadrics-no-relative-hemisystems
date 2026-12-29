@@ -1,0 +1,8 @@
+revision: r3 (frozen for review round 3; round-1 and round-2 fixes applied)
+frozen_at: 2026-12-29T20:17:30Z
+PAPER.md sha256: 940c35ed5a0d0fa74691c72d3e141fc0912cd2716c82f859a0119386178a81a5
+paper.pdf sha256: fb778576711c453e91efb88f7df72ce9a3f01cb515bc0fefff6ae1bf3316056d
+paper.tex sha256: e8e03c4ae350906fd01a6b6fb5cb9a1ac16559193cf5218b437355882ea6c254
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: round-2 review fixes applied (Seidel sign convention, Theorem 1.6 D and projection, not-formalised lists, N=1 Cor 1.3, Remark 6.4 wording, independent program hardening and (4,3) direct spectrum, errata disclosures, gate 22+3 concordance, records reconciliation)

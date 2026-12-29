@@ -1,0 +1,446 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/BNPHaGer+Tg2H+v2H5K+Y6/8rlo</id>
+  <title>arXiv Query: search_query=all:"intriguing set"&amp;id_list=&amp;start=0&amp;max_results=150</title>
+  <updated>2026-12-29T18:31:24Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22intriguing+set%22&amp;start=0&amp;max_results=150&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>150</opensearch:itemsPerPage>
+  <opensearch:totalResults>18</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2411.16559v3</id>
+    <title>Generalizing the Bierbrauer-Friedman bound for orthogonal arrays</title>
+    <updated>2025-10-30T18:50:11Z</updated>
+    <link href="https://arxiv.org/abs/2411.16559v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.16559v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We characterize mixed-level orthogonal arrays in terms of algebraic designs in a special multigraph. We prove a mixed-level analog of the Bierbrauer-Friedman (BF) bound for pure-level orthogonal arrays and show that arrays attaining it are radius-1 completely regular codes (equivalently, intriguing sets, equitable 2-partitions, perfect 2-colorings) in the corresponding multigraph. For the case when the numbers of levels are powers of the same prime number, we characterize, in terms of multispreads, additive mixed-level orthogonal arrays attaining the BF bound. For pure-level orthogonal arrays, we consider versions of the BF bound obtained by replacing the Hamming graph by its polynomial generalization and show that in some cases this gives a new bound.
+  Keywords: orthogonal array, algebraic t-design, completely regular code, equitable partition, intriguing set, Hamming graph, Bierbrauer-Friedman bound, additive codes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-25T16:46:06Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 93(11) 2025, 4937-4950</arxiv:journal_ref>
+    <author>
+      <name>Denis S. Krotov</name>
+    </author>
+    <author>
+      <name>Ferruh Özbudak</name>
+    </author>
+    <author>
+      <name>Vladimir N. Potapov</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-025-01711-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-025-01711-y" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07883v4</id>
+    <title>Multispreads</title>
+    <updated>2025-06-27T09:17:14Z</updated>
+    <link href="https://arxiv.org/abs/2312.07883v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07883v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Additive one-weight codes over a finite field of non-prime order are equivalent to special subspace coverings of the points of a projective space, which we call multispreads. The current paper is devoted to the characterization of the parameters of multispreads, which is equivalent to the characterization of the parameters of additive one-weight codes and, via duality, of additive completely regular codes of covering radius 1 (intriguing sets). We characterize these parameters for the case of the prime-square order of the field and make a partial characterization for the prime-cube case and the case of the fourth degree of a prime, including a complete characterization for orders 8, 27, and 16.
+  Keywords: spreads, multispreads, additive codes, one-weight codes, completely regular codes, intriguing sets</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-13T04:00:37Z</published>
+    <arxiv:comment>v.4: revised; accepted version. v.3: revised; draft tables removed; unnecessary constructions removed. v.2: section "Dual partitions" added; some cases computationally solved</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <arxiv:journal_ref>Finite Fields Appl. 108 2025, 102675(1-25)</arxiv:journal_ref>
+    <author>
+      <name>Denis S. Krotov</name>
+    </author>
+    <author>
+      <name>Ivan Yu. Mogilnykh</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2025.102675</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2025.102675" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01639v2</id>
+    <title>Stability and Dynamics of Atom-Molecule Superfluids Near a Narrow Feshbach Resonance</title>
+    <updated>2024-07-15T02:21:17Z</updated>
+    <link href="https://arxiv.org/abs/2310.01639v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01639v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent observations of a stable molecular condensate emerging from a condensate of bosonic atoms and related "super-chemical" dynamics have raised an intriguing set of questions. Here we provide a microscopic understanding of this unexpected stability and dynamics in atom-molecule superfluids; we show one essential element behind these phenomena is an extremely narrow Feshbach resonance in $^{133}$Cs at 19.849G. Comparing theory and experiment we demonstrate how this narrow resonance enables the dynamical creation of a large closed-channel molecular fraction superfluid, appearing in the vicinity of unitarity. Theoretically the observed superchemistry (\textit{i.e.}, Bose enhanced reactions of atoms and molecules), is found to be assisted by the formation of Cooper-like pairs of bosonic atoms that have opposite momenta. Importantly, this narrow resonance opens the possibility to explore the quantum critical point of a molecular Bose superfluid and related phenomena which would not be possible near a more typically broad Feshbach resonance.</summary>
+    <category term="cond-mat.quant-gas" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.atom-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-02T21:04:31Z</published>
+    <arxiv:comment>14 pages, 8 figures; close to the published version</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.quant-gas"/>
+    <arxiv:journal_ref>Phys. Rev. A 110, 013306 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Zhiqiang Wang</name>
+    </author>
+    <author>
+      <name>Ke Wang</name>
+    </author>
+    <author>
+      <name>Zhendong Zhang</name>
+    </author>
+    <author>
+      <name>Shu Nagata</name>
+    </author>
+    <author>
+      <name>Cheng Chin</name>
+    </author>
+    <author>
+      <name>K. Levin</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.110.013306</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.110.013306" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.03644v3</id>
+    <title>Multifold 1-perfect codes</title>
+    <updated>2023-12-15T13:57:31Z</updated>
+    <link href="https://arxiv.org/abs/2212.03644v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.03644v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A multifold $1$-perfect code ($1$-perfect code for list decoding) in any graph is a set $C$ of vertices such that every vertex of the graph is at distance not more than $1$ from exactly $μ$ elements of $C$. In $q$-ary Hamming graphs, where $q$ is a prime power, we characterize all parameters of multifold $1$-perfect codes and all parameters of additive multifold $1$-perfect codes. In particular, we show that additive multifold $1$-perfect codes are related to special multiset generalizations of spreads, multispreads, and that multispreads of parameters corresponding to multifold $1$-perfect codes always exist.
+  Keywords: perfect codes, multifold packing, multiple covering, list-decoding codes, additive codes, spreads, multispreads, completely regular codes, intriguing sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-07T13:59:16Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>J. Comb. Des. 32(9) 2024, 546-555</arxiv:journal_ref>
+    <author>
+      <name>Denis S. Krotov</name>
+      <arxiv:affiliation>Sobolev Institute of Mathematics</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1002/jcd.21947</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/jcd.21947" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.09535v3</id>
+    <title>On computing Discretized Ricci curvatures of graphs: local algorithms and (localized) fine-grained reductions</title>
+    <updated>2023-08-11T03:31:27Z</updated>
+    <link href="https://arxiv.org/abs/2208.09535v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.09535v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Characterizing shapes of high-dimensional objects via Ricci curvatures plays a critical role in many research areas in mathematics and physics. However, even though several discretizations of Ricci curvatures for discrete combinatorial objects such as networks have been proposed and studied by mathematicians, the computational complexity aspects of these discretizations have escaped the attention of theoretical computer scientists to a large extent. In this paper, we study one such discretization, namely the Ollivier-Ricci curvature, from the perspective of efficient computation by fine-grained reductions and local query-based algorithms. Our main contributions are the following.
+  (a) We relate our curvature computation problem to minimum weight perfect matching problem on complete bipartite graphs via fine-grained reduction.
+  (b) We formalize the computational aspects of the curvature computation problems in suitable frameworks so that they can be studied by researchers in local algorithms.
+  (c) We provide the first known lower and upper bounds on queries for query-based algorithms for the curvature computation problems in our local algorithms framework. En route, we also illustrate a localized version of our fine-grained reduction.
+  We believe that our results bring forth an intriguing set of research questions, motivated both in theory and practice, regarding designing efficient algorithms for curvatures of objects.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-19T20:02:20Z</published>
+    <arxiv:comment>To appear in the journal "Theoretical Computer Science"</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Bhaskar DasGupta</name>
+    </author>
+    <author>
+      <name>Elena Grigorescu</name>
+    </author>
+    <author>
+      <name>Tamalika Mukherjee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.10115v2</id>
+    <title>On intriguing sets in five classes of strongly regular graphs</title>
+    <updated>2022-04-22T10:26:30Z</updated>
+    <link href="https://arxiv.org/abs/2204.10115v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.10115v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we construct intriguing sets in five classes of strongly regular graphs defined on nonisotropic points of finite classical polar spaces, and determine their intersection numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-21T14:04:20Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Xiufang Sun</name>
+    </author>
+    <author>
+      <name>Jianbing Lu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.06943v2</id>
+    <title>Probing ultra-light axions with the 21-cm Signal during Cosmic Dawn</title>
+    <updated>2022-09-05T16:18:38Z</updated>
+    <link href="https://arxiv.org/abs/2112.06943v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.06943v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ultra-light axions (ULAs) are a promising and intriguing set of dark-matter candidates. We study the prospects to use forthcoming measurements of 21-cm fluctuations from cosmic dawn to probe ULAs. We focus in particular on the velocity acoustic oscillations (VAOs) in the large-scale 21-cm power spectrum, features imprinted by the long-wavelength ($k\sim0.1\,{\rm Mpc}^{-1}$) modulation, by dark-matter--baryon relative velocities, of the small-scale ($k\sim 10-10^3\, {\rm Mpc}^{-1}$) power required to produce the stars that heat the neutral hydrogen. Damping of small-scale power by ULAs reduces the star-formation rate at cosmic dawn which then leads to a reduced VAO amplitude. Accounting for different assumptions for feedback and foregrounds, experiments like HERA may be sensitive to ULAs with masses up to $m_α\approx 10^{-18}\text{eV}$, two decades of mass higher than current constraints.</summary>
+    <category term="astro-ph.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-13T19:00:02Z</published>
+    <arxiv:comment>version 2: Initial conditions improved, qualitative results unchanged, manuscript matches the published PRD version. version 1: 8 pages, 7 figures, comments welcome. Sec. II covers some pedagogical information similar to arXiv:2106.11979</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.CO"/>
+    <author>
+      <name>Selim C. Hotinli</name>
+    </author>
+    <author>
+      <name>David J. E. Marsh</name>
+    </author>
+    <author>
+      <name>Marc Kamionkowski</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.106.043529</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.106.043529" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.00038v2</id>
+    <title>Equitable [[2,10],[6,6]]-partitions of the 12-cube</title>
+    <updated>2023-10-01T14:05:48Z</updated>
+    <link href="https://arxiv.org/abs/2012.00038v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.00038v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe the computer-aided classification of equitable partitions of the $12$-cube with quotient matrix $[[2,10],[6,6]]$, or, equivalently, simple orthogonal arrays OA$(1536,12,2,7)$, or order-$7$ correlation-immune Boolean functions in $12$ variables with $1536$ ones (which completes the classification of unbalanced order-$7$ correlation-immune Boolean functions in $12$ variables). We find that there are $103$ equivalence classes of the considered objects, and there are only two almost-OA$(1536,12,2,8)$ among them. Additionally, we find that there are $40$ equivalence classes of pairs of disjoint simple OA$(1536,12,2,7)$ (equivalently, equitable partitions of the $12$-cube with quotient matrix $[[2,6,4], [6,2,4], [6,6,0]]$) and discuss the existence of a non-simple OA$(1536,12,2,7)$.
+  Keywords: orthogonal arrays, correlation-immune Boolean functions, equitable partitions, perfect colorings, intriguing sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-30T19:00:16Z</published>
+    <arxiv:comment>v2: Section 4 and related data have been added</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Cryptogr. Commun. 16(5) 2024, 975-996</arxiv:journal_ref>
+    <author>
+      <name>Denis S. Krotov</name>
+      <arxiv:affiliation>Sobolev Institute of Mathematics, Novosibirsk, Russia</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1007/s12095-024-00716-z</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s12095-024-00716-z" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.12571v1</id>
+    <title>Crystalline symmetry-protected non-trivial topology in prototype compound BaAl$_4$</title>
+    <updated>2020-07-24T15:24:42Z</updated>
+    <link href="https://arxiv.org/abs/2007.12571v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.12571v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The BaAl$_4$ prototype crystal structure is the most populous of all structure types, and is the building block for a diverse set of sub-structures including the famous ThCr$_2$Si$_2$ family that hosts high-temperature superconductivity and numerous magnetic and strongly correlated electron systems. The MA$_4$ family of materials (M=Sr, Ba, Eu; A=Al, Ga, In) themselves present an intriguing set of ground states including charge and spin orders, but have largely been considered as uninteresting metals. Using electronic structure calculations, symmetry analysis and topological quantum chemistry techniques, we predict the exemplary compound BaAl$_4$ to harbor a three-dimensional Dirac spectrum with non-trivial topology and possible nodal lines crossing the Brillouin zone, wherein one pair of semi-Dirac points with linear dispersion along the $k_z$ direction and quadratic dispersion along the $k_x/k_y$ direction resides on the rotational axis with $C_{4v}$ point group symmetry. Electrical transport measurements reveal the presence of an extremely large, unsaturating positive magnetoresistance in BaAl$_4$ despite an uncompensated band structure, and quantum oscillations and angle-resolved photoemission spectroscopy measurements confirm the predicted multiband semimetal structure with pockets of Dirac holes and a Van Hove singularity (VHS) remarkably consistent with the theoretical prediction. We thus present BaAl$_4$ as a new topological semimetal, casting its prototype status into a new role as building block for a vast array of new topological materials.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-24T15:24:42Z</published>
+    <arxiv:comment>11 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Kefeng Wang</name>
+    </author>
+    <author>
+      <name>Ryo Mori</name>
+    </author>
+    <author>
+      <name>Zhijun Wang</name>
+    </author>
+    <author>
+      <name>Limin Wang</name>
+    </author>
+    <author>
+      <name>Jonathan Han Son Ma</name>
+    </author>
+    <author>
+      <name>Drew W. Latzke</name>
+    </author>
+    <author>
+      <name>David E. Graf</name>
+    </author>
+    <author>
+      <name>Jonathan D. Denlinger</name>
+    </author>
+    <author>
+      <name>Daniel Campbell</name>
+    </author>
+    <author>
+      <name>B. Andrei Bernevig</name>
+    </author>
+    <author>
+      <name>Alessandra Lanzara</name>
+    </author>
+    <author>
+      <name>Johnpierre Paglione</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.01565v1</id>
+    <title>On partisan bias in redistricting: computational complexity meets the science of gerrymandering</title>
+    <updated>2019-10-03T16:11:18Z</updated>
+    <link href="https://arxiv.org/abs/1910.01565v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.01565v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The topic of this paper is "gerrymandering", namely the curse of deliberate creations of district maps with highly asymmetric electoral outcomes to disenfranchise voters, and it has a long legal history. Measuring and eliminating gerrymandering has enormous implications to sustain the backbone of democratic principles of a society. Although there is no dearth of legal briefs involving gerrymandering over many years, it is only more recently that mathematicians and applied computational researchers have started to investigate this topic. However, it has received relatively little attention so far from the computational complexity researchers dealing with theoretical analysis of computational complexity issues, such as computational hardness, approximability issues, etc. There could be many reasons for this, such as descriptions of these problem non-CS non-math (often legal or political) journals that theoretical CS (TCS) people usually do not follow, or the lack of coverage of these topics in TCS publication venues. One of our modest goals in writing this article is to improve upon this situation by stimulating further interactions between the gerrymandering and TCS researchers. To this effect, our main contributions are twofold: (1) we provide formalization of several models, related concepts, and corresponding problem statements using TCS frameworks from the descriptions of these problems as available in existing non-TCS (perhaps legal) venues, and (2) we also provide computational complexity analysis of some versions of these problems, leaving other versions for future research.
+  The goal of writing this article is not to have the final word on gerrymandering, but to introduce a series of concepts, models and problems to the TCS community and to show that science of gerrymandering involves an intriguing set of partitioning problems involving geometric and combinatorial optimization.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-03T16:11:18Z</published>
+    <arxiv:comment>Disclaimer: The authors were not supported, financially or otherwise, by any political party. The research results reported in this paper are purely scientific and reported as they are without any regard to which political party they may be of help (if at all)</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <arxiv:journal_ref>Journal of Combinatorial Optimization, 40(2), 512-546, 2020</arxiv:journal_ref>
+    <author>
+      <name>Tanima Chatterjee</name>
+    </author>
+    <author>
+      <name>Bhaskar DasGupta</name>
+    </author>
+    <arxiv:doi>10.1007/s10878-020-00589-x</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10878-020-00589-x" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.03695v1</id>
+    <title>On intriguing sets of the Penttila-Williford association scheme</title>
+    <updated>2019-02-11T01:21:40Z</updated>
+    <link href="https://arxiv.org/abs/1902.03695v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.03695v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate intriguing sets of an association scheme introduced by Penttila and Williford (2011) that was the basis for their construction of primitive cometric association schemes that are not $P$-polynomial nor the dual of a $P$-polynomial scheme. In particular, we give examples and characterisation results for the four types of intriguing sets that arise in this scheme.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-11T01:21:40Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Klaus Metsch</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.02644v1</id>
+    <title>Intriguing sets in distance regular graphs</title>
+    <updated>2018-09-07T19:16:13Z</updated>
+    <link href="https://arxiv.org/abs/1809.02644v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.02644v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct an infinite family of intriguing sets that are not tight in the Grassmann Graph of planes of PG$(n,q)$, $n\ge 5$ odd, and show that the members of the family are the smallest possible examples if $n\ge 9$ or $q\ge 25$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-07T19:16:13Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Stefaan De Winter</name>
+    </author>
+    <author>
+      <name>Klaus Metsch</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1502.01926v2</id>
+    <title>Weighted Intriguing Sets in Finite Polar Spaces</title>
+    <updated>2015-09-16T12:56:10Z</updated>
+    <link href="https://arxiv.org/abs/1502.01926v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1502.01926v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide new proofs for the non-existence of ovoids in hyperbolic spaces of rank at least four in even characteristic, and for the Hermitian polar space $\mathsf{H}(5, 4)$. We also improve the results of A. Klein on the non-existence of ovoids of Hermitian spaces and hyperbolic quadrics.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-02-06T16:00:06Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.0633v1</id>
+    <title>Thermodynamic Geometry and Hawking Radiation</title>
+    <updated>2010-09-03T11:24:07Z</updated>
+    <link href="https://arxiv.org/abs/1009.0633v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.0633v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work explores the role of thermodynamic fluctuations in the two parameter Hawking radiating black hole configurations. The system is characterized by an ensemble of arbitrary mass and radiation frequency of the black holes. In the due course of the Hawking radiations, we find that the intrinsic geometric description exhibits an intriguing set of exact pair correction functions and global correlation lengths. We investigate the nature of the constant amplitude radiation and find that it's not stable under fluctuations of the mass and frequency. Subsequently, the consideration of the York model decreasing amplitude radiation demonstrates that thermodynamic fluctuations are globally stable in the small frequency region. In connection with quantum gravity refinements, we take an account of the logarithmic correction into the constant amplitude and York amplitude over the Hawking radiation. In both considerations, we notice that the nature of the possible parametric fluctuations may precisely be ascertained without any approximation. In the frequency domain $w \in (0, \infty)$, we observe that both the local and the global thermodynamic fluctuations of the radiation energy flux are stable in the s-channel. The intrinsic geometry exemplifies a definite stability character to the thermodynamic fluctuations, and up to finitely many topological defects on the parametric surface, the notion remains almost the same for both the constant amplitude and the York model. The Gaussian fluctuations over equilibrium radiation energy flux and fluctuating horizon configurations accomplish a well-defined, non-degenerate, curved and regular intrinsic Riemannian manifolds, for all the physically admissible domains of the radiation parameters.
+  PACS numbers: 04.70.-s: Physics of black holes; 04.70.-Bw: Classical black holes; 04.70.Dy Quantum aspects of black holes, evaporation, thermodynamics; 04.60.Cf Gravitational aspects of string theory.
+  Keywords: Quantum Gravity, Hawking Radiation; Horizon Perturbations; Vaidya Geometry; York Model; Statistical Fluctuations; Thermodynamic Configurations</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-03T11:24:07Z</published>
+    <arxiv:comment>38 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 1011:030,2010</arxiv:journal_ref>
+    <author>
+      <name>S. Bellucci</name>
+    </author>
+    <author>
+      <name>B. N. Tiwari</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP11(2010)030</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP11(2010)030" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0910.5314v3</id>
+    <title>An Exact Fluctuating 1/2-BPS Configuration</title>
+    <updated>2010-04-16T08:21:12Z</updated>
+    <link href="https://arxiv.org/abs/0910.5314v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0910.5314v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This work explores the role of thermodynamic fluctuations in the two parameter giant and superstar configurations characterized by an ensemble of arbitrary liquid droplets or irregular shaped fuzzballs. Our analysis illustrates that the chemical and state-space geometric descriptions exhibit an intriguing set of exact pair correction functions and the global correlation lengths. The first principle of statistical mechanics shows that the possible canonical fluctuations may precisely be ascertained without any approximation. Interestingly, our intrinsic geometric study exemplifies that there exist exact fluctuating 1/2-BPS statistical configurations which involve an ensemble of microstates describing the liquid droplets or fuzzballs. The Gaussian fluctuations over an equilibrium chemical and state-space configurations accomplish a well-defined, non-degenerate, curved and regular intrinsic Riemannian manifolds for all physically admissible domains of black hole parameters. An explicit computation demonstrates that the underlying chemical correlations involve ordinary summations, whilst the state-space correlations may simply be depicted by standard polygamma functions. Our construction ascribes definite stability character to the canonical energy fluctuations and to the counting entropy associated with an arbitrary choice of excited boxes from an ensemble of ample boxes constituting a variety of Young tableaux.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-10-28T09:25:06Z</published>
+    <arxiv:comment>Minor changes, added references, 30 pages, 4 figures, PACS numbers: 04.70.-s: Physics of black holes; 04.70.-Bw: Classical black holes; 04.50.Gh Higher-dimensional black holes, black strings, and related objects; 04.60.Cf Gravitational aspects of string theory, accepted for publication in JHEP</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 1005:023,2010</arxiv:journal_ref>
+    <author>
+      <name>Stefano Bellucci</name>
+    </author>
+    <author>
+      <name>Bhupendra Nath Tiwari</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP05(2010)023</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP05(2010)023" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0812.2871v1</id>
+    <title>Intriguing sets of partial quadrangles</title>
+    <updated>2008-12-15T17:29:34Z</updated>
+    <link href="https://arxiv.org/abs/0812.2871v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0812.2871v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The point-line geometry known as a \textit{partial quadrangle} (introduced by Cameron in 1975) has the property that for every point/line non-incident pair $(P,\ell)$, there is at most one line through $P$ concurrent with $\ell$. So in particular, the well-studied objects known as \textit{generalised quadrangles} are each partial quadrangles. An \textit{intriguing set} of a generalised quadrangle is a set of points which induces an equitable partition of size two of the underlying strongly regular graph. We extend the theory of intriguing sets of generalised quadrangles by Bamberg, Law and Penttila to partial quadrangles, which surprisingly gives insight into the structure of hemisystems and other intriguing sets of generalised quadrangles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-12-15T17:29:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Frank De Clerck</name>
+    </author>
+    <author>
+      <name>Nicola Durante</name>
+    </author>
+    <arxiv:doi>10.1002/jcd.20269</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/jcd.20269" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/0402278v1</id>
+    <title>Fundamental Aspects of the Expansion of the Universe and Cosmic Horizons</title>
+    <updated>2004-02-12T07:44:22Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/0402278v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/0402278v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In the context of the new standard LambdaCDM cosmology we resolve conflicts in the literature regarding fundamental aspects of the expansion of the universe and cosmic horizons and we link these concepts to observational tests. We derive the dynamics of a non-comoving galaxy and use this to demonstrate the counter-intuitive result that objects at constant proper distance can have a non-zero redshift. Receding galaxies can be blueshifted and approaching galaxies can be redshifted, even in an empty universe for which one might expect special relativity to apply.
+  We then test the generalized second law of thermodynamics (GSL) and its extension to incorporate cosmological event horizons. In spite of the fact that cosmological horizons do not generally have well-defined thermal properties, we find that the GSL is satisfied for a wide range of models. We explore in particular the relative entropic 'worth' of black hole versus cosmological horizon area. An intriguing set of models show an apparent entropy decrease but we anticipate this apparent violation of the GSL will disappear when solutions are available for black holes embedded in arbitrary backgrounds.
+  Recent evidence suggests a small increase in the fine structure constant (alpha =e^2/hbar c) over cosmological time scales. This raises the question of which fundamental quantities are truly constant and which might vary. We show that black hole thermodynamics may provide a means to discriminate between alternative theories invoking varying constants, because some variations in the fundamental 'constants' could lead to a violation of the generalized second law of thermodynamics.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-02-12T07:44:22Z</published>
+    <arxiv:comment>Ph.D. thesis, 154 pages, 45 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <author>
+      <name>Tamara M. Davis</name>
+      <arxiv:affiliation>University of New South Wales</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/0305121v2</id>
+    <title>Black hole versus cosmological horizon entropy</title>
+    <updated>2003-08-21T10:33:00Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/0305121v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/0305121v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The generalized second law of thermodynamics states that entropy always increases when all event horizons are attributed with an entropy proportional to their area. We test the generalized second law by investigating the change in entropy when dust, radiation and black holes cross a cosmological event horizon. We generalize for flat, open and closed Friedmann-Robertson-Walker universes by using numerical calculations to determine the cosmological horizon evolution. In most cases the loss of entropy from within the cosmological horizon is more than balanced by an increase in cosmological event horizon entropy, maintaining the validity of the generalized second law of thermodynamics. However, an intriguing set of open universe models show an apparent entropy decrease when black holes disappear over the cosmological event horizon. We anticipate that this apparent violation of the generalized second law will disappear when solutions are available for black holes embedded in arbitrary backgrounds.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-05-08T03:51:19Z</published>
+    <arxiv:comment>14 pages, including 6 figures, to appear in Classical and Quantum Gravity, reference added</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <arxiv:journal_ref>Class.Quant.Grav. 20 (2003) 2753-2764</arxiv:journal_ref>
+    <author>
+      <name>Tamara M. Davis</name>
+      <arxiv:affiliation>University of New South Wales</arxiv:affiliation>
+    </author>
+    <author>
+      <name>P. C. W. Davies</name>
+      <arxiv:affiliation>Macquarie University, Australia</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Charles H. Lineweaver</name>
+      <arxiv:affiliation>University of New South Wales</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1088/0264-9381/20/13/322</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0264-9381/20/13/322" title="doi"/>
+  </entry>
+</feed>

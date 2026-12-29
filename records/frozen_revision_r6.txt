@@ -1,0 +1,8 @@
+revision: r6 (final; round-3 Astra points still outstanding applied; the layer-13 ambiguity wording applied; no statement's mathematical content changed; not re-reviewed)
+frozen_at: 2026-12-29T21:28:52Z
+PAPER.md sha256: 13881050d1b8adad96d449b198d4f5486c8d351620ea8f55540d0c174ec19d8f
+paper.pdf sha256: d3c1d367d66307a292d969e7a708e7f1b8847edfd7f49899cb61d2f679d2e1a8
+paper.tex sha256: 479969877fcce6fda7c24bc9618d3e33bde4d2084153ddc52af4132ba12122f1
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: r4 round-3 review fixes and r5 verification paragraph kept; r6 applies the round-3 Astra points that were still open (Remark 6.2 and 6.4 wording, Theorem 1.6 cross-reference, squared-norm wording, §8 N>=2 and eigen_of_balanced, §13 limits, GATE/SCOUT/ERRATA records) and resolves the three layer-13 ambiguity notes; no statement's mathematical content changed

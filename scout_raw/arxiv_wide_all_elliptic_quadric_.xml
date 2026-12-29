@@ -1,0 +1,765 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/z2vwP2jr4P9eLjRtZI0H8zoGUdc</id>
+  <title>arXiv Query: search_query=all:"elliptic quadric"&amp;id_list=&amp;start=0&amp;max_results=150</title>
+  <updated>2026-12-29T18:31:14Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22elliptic+quadric%22&amp;start=0&amp;max_results=150&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>150</opensearch:itemsPerPage>
+  <opensearch:totalResults>36</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.07085v1</id>
+    <title>The square function estimates for cones in arbitrary dimensions and elliptic quadrics</title>
+    <updated>2026-11-04T19:49:37Z</updated>
+    <link href="https://arxiv.org/abs/2611.07085v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.07085v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We demonstrate that the square function estimate for the light cone in $\R^d$, $d\ge3$, at the exponent $p=2(d-1)/(d-2)$, with loss $[\log(2R)]^{5/p}$ can be deduced from local-smoothing and auxiliary-energy statements in the October 25, 2026 OpenAI manuscript. Exact affine sections preserve these logarithmic bounds and give corresponding estimates for spheres, ellipsoids, elliptic paraboloids, and compact patches of two-sheet elliptic hyperboloids in $\R^{d-1}$.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T19:49:37Z</published>
+    <arxiv:comment>Lean formalization available at: https://github.com/faruk7221-wq/The-square-function-estimates-for-cones-in-arbitrary-dimensions-and-elliptic-quadrics</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Faruk Temur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26465v2</id>
+    <title>Contextuality Degrees of the Four-Qubit Pauli Space and Its Quadrics</title>
+    <updated>2026-12-11T16:39:02Z</updated>
+    <link href="https://arxiv.org/abs/2610.26465v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26465v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The contextuality degree of a set of Pauli contexts is the least number of contexts that every noncontextual $\pm1$ assignment violates. For the four-qubit hyperbolic quadric $\mathcal{Q}^{+}(7,2)$, with $135$ points and $1575$ lines as contexts, Muller et al. conjectured that the degree is $315$ and that the violated contexts of every optimal assignment form a dual polar space $DW(5,2)$. We prove both conjectures. The lower bound has a short proof by hand: every doily of the quadric contains ten Peres-Mermin grids that cover each of its lines four times, so every assignment violates at least three of its fifteen lines, and averaging over the doilies gives $1575/5=315$. An assignment is optimal exactly when, in every doily, the lines it violates are the three lines of one ruling of one grid. With this as a SAT encoding, we show that there are exactly $240$ optimal violated sets, one orbit of $\mathrm{O}^+(8,2)$, each isomorphic to $DW(5,2)$. The same argument gives the lower bound $\lceil L/5\rceil$ for every quadric with $L$ lines in $N\ge3$ qubits. For the elliptic quadric $\mathcal{Q}^{-}(7,2)$ this bound is not tight: a computer-assisted search with an integer certificate shows that its degree is $315$, a fraction $5/17$ of its lines. Averaging over elliptic sections then gives $\mathrm{deg}\,W(7,2)=1575$, $\mathrm{deg}\,\mathcal{Q}^{+}(9,2)=6975$, and the bound $\lceil5L/17\rceil$ for all larger quadrics and symplectic spaces. The values $315$, $1575$ and $6975$ were obtained independently, and shortly before us, by Jonah, with a different computer-assisted proof; we re-implement his proof with a separately written checker and reproduce his census orbit by orbit. The theorem for $\mathcal{Q}^{+}(7,2)$ is kernel-checked in Lean 4, and the classification of the optima is certified by a DRAT proof checked by the verified checker cake_lpr.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T14:16:01Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Zhengyu Li</name>
+    </author>
+    <author>
+      <name>Amandeep Gupta</name>
+    </author>
+    <author>
+      <name>Vijay Ganesh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.18061v1</id>
+    <title>Non-additive symmetric rank-metric codes</title>
+    <updated>2026-10-13T09:48:30Z</updated>
+    <link href="https://arxiv.org/abs/2610.18061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.18061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study non-additive rank-metric codes contained in the space of symmetric matrices over a finite field. Our main focus is on symmetric $2$-codes. For odd $q$, we introduce a quotient construction for $\mathrm{Sym}_3(q)$ in which rank-one differences are described by isotropic vectors of a nondegenerate quadratic form on $\mathbb F_q^4$. This leads to a correspondence with partial ovoids of the elliptic quadric $Q^-(5,q)$. Using a construction of Cossidente and Pavese, we obtain a non-additive symmetric $2$-code in $\mathrm{Sym}_3(q)$ of cardinality $q^4+2q^3$, improving the previously known general lower bound. We also give an explicit matrix description of this family. Lastly, we present a block-based construction for symmetric $2$-codes that extends the three-dimensional improvement to all odd dimensions. In particular, for every odd $n\geq3$ and every prime power $q&gt;2$, we obtain \begin{equation*}
+  A_q^{\rm sym}(n,2) \ge q^{(n^2-1)/2}+q^{(n^2-3)/2}+q^{(n^2-9)/2}, \end{equation*} which is strictly larger than the maximum cardinality of an additive symmetric $2$-code with the same parameters. This yields the first infinite family (as the matrix dimension $n$ varies) of non-additive symmetric $2$-codes whose size is larger than the largest achievable size of an additive code with the same parameters; before this, such a gap had only been established for $n=3$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T09:48:30Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Marta Messia</name>
+    </author>
+    <author>
+      <name>Ferdinando Zullo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.20064v1</id>
+    <title>Classification of Deza graphs from anisotropic association schemes of quadrics</title>
+    <updated>2026-08-20T13:59:52Z</updated>
+    <link href="https://arxiv.org/abs/2608.20064v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.20064v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $Q^\varepsilon(3,q)$, where $\varepsilon\in\{+,-\}$ and $q&gt;3$ is odd, be a non-degenerate hyperbolic or elliptic quadric of $PG(3,q)$. Fix one of the two quadratic classes of anisotropic points. Since the line joining two distinct points of this class is tangent, secant, or external to the quadric, one obtains a $3$-class association scheme. We classify all non-trivial unions of its relations which define Deza graphs. In addition to the previously known tangency family, exactly four exceptional strictly Deza graphs occur, with parameters $(360,135,54,45)$, $(369,108,36,27)$, $(65,34,18,15)$ and $(168,111,75,70)$. We determine their spectra and Deza children and give geometric or group-theoretic descriptions of all four exceptional graphs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-20T13:59:52Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Valentino Smaldore</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.17371v4</id>
+    <title>Algebraic Resolutions of Seven Open Problems on Cyclic and Negacyclic Codes Supporting Designs</title>
+    <updated>2026-05-27T17:33:50Z</updated>
+    <link href="https://arxiv.org/abs/2605.17371v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.17371v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper gives a unified algebraic solution to seven open problems of Wang, Tang and Ding on cyclic, negacyclic and constacyclic codes supporting designs. For the cyclic code \[ C\left(\frac{p^s-1}{2},\frac{p^s+1}{2}\right), \] a Cayley parametrization of the unit circle reduces the trace-zero condition to a semilinear equation on \(\PG(1,q)\). Its large root sets are exactly the \(\F_{p^{\gcd(m,s)}}\)-sublines, yielding the complementary design \[ \overline{S(3,q_0+1,q+1)}. \] For the length \(q^2+1\) negacyclic code, a quotient transport from \(\U_{2(q^2+1)}\) to \(\U_{q^2+1}\) and a unit-circle parametrization show that the minimum zero sets are precisely the Baer sublines of \(\PG(1,q^2)\). Equivalently, the corresponding support design is the complement of the non-tangent plane sections of an elliptic quadric \(\Q^-(3,q)\).
+  For constacyclic ovoid codes of length \(q^2+1\) over \(\F_q\), the exact existence criterion is \[ λ\in\F_q^*,\qquad \exists\ λ\text{-constacyclic ovoid code} \Longleftrightarrow λ\notin(\F_q^*)^2. \] In particular, negacyclic ovoid codes exist exactly when \(q\equiv3\pmod4\). The proof uses the corrected projective-order congruence \[ a=(q+1)c,\qquad c\equiv b\pmod{q-1},\qquad \operatorname{ord}(θ\F_q^*)=\frac{q^2+1}{\gcd(q^2+1,c)}. \] The paper also derives a universal weight enumerator for lifted ovoid codes over extension fields, independent of the chosen ovoid. Finally, consecutive-root negacyclic MDS codes are constructed to give complete simple \(5\)-designs, including a proper negacyclic \([11,5,7]_{23}\) code whose minimum supports form the complete \(5-(11,7,15)\) design.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-17T10:27:58Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Yutong Zhang</name>
+    </author>
+    <author>
+      <name>Yaoran Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.04126v2</id>
+    <title>Ovoids in the cyclic presentation of PG(3,q)</title>
+    <updated>2024-10-10T09:27:10Z</updated>
+    <link href="https://arxiv.org/abs/2410.04126v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.04126v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the cyclic presentation of $PG(3,q)$ whose points are in the finite field $\mathbb{F}_{q^4}$ and describe the known ovoids therein. We revisit the set $\mathcal{O}$, consisting of $(q^2+1)$-th roots of unity in $\mathbb{F}_{q^4}$, and prove that it forms an elliptic quadric within the cyclic presentation of $PG(3,q)$. Additionally, following the work of Glauberman on Suzuki groups, we offer a new description of Suzuki-Tits ovoids in the cyclic presentation of $PG(3,q)$, characterizing them as the zeroes of a polynomial over $\mathbb{F}_{q^4}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-05T11:31:30Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Designs, Codes and Cryptography 93.11 (2025): 4765-4778</arxiv:journal_ref>
+    <author>
+      <name>Kanat Abdukhalikov</name>
+    </author>
+    <author>
+      <name>Simeon Ball</name>
+    </author>
+    <author>
+      <name>Duy Ho</name>
+    </author>
+    <author>
+      <name>Tabriz Popatia</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-025-01695-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-025-01695-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.02928v1</id>
+    <title>A new heuristic approach for contextuality degree estimates and its four- to six-qubit portrayals</title>
+    <updated>2024-07-03T08:59:30Z</updated>
+    <link href="https://arxiv.org/abs/2407.02928v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.02928v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce and describe a new heuristic method for finding an upper bound on the degree of contextuality and the corresponding unsatisfied part of a quantum contextual configuration with three-element contexts (i.e., lines) located in a multi-qubit symplectic polar space of order two. While the previously used method based on a SAT solver was limited to three qubits, this new method is much faster and more versatile, enabling us to also handle four- to six-qubit cases. The four-qubit unsatisfied configurations we found are quite remarkable. That of an elliptic quadric features 315 lines and has in its core three copies of the split Cayley hexagon of order two having a Heawood-graph-underpinned geometry in common. That of a hyperbolic quadric also has 315 lines but, as a point-line incidence structure, is isomorphic to the dual $\mathcal{DW}(5,2)$ of $\mathcal{W}(5,2)$. Finally, an unsatisfied configuration with 1575 lines associated with all the lines/contexts of the four-qubit space contains a distinguished $\mathcal{DW}(5,2)$ centered on a point-plane incidence graph of PG$(3,2)$. The corresponding configurations found in the five-qubit space exhibit a considerably higher degree of complexity, except for a hyperbolic quadric, whose 6975 unsatisfied contexts are compactified around the point-hyperplane incidence graph of PG$(4,2)$. The most remarkable unsatisfied patterns discovered in the six-qubit space are a couple of disjoint split Cayley hexagons (for the full space) and a subgeometry underpinned by the complete bipartite graph $K_{7,7}$ (for a hyperbolic quadric).</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-03T08:59:30Z</published>
+    <arxiv:comment>35 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Theor. 58 (2025) 215302</arxiv:journal_ref>
+    <author>
+      <name>Axel Muller</name>
+    </author>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Alain Giorgetti</name>
+    </author>
+    <author>
+      <name>Frédéric Holweck</name>
+    </author>
+    <author>
+      <name>Colm Kelleher</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8121/add22b</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8121/add22b" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07738v3</id>
+    <title>Hexagons govern three-qubit contextuality</title>
+    <updated>2025-01-22T08:06:55Z</updated>
+    <link href="https://arxiv.org/abs/2312.07738v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07738v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Split Cayley hexagons of order two are distinguished finite geometries living in the three-qubit symplectic polar space in two different forms, called classical and skew. Although neither of the two yields observable-based contextual configurations of their own, {\it classically}-embedded copies are found to fully encode contextuality properties of the most prominent three-qubit contextual configurations in the following sense: for each set of unsatisfiable contexts of such a contextual configuration there exists some classically-embedded hexagon sharing with the configuration exactly this set of contexts and nothing else. We demonstrate this fascinating property first on the configuration comprising all 315 contexts of the space and then on doilies, both types of quadrics as well as on complements of skew-embedded hexagons. In connection with the last-mentioned case and elliptic quadrics we also conducted some experimental tests on a Noisy Intermediate Scale Quantum (NISQ) computer to substantiate our theoretical findings.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-12T21:10:42Z</published>
+    <arxiv:comment>28 pages, 15 figures, published in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1601 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Frédéric Holweck</name>
+    </author>
+    <author>
+      <name>Colm Kelleher</name>
+    </author>
+    <author>
+      <name>Axel Muller</name>
+    </author>
+    <author>
+      <name>Alain Giorgetti</name>
+    </author>
+    <author>
+      <name>Henri de Boutray</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-01-20-1601</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-01-20-1601" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.18470v1</id>
+    <title>On the classification of low degree ovoids of $Q^+(5,q)$</title>
+    <updated>2023-10-27T20:28:46Z</updated>
+    <link href="https://arxiv.org/abs/2310.18470v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.18470v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ovoids of the Klein quadric $Q^+(5,q)$ of $\mathrm{PG}(5,q)$ have been studied in the last 40 year, also because of their connection with spreads of $\mathrm{PG}(3,q)$ and hence translation planes. Beside the classical example given by a three dimensional elliptic quadric (corresponding to the regular spread of $\mathrm{PG}(3,q)$) many other classes of examples are known. First of all the other examples (beside the elliptic quadric) of ovoids of $Q(4,q)$ give also examples of ovoids of $Q^+(5,q)$. Another important class of ovoids of $Q^+(5,q)$ is given by the ones associated to a flock of a three dimensional quadratic cone. To every ovoid of $Q^+(5,q)$ two bivariate polynomials $f_1(x,y)$ and $f_2(x,y)$ can be associated. In this paper, we classify ovoids of $Q^+(5,q)$ such that $f_1(x,y)=y+g(x)$ and $\max\{deg(f_1),deg(f_2)\}&lt;(\frac{1}{6.3}q)^{\frac{3}{13}}-1$, that is $f_1(x,y)$ and $f_2(x,y)$ have "low degree" compared with $q$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-27T20:28:46Z</published>
+    <arxiv:comment>Submitted to Journal of Algebraic Combinatorics. arXiv admin note: substantial text overlap with arXiv:2203.14687</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Daniele Bartoli</name>
+    </author>
+    <author>
+      <name>Nicola Durante</name>
+    </author>
+    <author>
+      <name>Giovanni Giuseppe Grimaldi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.01228v1</id>
+    <title>An infinite family of hyperovals of $Q^+(5,q)$, $q$ even</title>
+    <updated>2023-09-03T17:22:23Z</updated>
+    <link href="https://arxiv.org/abs/2309.01228v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.01228v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct an infinite family of hyperovals on the Klein quadric $Q^+(5,q)$, $q$ even. The construction makes use of ovoids of the symplectic generalized quadrangle $W(q)$ that is associated with an elliptic quadric which arises as solid intersection with $Q^+(5,q)$. We also solve the isomorphism problem: we determine necessary and sufficient conditions for two hyperovals arising from the construction to be isomorphic.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-03T17:22:23Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Bart De Bruyn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.03542v2</id>
+    <title>On $m$-ovoids of $Q^+(7,q)$ with $q$ odd</title>
+    <updated>2024-02-12T12:52:13Z</updated>
+    <link href="https://arxiv.org/abs/2307.03542v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.03542v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we provide a construction of $(q+1)$-ovoids of the hyperbolic quadric $Q^+(7,q)$, $q$ an odd prime power, by glueing $(q+1)/2$-ovoids of the elliptic quadric $Q^-(5,q)$. This is possible by controlling some intersection properties of (putative) $m$-ovoids of elliptic quadrics. It yields eventually $(q+1)$-ovoids of $Q^+(7,q)$ not coming from a $1$-system. Secondly, we also construct $m$-ovoids for $m \in \{ 2,4,6,8,10\}$ in $Q^+(7,3)$. Therefore we first investigate how to construct spreads of $\pg(3,q)$ that have as many secants to an elliptic quadric as possible.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-07T12:12:31Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Finite Fields and Their Applications Volume 95, 102387 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Sam Adriaensen</name>
+    </author>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Giovanni Giuseppe Grimaldi</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2024.102387</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2024.102387" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.17014v1</id>
+    <title>On edge-girth-regular graphs: lower bounds and new families</title>
+    <updated>2023-05-26T15:17:56Z</updated>
+    <link href="https://arxiv.org/abs/2305.17014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.17014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An edge-girth-regular graph $egr(n,k,g,λ)$ is a $k-$regular graph of order $n$, girth $g$ and with the property that each of its edges is contained in exactly $λ$ distinct $g-$cycles. We present new families of edge-girth regular graphs arising from generalized quadrangles and pencils of elliptic quadrics. An $egr(n, k, g, λ)$ is called extremal for the triple $(k, g, λ)$ if $n$ is the smallest order of any $egr(n, k, g, λ)$. We give new lower bounds for the order of extremal edge-girth-regular graphs using properties of the eigenvalues of the adjacency matrix of a graph.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-26T15:17:56Z</published>
+    <arxiv:comment>13 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>István Porupsánszki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.02657v1</id>
+    <title>Characterizing parabolic hyperplanes of the hyperbolic and elliptic quadrics in PG(2n + 1, q)</title>
+    <updated>2022-09-06T17:14:20Z</updated>
+    <link href="https://arxiv.org/abs/2209.02657v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.02657v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, a combinatorial characterization of the family of parabolic hyperplanes of a hyperbolic (respectively, elliptic) quadric of PG(2n + 1, q), using their intersection properties with the points and subspaces of codimension 2, is given.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-06T17:14:20Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Bikramaditya Sahu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.01128v1</id>
+    <title>The $m$-ovoids of ${\cal W}(5,2)$</title>
+    <updated>2022-07-03T21:55:39Z</updated>
+    <link href="https://arxiv.org/abs/2207.01128v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.01128v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we are concerned with $m$-ovoids of the symplectic polar space ${\cal W}(2n+1, q)$, $q$ even. In particular we show the existence of an elliptic quadric of ${\rm PG}(2n+1, q)$ not polarizing to ${\cal W}(2n+1, q)$ forming a $\left(\frac{q^n-1}{q-1}\right)$-ovoid of ${\cal W}(2n+1, q)$. A further class of $(q+1)$-ovoids of ${\cal W}(5, q)$ is exhibited. It arises by glueing together two orbits of a subgroup of ${\rm PSp}(6, q)$ isomorphic to ${\rm PSL}(2, q^2)$. We also show that the obtained $m$-ovoids do not fall in any of the examples known so far in the literature. Moreover, a computer classification of the $m$-ovoids of ${\cal W}(5, 2)$ is acquired. It turns out that ${\cal W}(5, 2)$ has $m$-ovoids if and only if $m = 3$ and that there are exactly three pairwise non-isomorphic examples. The first example comes from an elliptic quadric ${\cal Q}^-(5, 2)$ polarizing to ${\cal W}(5, 2)$, whereas the other two are the $3$-ovoids previously mentioned.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-03T21:55:39Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michela Ceria</name>
+    </author>
+    <author>
+      <name>Francesco Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.14687v1</id>
+    <title>On the classification of low-degree ovoids of Q(4,q)</title>
+    <updated>2022-03-28T12:40:53Z</updated>
+    <link href="https://arxiv.org/abs/2203.14687v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.14687v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ovoids of the non-degenerate quadric Q(4,q) of PG(4,q) have been studied since the end of the '80s. They are rare objects and, beside the classical example given by an elliptic quadric, only three classes are known for q odd, one class for $q$ even, and a sporadic example for $ìq=3^5. It is well known that to any ovoid of Q(4,q) a bivariate polynomial f(x,y) can be associated. In this paper we classify ovoids of Q(4,q) whose corresponding polynomial f(x,y) has 'low degree' compared with q, in particular deg(f)&lt;(q/6.3)^(3/13)-1. Finally, as an application, {two classes} of permutation polynomials in characteristic 3 are obtained.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-28T12:40:53Z</published>
+    <arxiv:comment>Submitted to Combinatorica</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Daniele Bartoli</name>
+    </author>
+    <author>
+      <name>Nicola Durante</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.07350v1</id>
+    <title>A modular equality for $m$-ovoids of elliptic quadrics</title>
+    <updated>2021-11-14T14:05:56Z</updated>
+    <link href="https://arxiv.org/abs/2111.07350v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.07350v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An $m$-ovoid of a finite polar space $\mathcal{P}$ is a set $\mathcal{O}$ of points such that every maximal subspace of $\mathcal{P}$ contains exactly $m$ points of $\mathcal{O}$. In the case when $\mathcal{P}$ is an elliptic quadric $\mathcal{Q}^-(2r+1, q)$ of rank $r$ in $\mathbb{F}_q^{2r+2}$, we prove that an $m$-ovoid exists only if $m$ satisfies a certain modular equality, which depends on $q$ and $r$. This condition rules out many of the possible values of $m$. Previously, only a lower bound on $m$ was known, which we slightly improve as a byproduct of our method. We also obtain a characterization of the $m$-ovoids of $\mathcal{Q}^{-}(7,q)$ for $q = 2$ and $(m, q) = (4, 3)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-14T14:05:56Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Alexander L. Gavrilyuk</name>
+    </author>
+    <author>
+      <name>Klaus Metsch</name>
+    </author>
+    <author>
+      <name>Francesco Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.03402v1</id>
+    <title>On near-MDS codes and caps</title>
+    <updated>2021-06-07T08:04:24Z</updated>
+    <link href="https://arxiv.org/abs/2106.03402v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.03402v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Several classes of near-MDS codes of ${\rm PG}(3,q)$ are described. They are obtained either by considering the intersection of an elliptic quadric ovoid and a Suzuki-Tits ovoid of a symplectic polar space ${\cal W}(3, q)$ or starting from the $q+1$ points of a twisted cubic of ${\rm PG}(3, q)$. As a by-product two classes of complete caps of ${\rm PG}(4,q)$ of size $2q^2-q \pm \sqrt{2q} + 2$ are exhibited.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-07T08:04:24Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michela Ceria</name>
+    </author>
+    <author>
+      <name>Antonio Cossidente</name>
+    </author>
+    <author>
+      <name>Giuseppe Marino</name>
+    </author>
+    <author>
+      <name>Francesco Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.07999v1</id>
+    <title>Pseudo-ovals of elliptic quadrics as Delsarte designs of association schemes</title>
+    <updated>2021-04-16T09:49:22Z</updated>
+    <link href="https://arxiv.org/abs/2104.07999v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.07999v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A $pseudo$-$oval$ of a finite projective space over a finite field of odd order $q$ is a configuration of equidimensional subspaces that is essentially equivalent to a translation generalised quadrangle of order $(q^n,q^n)$ and a Laguerre plane of order $q^n$ (for some $n$). In setting out a programme to construct new generalised quadrangles, Shult and Thas asked whether there are pseudo-ovals consisting only of lines of an elliptic quadric ${Q}^-(5,q)$, non-equivalent to the $classical$ $example$, a so-called $pseudo$-$conic$. To date, every known pseudo-oval of lines of ${Q}^-(5,q)$ is projectively equivalent to a pseudo-conic. Thas characterised pseudo-conics as pseudo-ovals satisfying the $perspective$ property, and this paper is on characterisations of pseudo-conics from an algebraic combinatorial point of view. In particular, we show that pseudo-ovals in $Q^-(5,q)$ and pseudo-conics can be characterised as certain Delsarte designs of an interesting five-class association scheme. These association schemes are introduced and explored, and we provide a complete theory of how pseudo-ovals of lines of $Q^-(5,q)$ can be analysed from this viewpoint.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-16T09:49:22Z</published>
+    <arxiv:comment>33 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Giusy Monzillo</name>
+    </author>
+    <author>
+      <name>Alessandro Siciliano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.09399v2</id>
+    <title>Extended cyclic codes, maximal arcs and ovoids</title>
+    <updated>2021-05-01T13:02:10Z</updated>
+    <link href="https://arxiv.org/abs/2012.09399v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.09399v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that extended cyclic codes over $\mathbb{F}_q$ with parameters $[q+2,3,q]$, $q=2^m$, determine regular hyperovals. We also show that extended cyclic codes with parameters $[qt-q+t,3,qt-q]$, $1&lt;t&lt;q$, determine (cyclic) Denniston maximal arcs. Similarly, cyclic codes with parameters $[q^2+1,4,q^2-q]$ are equivalent to ovoid codes obtained from elliptic quadrics in $PG(3,q)$. Finally, we give new simple presentations of Denniston maximal arcs in $PG(2,q)$ and elliptic quadrics in $PG(3,q)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-17T05:35:03Z</published>
+    <arxiv:comment>revised version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kanat Abdukhalikov</name>
+    </author>
+    <author>
+      <name>Duy Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.03985v1</id>
+    <title>Characterising elliptic solids of $Q(4,q)$, $q$ even</title>
+    <updated>2019-06-04T02:40:25Z</updated>
+    <link href="https://arxiv.org/abs/1906.03985v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.03985v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $E$ be a set of solids (hyperplanes) in $PG(4,q)$, $q$ even, $q&gt;2$, such that every point of $PG(4,q)$ lies in either $0$, $\frac12q^3$ or $\frac12(q^3-q^2)$ solids of $E$, and every plane of $PG(4,q)$ lies in either $0$, $\frac12q$ or $q$ solids of $E$. This article shows that $E$ is either the set of solids that are disjoint from a hyperoval, or the set of solids that meet a non-singular quadric $Q(4,q)$ in an elliptic quadric.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-04T02:40:25Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>S. G. Barwick</name>
+    </author>
+    <author>
+      <name>Alice M. W. Hui</name>
+    </author>
+    <author>
+      <name>Wen-Ai Jackson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.08863v1</id>
+    <title>Magic Three-Qubit Veldkamp Line and Veldkamp Space of the Doily</title>
+    <updated>2019-05-20T08:06:50Z</updated>
+    <link href="https://arxiv.org/abs/1905.08863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.08863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A magic three-qubit Veldkamp line of $W(5,2)$, i.\,e. the line comprising a hyperbolic quadric $\mathcal{Q}^+(5,2)$, an elliptic quadric $\mathcal{Q}^-(5,2)$ and a quadratic cone $\widehat{\mathcal{Q}}(4,2)$ that share a parabolic quadric $\mathcal{Q}(4,2)$, the doily, is shown to provide an interesting model for the Veldkamp space of the latter. The model is based on the facts that: a) the 20 off-doily points of $\mathcal{Q}^+(5,2)$ form ten complementary pairs, each corresponding to a unique grid of the doily; b) the 12 off-doily points of $\mathcal{Q}^-(5,2)$ form six complementary pairs, each corresponding to a unique ovoid of the doily; and c) the 15 off-doily points of $\widehat{\mathcal{Q}}(4,2)$ -- disregarding the nucleus of $\mathcal{Q}(4,2)$ -- are in bijection with the 15 perp-sets of the doily. These findings lead to a conjecture that also parapolar spaces can be relevant for quantum information.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-20T08:06:50Z</published>
+    <arxiv:comment>7 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Symmetry 12 (2020) 963</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Zsolt Szabó</name>
+    </author>
+    <arxiv:doi>10.3390/sym12060963</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/sym12060963" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.05516v1</id>
+    <title>The Subfield Codes of Ovoid Codes</title>
+    <updated>2018-04-16T06:22:25Z</updated>
+    <link href="https://arxiv.org/abs/1804.05516v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.05516v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ovoids in $\PG(3, \gf(q))$ have been an interesting topic in coding theory, combinatorics, and finite geometry for a long time. So far only two families of ovoids are known. The first is the elliptic quadratics and the second is the Tits ovoids. It is known that an ovoid in $\PG(3, \gf(q))$ corresponds to a $[q^2+1, 4, q^2-q]$ code over $\gf(q)$, which is called an ovoid code. The objectives of this paper is to study the subfield codes of the two families of ovoid codes. The dimensions, minimum weights, and the weight distributions of the subfield codes of the elliptic quadric codes and Tits ovoid codes are settled. The parameters of the duals of these subfield codes are also studied. Some of the codes presented in this paper are optimal, and some are distance-optimal. The parameters of the subfield codes are new.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-16T06:22:25Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Cunsheng Ding</name>
+    </author>
+    <author>
+      <name>Ziling Heng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.02468v1</id>
+    <title>Additive quaternary codes related to exceptional linear quaternary codes</title>
+    <updated>2018-04-06T22:02:39Z</updated>
+    <link href="https://arxiv.org/abs/1804.02468v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.02468v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study additive quaternary codes whose parameters are close to those of the extended cyclic [12; 6; 6]4-code or to the quaternary linear codes generated by the elliptic quadric in PG(3; 4) or its dual. In particular we characterize those codes in the category of additive codes and construct some additive codes whose parameters are better than those of any linear quaternary code.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-06T22:02:39Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Juergen Bierbrauer</name>
+    </author>
+    <author>
+      <name>Stefano Marcugini</name>
+    </author>
+    <author>
+      <name>Fernanda Pambianco</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.02578v1</id>
+    <title>A Combinatorial Grassmannian Representation of the Magic Three-Qubit Veldkamp Line</title>
+    <updated>2017-09-08T07:51:21Z</updated>
+    <link href="https://arxiv.org/abs/1709.02578v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.02578v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is demonstrated that the magic three-qubit Veldkamp line occurs naturally within the Veldkamp space of combinatorial Grassmannian of type $G_2(7)$, $\mathcal{V}(G_2(7))$. The lines of the ambient symplectic polar space are those lines of $\mathcal{V}(G_2(7))$ whose cores feature an odd number of points of $G_2(7)$. After introducing basic properties of three different types of points and six distinct types of lines of $\mathcal{V}(G_2(7))$, we explicitly show the combinatorial Grassmannian composition of the magic Veldkamp line; we first give representatives of points and lines of its core generalized quadrangle GQ$(2,2)$, and then additional points and lines of a specific elliptic quadric $\mathcal{Q}^{-}$(5,2), a hyperbolic quadric $\mathcal{Q}^{+}$(5,2) and a quadratic cone $\widehat{\mathcal{Q}}$(4,2) that are centered on the GQ$(2,2)$. In particular, each point of $\mathcal{Q}^{+}$(5,2) is represented by a Pasch configuration and its complementary line, the (Schläfli) double-six of points in $\mathcal{Q}^{-}$(5,2) comprise six Cayley-Salmon configurations and six Desargues configurations with their complementary points, and the remaining Cayley-Salmon configuration stands for the vertex of $\widehat{\mathcal{Q}}$(4,2).</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-08T07:51:21Z</published>
+    <arxiv:comment>6 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>Entropy 19/10 (2017) Art. No. 556</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <arxiv:doi>10.3390/e19100556</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/e19100556" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.00570v1</id>
+    <title>Relative $m$-ovoids of elliptic quadrics</title>
+    <updated>2016-10-03T14:37:04Z</updated>
+    <link href="https://arxiv.org/abs/1610.00570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.00570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${\cal Q}^-(2n+1,q)$ be an elliptic quadric of ${\rm PG}(2n+1,q)$. A relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ (with respect to a parablic section ${\cal Q} := {\cal Q}(2n,q) \subset {\cal Q}^-(2n+1,q)$) is a subset $\cal R$ of points of ${\cal Q}^-(2n+1,q)\setminus {\cal Q}$ such that every generator of ${\cal Q}^-(2n+1,q)$ not contained in $\cal Q$ meets $\cal R$ in precisely $m$ points. A relative $m$-ovoid having the same size as its complement (in ${\cal Q}^-(2n+1,q) \setminus {\cal Q}$) is called a relative hemisystem. We show that a nontrivial relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ is necessarily a relative hemisystem, forcing $q$ to be even. Also, we construct an infinite family of relative hemisystems of ${\cal Q}^-(4n+1,q)$, $n \ge 2$, admitting ${\rm PSp}(2n,q^2)$ as an automorphism group. Finally, some applications are given.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-03T14:37:04Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>F. Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1308.1899v1</id>
+    <title>Small maximal partial ovoids in generalized quadrangles</title>
+    <updated>2013-08-08T16:29:51Z</updated>
+    <link href="https://arxiv.org/abs/1308.1899v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1308.1899v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A {\em maximal partial ovoid} of a generalized quadrangle is a maximal set of points no two of which are collinear. The problem of determining the smallest size of a maximal partial ovoid in quadrangles has been extensively studied in the literature. In general, theoretical lower bounds on the size of a maximal partial ovoid in a quadrangle of order $(s,t)$ are linear in $s$. In this paper, in a wide class of quadrangles of order $(s,t)$ we give a construction of a maximal partial ovoid of size at most $s \cdot \mbox{polylog}(s)$, which is within a polylogarithmic factor of theoretical lower bounds.
+The construction substantially improves previous quadratic upper bounds in quadrangles of order $(s,s^2)$, in particular in the well-studied case of the elliptic quadrics $Q^-(5,s)$.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-08-08T16:29:51Z</published>
+    <arxiv:primary_category term="math.MG"/>
+    <author>
+      <name>Jeroen Schillewaert</name>
+    </author>
+    <author>
+      <name>Jacques Verstraete</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1204.6229v2</id>
+    <title>Finite Geometry Behind the Harvey-Chryssanthacopoulos Four-Qubit Magic Rectangle</title>
+    <updated>2012-06-27T07:16:38Z</updated>
+    <link href="https://arxiv.org/abs/1204.6229v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1204.6229v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A "magic rectangle" of eleven observables of four qubits, employed by Harvey and Chryssanthacopoulos (2008) to prove the Bell-Kochen-Specker theorem in a 16-dimensional Hilbert space, is given a neat finite-geometrical reinterpretation in terms of the structure of the symplectic polar space $W(7, 2)$ of the real four-qubit Pauli group. Each of the four sets of observables of cardinality five represents an elliptic quadric in the three-dimensional projective space of order two (PG$(3, 2)$) it spans, whereas the remaining set of cardinality four corresponds to an affine plane of order two. The four ambient PG$(3, 2)$s of the quadrics intersect pairwise in a line, the resulting six lines meeting in a point. Projecting the whole configuration from this distinguished point (observable) one gets another, complementary "magic rectangle" of the same qualitative structure.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-04-27T14:40:46Z</published>
+    <arxiv:comment>5 pages, 1 figure; Version 2 - slightly expanded, accepted in Quantum Information &amp; Computation</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Information and Computation 11 (2012) 1011-1016</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Michel Planat</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.2973v2</id>
+    <title>Charting the Real Four-Qubit Pauli Group via Ovoids of a Hyperbolic Quadric of PG(7,2)</title>
+    <updated>2012-06-26T08:52:20Z</updated>
+    <link href="https://arxiv.org/abs/1202.2973v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1202.2973v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The geometry of the real four-qubit Pauli group, being embodied in the structure of the symplectic polar space W(7,2), is analyzed in terms of ovoids of a hyperbolic quadric of PG(7,2), the seven-dimensional projective space of order two. The quadric is selected in such a way that it contains all 135 symmetric elements of the group. Under such circumstances, the third element on the line defined by any two points of an ovoid is skew-symmetric, as is the nucleus of the conic defined by any three points of an ovoid. Each ovoid thus yields 36/84 elements of the former/latter type, accounting for all 120 skew-symmetric elements of the group. There are a number of notable types of ovoid-associated subgeometries of the group, of which we mention the following: a subset of 12 skew-symmetric elements lying on four mutually skew lines that span the whole ambient space, a subset of 15 symmetric elements that corresponds to two ovoids sharing three points, a subset of 19 symmetric elements generated by two ovoids on a common point, a subset of 27 symmetric elements that can be partitioned into three ovoids in two unique ways, a subset of 27 skew-symmetric elements that exhibits a 15 + 2 x 6 split reminding that exhibited by an elliptic quadric of PG(5,2), and a subset of seven skew-symmetric elements formed by the nuclei of seven conics having two points in common, which is an analogue of a Conwell heptad of PG(5,2).
+  The strategy we employed is completely novel and unique in its nature, as are the results obtained. Such a detailed dissection of the geometry of the group in question may, for example, be crucial in getting further insights into the still-puzzling black-hole-qubit correspondence/analogy.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-14T09:34:53Z</published>
+    <arxiv:comment>18 pages, 13 figures; Version 2 - version accepted in J. Phys A: Math. Theor</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Theor. 45 (2012) 295304</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Peter Levay</name>
+    </author>
+    <author>
+      <name>Petr Pracna</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8113/45/29/295304</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8113/45/29/295304" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1111.5923v1</id>
+    <title>Mermin's Pentagram as an Ovoid of PG(3,2)</title>
+    <updated>2011-11-25T09:30:11Z</updated>
+    <link href="https://arxiv.org/abs/1111.5923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1111.5923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mermin's pentagram, a specific set of ten three-qubit observables arranged in quadruples of pairwise commuting ones into five edges of a pentagram and used to provide a very simple proof of the Kochen-Specker theorem, is shown to be isomorphic to an ovoid (elliptic quadric) of the three-dimensional projective space of order two, PG(3,2). This demonstration employs properties of the real three-qubit Pauli group embodied in the geometry of the symplectic polar space W(5,2) and rests on the facts that: 1) the four observables/operators on any of the five edges of the pentagram can be viewed as points of an affine plane of order two, 2) all the ten observables lie on a hyperbolic quadric of the five-dimensional projective space of order two, PG(5,2), and 3) that the points of this quadric are in a well-known bijective correspondence with the lines of PG(3,2).</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-11-25T09:30:11Z</published>
+    <arxiv:comment>5 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>EPL / Europhysics Letters 97 (2012) 50006</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+    </author>
+    <author>
+      <name>Peter Levay</name>
+    </author>
+    <arxiv:doi>10.1209/0295-5075/97/50006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1209/0295-5075/97/50006" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1105.0796v2</id>
+    <title>On a conjecture of Brouwer involving the connectivity of strongly regular graphs</title>
+    <updated>2012-01-11T12:50:19Z</updated>
+    <link href="https://arxiv.org/abs/1105.0796v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1105.0796v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study a conjecture of Andries E. Brouwer from 1996 regarding the minimum number of vertices of a strongly regular graph whose removal disconnects the graph into non-singleton components.
+  We show that strongly regular graphs constructed from copolar spaces and from the more general spaces called $Δ$-spaces are counterexamples to Brouwer's Conjecture. Using J.I. Hall's characterization of finite reduced copolar spaces, we find that the triangular graphs $T(m)$, the symplectic graphs $Sp(2r,q)$ over the field $\mathbb{F}_q$ (for any $q$ prime power), and the strongly regular graphs constructed from the hyperbolic quadrics $O^{+}(2r,2)$ and from the elliptic quadrics $O^{-}(2r,2)$ over the field $\mathbb{F}_2$, respectively, are counterexamples to Brouwer's Conjecture. For each of these graphs, we determine precisely the minimum number of vertices whose removal disconnects the graph into non-singleton components. While we are not aware of an analogue of Hall's characterization theorem for $Δ$-spaces, we show that complements of the point graphs of certain finite generalized quadrangles are point graphs of $Δ$-spaces and thus, yield other counterexamples to Brouwer's Conjecture.
+  We prove that Brouwer's Conjecture is true for many families of strongly regular graphs including the conference graphs, the generalized quadrangles $GQ(q,q)$ graphs, the lattice graphs, the Latin square graphs, the strongly regular graphs with smallest eigenvalue -2 (except the triangular graphs) and the primitive strongly regular graphs with at most 30 vertices except for few cases.
+  We leave as an open problem determining the best general lower bound for the minimum size of a disconnecting set of vertices of a strongly regular graph, whose removal disconnects the graph into non-singleton components.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-05-04T11:53:09Z</published>
+    <arxiv:comment>25 pages, 1 table; accepted to JCTA; revised version contains a new section on copolar and Delta spaces</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sebastian M. Cioaba</name>
+    </author>
+    <author>
+      <name>Kijung Kim</name>
+    </author>
+    <author>
+      <name>Jack H. Koolen</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2012.01.001</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2012.01.001" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1101.4603v3</id>
+    <title>Evaluation Codes from smooth Quadric Surfaces and Twisted Segre Varieties</title>
+    <updated>2012-06-12T20:43:34Z</updated>
+    <link href="https://arxiv.org/abs/1101.4603v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.4603v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give the parameters of any evaluation code on a smooth quadric surface. For hyperbolic quadrics the approach uses elementary results on product codes and the parameters of codes on elliptic quadrics are obtained by detecting a BCH structure of these codes and using the BCH bound. The elliptic quadric is a twist of the surface P^1 x P^1 and we detect a similar BCH structure on twists of the Segre embedding of a product of any d copies of the projective line.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-24T17:58:17Z</published>
+    <arxiv:comment>10 pages. Presented at the conference Workshop on Coding theory and Cryptography 2011</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 66(1), 291-303. 2013</arxiv:journal_ref>
+    <author>
+      <name>Alain Couvreur</name>
+    </author>
+    <author>
+      <name>Iwan Duursma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.2368v2</id>
+    <title>Construction of Rational Surfaces Yielding Good Codes</title>
+    <updated>2010-12-16T10:33:27Z</updated>
+    <link href="https://arxiv.org/abs/1008.2368v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.2368v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the present article, we consider Algebraic Geometry codes on some rational surfaces. The estimate of the minimum distance is translated into a point counting problem on plane curves. This problem is solved by applying the upper bound "à la Weil" of Aubry and Perret together with the bound of Homma and Kim for plane curves. The parameters of several codes from rational surfaces are computed. Among them, the codes defined by the evaluation of forms of degree 3 on an elliptic quadric are studied. As far as we know, such codes have never been treated before. Two other rational surfaces are studied and very good codes are found on them. In particular, a [57,12,34] code over $\mathbf{F}_7$ and a [91,18,53] code over $\mathbf{F}_9$ are discovered, these codes beat the best known codes up to now.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-13T18:31:36Z</published>
+    <arxiv:comment>20 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <arxiv:journal_ref>Finite Fields and their Applications, Volume 17(5), 2011, Pages 424-441</arxiv:journal_ref>
+    <author>
+      <name>Alain Couvreur</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2011.02.007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2011.02.007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0905.2341v4</id>
+    <title>Differential approach for the study of duals of algebraic-geometric codes on surfaces</title>
+    <updated>2010-12-01T12:50:41Z</updated>
+    <link href="https://arxiv.org/abs/0905.2341v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0905.2341v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The purpose of the present article is the study of duals of functional codes on algebraic surfaces. We give a direct geometrical description of them, using differentials. Even if this geometrical description is less trivial, it can be regarded as a natural extension to surfaces of the result asserting that the dual of a functional code on a curve is a differential code. We study the parameters of such codes and state a lower bound for their minimum distance. Using this bound, one can study some examples of codes on surfaces, and in particular surfaces with Picard number 1 like elliptic quadrics or some particular cubic surfaces. The parameters of some of the studied codes reach those of the best known codes up to now.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-05-14T14:38:51Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <arxiv:journal_ref>Journal de Theorie des Nombres de Bordeaux, Volume 23(2), p95-120, 2011</arxiv:journal_ref>
+    <author>
+      <name>A. Couvreur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0903.0715v2</id>
+    <title>The Veldkamp Space of GQ(2,4)</title>
+    <updated>2009-07-06T09:07:26Z</updated>
+    <link href="https://arxiv.org/abs/0903.0715v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0903.0715v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  It is shown that the Veldkamp space of the unique generalized quadrangle GQ(2,4) is isomorphic to PG(5,2). Since the GQ(2,4) features only two kinds of geometric hyperplanes, namely point's perp-sets and GQ(2,2)s, the 63 points of PG(5,2) split into two families; 27 being represented by perp-sets and 36 by GQ(2,2)s. The 651 lines of PG(5,2) are found to fall into four distinct classes: in particular, 45 of them feature only perp-sets, 216 comprise two perp-sets and one GQ(2,2), 270 consist of one perp-set and two GQ(2,2)s and the remaining 120 ones are composed solely of GQ(2,2)s, according as the intersection of two distinct hyperplanes determining the (Veldkamp) line is, respectively, a line, an ovoid, a perp-set and a grid (i. e., GQ(2,1)) of a copy of GQ(2,2). A direct "by-hand" derivation of the above-listed properties is followed by their heuristic justification based on the properties of an elliptic quadric of PG(5,2) and complemented by a proof employing combinatorial properties of a 2-(28, 12, 11)-design and associated Steiner complexes. Surmised relevance of these findings for quantum (information) theory and the so-called black hole analogy is also outlined.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-03-04T08:50:10Z</published>
+    <arxiv:comment>6 pages, 2 figures, 1 table; v2 - substantially extended, another proof of the isomorphism furnished, a coauthor and 11 references added</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>International Journal of Geometric Methods in Modern Physics 7 (2010) 1133-1145</arxiv:journal_ref>
+    <author>
+      <name>Metod Saniga</name>
+      <arxiv:affiliation>ASTRINSTSAV</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Richard M. Green</name>
+      <arxiv:affiliation>BUTE</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Peter Levay</name>
+      <arxiv:affiliation>BUTE</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Petr Pracna</name>
+      <arxiv:affiliation>JH-INST</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Peter Vrana</name>
+      <arxiv:affiliation>BUTE</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1142/S0219887810004762</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0219887810004762" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0511679v1</id>
+    <title>Codes Defined By Forms Of Degree 2 On Quadric Surfaces</title>
+    <updated>2005-11-28T13:27:03Z</updated>
+    <link href="https://arxiv.org/abs/math/0511679v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0511679v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We study the functional codes $C_2(X)$ defined on projective varieties $X$, in the case where $X\subset \mathbb{P}^3$ is a 1-degenerate quadric or a non-degenerate quadric (hyperbolic or elliptic). We find the minimum distance of these codes, the second weight, and the third weight. We also show the geometrical structure of the first weight and second weight codewords. One result states that the codes $C_2(X)$ defined on the elliptic quadrics are good codes according to the table of A. E. Brouwer.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-11-28T13:27:03Z</published>
+    <arxiv:comment>submitted to IEEE, November 25, 2005</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Frederic A. B. Edoukou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0007177v1</id>
+    <title>Transitive and Co-Transitive Caps</title>
+    <updated>2000-07-28T12:06:43Z</updated>
+    <link href="https://arxiv.org/abs/math/0007177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0007177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  A cap in PG(r,q) is a set of points, no three of which are collinear. A cap is said to be transitive if its automorphism group in PGammaL(r+1,q) acts transtively on the cap, and co-transitive if the automorphism group acts transtively on the cap's complement in PG(r,q). Transitive, co-transitive caps are characterized as being one of: an elliptic quadric in PG(3,q); a Suzuki-Tits ovoid in PG(3,q); a hyperoval in PG(2,4); a cap of size 11 in PG(4,3); the complement of a hyperplane in PG(r,2); or a union of Singer orbits in PG(r,q) whose automorphism group comes from a subgroup of GammaL(1,q^{r+1}).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-07-28T12:06:43Z</published>
+    <arxiv:comment>To appear in The Bulletin of the Belgian Mathematical Society - Simon Stevin</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>O. H. King</name>
+    </author>
+  </entry>
+</feed>

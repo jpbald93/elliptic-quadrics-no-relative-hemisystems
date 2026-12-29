@@ -1,0 +1,6 @@
+points of Q^-(9,2): 495
+totally singular subspaces of vector dim 2 : 19635
+totally singular subspaces of vector dim 3 : 75735
+totally singular subspaces of vector dim 4 : 25245
+S y = -(2^N+1) y : True
+(|G minus Pi|, |G ∩ R|) : number of generators -> {(8, 4): 22950}  expected |G ∩ R| = 4

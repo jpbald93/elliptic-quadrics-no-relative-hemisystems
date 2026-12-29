@@ -1,0 +1,1 @@
+q=2 N=5: n=496, dim ker(T mod 3)=341, dim (L mod 3)=155 (expected rank of L: multiplicity of -33), Gram mod 3 all zero: True  (0.8s)

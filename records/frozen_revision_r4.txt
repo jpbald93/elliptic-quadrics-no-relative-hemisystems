@@ -1,0 +1,8 @@
+revision: r4 (final; round-3 review fixes applied; not re-reviewed)
+frozen_at: 2026-12-29T20:27:31Z
+PAPER.md sha256: 5a5143772cb17d6914e4e8b8519916c2fb54d711e775a40370a53ac74142c826
+paper.pdf sha256: 23968cbefaf32a80d719bc2e015a3f8651888c2f457c6e5e6a58aa05fc8dad83
+paper.tex sha256: e1d15cc6c34332172c0a9ae4ccb655c22482c97d2b8fc994ead2264a43516c8f
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: round-3 review fixes applied (S1 row sum, even-component sentence, Seidel/Gamma_y, eig_Z wording, factor-4 note, NO+ adjacency, K6, standard facts labels, blind reconciliation, record pointers, tolerances, timing)

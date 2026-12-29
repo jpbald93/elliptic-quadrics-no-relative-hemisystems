@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/E6yXg6VGV8KU3JOOXg4t9/P080k</id>
+  <title>arXiv Query: search_query=all:"relative hemisystem"&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-29T18:28:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22relative+hemisystem%22&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1610.00570v1</id>
+    <title>Relative $m$-ovoids of elliptic quadrics</title>
+    <updated>2016-10-03T14:37:04Z</updated>
+    <link href="https://arxiv.org/abs/1610.00570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.00570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${\cal Q}^-(2n+1,q)$ be an elliptic quadric of ${\rm PG}(2n+1,q)$. A relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ (with respect to a parablic section ${\cal Q} := {\cal Q}(2n,q) \subset {\cal Q}^-(2n+1,q)$) is a subset $\cal R$ of points of ${\cal Q}^-(2n+1,q)\setminus {\cal Q}$ such that every generator of ${\cal Q}^-(2n+1,q)$ not contained in $\cal Q$ meets $\cal R$ in precisely $m$ points. A relative $m$-ovoid having the same size as its complement (in ${\cal Q}^-(2n+1,q) \setminus {\cal Q}$) is called a relative hemisystem. We show that a nontrivial relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ is necessarily a relative hemisystem, forcing $q$ to be even. Also, we construct an infinite family of relative hemisystems of ${\cal Q}^-(4n+1,q)$, $n \ge 2$, admitting ${\rm PSp}(2n,q^2)$ as an automorphism group. Finally, some applications are given.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-03T14:37:04Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>F. Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1608.03055v1</id>
+    <title>A relative $m$-cover of a Hermitian surface is a relative hemisystem</title>
+    <updated>2016-08-10T06:14:01Z</updated>
+    <link href="https://arxiv.org/abs/1608.03055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1608.03055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An $m$-cover of the Hermitian surface $H(3,q^2)$ of $PG(3,q^2)$ is a set $\mathcal{S}$ of lines of $H(3,q^2)$ such that every point of $H(3,q^2)$ lies on exactly $m$ lines of $\mathcal{S}$, and $0&lt;m&lt;q+1$. Segre (1965) proved that if $q$ is odd, then $m=(q+1)/2$, and called such a set $\mathcal{S}$ of lines a hemisystem. Penttila and Williford (2011) introduced the notion of a relative hemisystem: a set of lines $\mathcal{R}$ of $H(3,q^2)$, $q$ even, disjoint from a symplectic subgeometry $W(3,q)$ such that every point of $H(3,q^2)\setminus W(3,q)$ lies on exactly $q/2$ elements of $\mathcal{R}$. In this paper, we provide an analogue of Segre's result by introducing relative $m$-covers of $H(3,q^2)$ with respect to a symplectic subgeometry and proving that $m$ must necessarily be $q/2$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-10T06:14:01Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.03435v2</id>
+    <title>A note on relative hemisystems of Hermitian generalised quadrangles</title>
+    <updated>2015-09-28T12:48:32Z</updated>
+    <link href="https://arxiv.org/abs/1504.03435v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.03435v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we introduce a set of sufficient criteria for the construction of relative hemisystems of the Hermitian space $\mathrm{H}(3,q^2)$, unifying all known infinite families. We use these conditions to provide new proofs of the existence of the known infinite families of relative hemisystems. Reproving these results has allowed us to find new relative hemisystems closely related to an infinite family of Cossidente's, and develop techniques that are likely to be useful in finding relative hemisystems in future.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-14T06:54:41Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+    <author>
+      <name>Eric Swartz</name>
+    </author>
+  </entry>
+</feed>

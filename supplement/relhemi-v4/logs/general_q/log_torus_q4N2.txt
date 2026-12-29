@@ -1,0 +1,4 @@
+q=4 N=2: |X|=120, T' ok (order 5, inverted by n(1))
+  (2) sum_{t != 1} kernel == -q * M_z : True
+  (3) (q^(N-1) I - M_z)^2 == (q+1)q^(N-1) (q^(N-1) I - M_z): True; rank of Pi = 18 (formula (q^N-1)(q^N-q)/(2(q+1)) = 18)
+  (4) mixed-model T'-invariance and G(0)=0 verified for 3 eigenvectors

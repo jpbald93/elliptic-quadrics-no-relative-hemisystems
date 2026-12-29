@@ -1,0 +1,8 @@
+q=2 N=2: |X|=6 rank L=1; Gram = 0 mod 3: True; min norm in basis 6; elementary divisors of Gram: {6: 1}
+   (b) for all 1 basis vectors: F(Dy) vanishes on the 10 matrices of rank <= 1, is T-invariant and n(1)-anti-invariant
+q=2 N=3: |X|=28 rank L=7; Gram = 0 mod 3: True; min norm in basis 12; elementary divisors of Gram: {6: 6, 12: 1}
+   (b) for all 7 basis vectors: F(Dy) vanishes on the 22 matrices of rank <= 1, is T-invariant and n(1)-anti-invariant
+q=2 N=4: |X|=120 rank L=35; Gram = 0 mod 3: True; min norm in basis 24; elementary divisors of Gram: {6: 26, 12: 8, 24: 1}
+   (b) for all 35 basis vectors: F(Dy) vanishes on the 46 matrices of rank <= 1, is T-invariant and n(1)-anti-invariant
+q=4 N=2: |X|=120 rank L=18; Gram = 0 mod 5: True; min norm in basis 40; elementary divisors of Gram: {10: 8, 20: 10}
+   (b) for all 18 basis vectors: F(Dy) vanishes on the 76 matrices of rank <= 1, is T-invariant and n(1)-anti-invariant

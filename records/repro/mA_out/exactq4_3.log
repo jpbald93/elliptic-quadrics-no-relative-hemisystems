@@ -1,0 +1,2 @@
+(a) T^2 == 80 T exactly: True   max|T2| = 1200  (0.3s)
+(b) rank of |S4| + 65 I mod 1000003: 2016 of 2016  -> nonsingular over Q: True  (315.9s)

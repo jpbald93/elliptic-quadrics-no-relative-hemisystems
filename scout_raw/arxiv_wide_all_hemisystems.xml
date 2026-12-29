@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/HumQtMIr0ZUv8DgcHKvNAVwIXII</id>
+  <title>arXiv Query: search_query=all:hemisystems&amp;id_list=&amp;start=0&amp;max_results=150</title>
+  <updated>2026-12-29T18:31:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:hemisystems&amp;start=0&amp;max_results=150&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>150</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2511.15280v3</id>
+    <title>A note on the classification of classical distance-regular graphs of negative type and the non-existence of hemisystems</title>
+    <updated>2026-08-24T09:32:45Z</updated>
+    <link href="https://arxiv.org/abs/2511.15280v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15280v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>DISCLAIMER: Due to an error in the literature, we cannot be sure that the conclusions drawn in this paper are correct.
+  The goal of this note is to connect some interesting results in the literature on algebraic graph theory and finite geometry. In 1999, Weng gave an almost complete classification of classical distance-regular graphs of negative type with diameter at least 4. He proved that these graphs are either dual polar graphs of Hermitian polar spaces, Hermitian forms graphs, or fall into a last category. It was recently proved by Yian et al. that the latter category does not exist when the diameter equals 3, which by Weng's results proves that they do not exist for bigger diameter. Using a result of Vanhove, this proves that certain hemisystems in Hermitian polar spaces cannot exist.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-19T09:43:17Z</published>
+    <arxiv:comment>5 pages. Updated because an error in the literature was discovered. We thank Paul Terwilliger for pointing this out. Update II: Acknowledgements updated</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sam Adriaensen</name>
+    </author>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Sam Mattheus</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.05349v1</id>
+    <title>Reconstructing a generalized quadrangle with a hemisystem from a $4-$class association scheme</title>
+    <updated>2022-05-11T08:51:17Z</updated>
+    <link href="https://arxiv.org/abs/2205.05349v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.05349v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 2013, van Dam, Martin and Muzychuk constructed a cometric $Q-$ antipodal $4-$class association scheme from a GQ of order $(t^2,t)$, $t$ odd, which have a hemisystem. In this paper we characterize this scheme by its Krein array. The techniques which are used involve the triple intersection numbers introduced by Coolsaet and Jurišić.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-11T08:51:17Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giusy Monzillo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.09656v2</id>
+    <title>New hemisystems of the Hermitian surface</title>
+    <updated>2021-11-04T14:51:50Z</updated>
+    <link href="https://arxiv.org/abs/2105.09656v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.09656v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding Hemisystems is a challenging problem and just few examples arising from the Hermitian surface are known. A recent method to obtain Hemisystems is based on using maximal curves. Along this side of research, we provide new examples of Hemisystems in $PG(3,p^2)$, for each prime of the form $p=1+4a^2$, with $ a $ integer. Last, we use these results to obtain two weight linear codes and strongly regular graphs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-20T10:40:48Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:1710.06335 by other authors</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Vincenzo Pallozzi Lavorante</name>
+    </author>
+    <author>
+      <name>Valentino Smaldore</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.08886v1</id>
+    <title>A family of hemisystems on the parabolic quadrics</title>
+    <updated>2019-08-23T16:09:41Z</updated>
+    <link href="https://arxiv.org/abs/1908.08886v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.08886v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We constuct a family of hemisystems of the parabolic quadric $\mathcal{Q}(2d, q)$, for all ranks $d \ge 2$ and all odd prime powers $q$, that admit $Ω_3(q) \cong \mathrm{PSL}_2(q)$. This yields the first known construction for $d \ge 4$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-23T16:09:41Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jesse Lansdown</name>
+    </author>
+    <author>
+      <name>Alice C. Niemeyer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.06335v1</id>
+    <title>Hemisystems of the Hermitian Surface</title>
+    <updated>2017-10-17T15:05:42Z</updated>
+    <link href="https://arxiv.org/abs/1710.06335v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.06335v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new method for the study of hemisystems of the Hermitian surface $\mathcal{U}_3$ of $PG(3,q^2)$. The basic idea is to represent generator-sets of $\mathcal{U}_3$ by means of a maximal curve naturally embedded in $\mathcal{U}_3$ so that a sufficient condition for the existence of hemisystems may follow from results about maximal curves and their automorphism groups. In this paper we obtain a hemisystem in $\ PG(3,p^2)$ for each $p$ prime of the form $p=1+16n^2$ with an integer $n$. Since the famous Landau's conjecture dating back to 1904 is still to be proved (or disproved), it is unknown whether there exists an infinite sequence of such primes. What is known so far is that just $18$ primes up to $51000$ with this property exist, namely $17,257,401,577, 1297,1601, 3137, 7057,13457,14401,15377,24337,25601,30977,$ $ 32401,33857,41617,50177.$ The scarcity of such primes seems to confirm that hemisystems of $\mathcal{U}_3$ are rare objects.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-17T15:05:42Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Gábor Korchmáros</name>
+    </author>
+    <author>
+      <name>Gábor P. Nagy</name>
+    </author>
+    <author>
+      <name>Pietro Speziali</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2018.11.008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2018.11.008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1612.07187v2</id>
+    <title>On $m$-ovoids of regular near polygons</title>
+    <updated>2017-05-15T12:21:38Z</updated>
+    <link href="https://arxiv.org/abs/1612.07187v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1612.07187v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalise the work of Segre (1965), Cameron - Goethals - Seidel (1978), and Vanhove (2011) by showing that nontrivial $m$-ovoids of the dual polar spaces $DQ(2d, q)$, $DW(2d-1,q)$ and $DH(2d-1,q^2)$ ($d\ge 3$) are hemisystems. We also provide a more general result that holds for regular near polygons.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-21T15:32:11Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Jesse Lansdown</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.00570v1</id>
+    <title>Relative $m$-ovoids of elliptic quadrics</title>
+    <updated>2016-10-03T14:37:04Z</updated>
+    <link href="https://arxiv.org/abs/1610.00570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.00570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${\cal Q}^-(2n+1,q)$ be an elliptic quadric of ${\rm PG}(2n+1,q)$. A relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ (with respect to a parablic section ${\cal Q} := {\cal Q}(2n,q) \subset {\cal Q}^-(2n+1,q)$) is a subset $\cal R$ of points of ${\cal Q}^-(2n+1,q)\setminus {\cal Q}$ such that every generator of ${\cal Q}^-(2n+1,q)$ not contained in $\cal Q$ meets $\cal R$ in precisely $m$ points. A relative $m$-ovoid having the same size as its complement (in ${\cal Q}^-(2n+1,q) \setminus {\cal Q}$) is called a relative hemisystem. We show that a nontrivial relative $m$-ovoid of ${\cal Q}^-(2n+1,q)$ is necessarily a relative hemisystem, forcing $q$ to be even. Also, we construct an infinite family of relative hemisystems of ${\cal Q}^-(4n+1,q)$, $n \ge 2$, admitting ${\rm PSp}(2n,q^2)$ as an automorphism group. Finally, some applications are given.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-03T14:37:04Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>F. Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1608.03055v1</id>
+    <title>A relative $m$-cover of a Hermitian surface is a relative hemisystem</title>
+    <updated>2016-08-10T06:14:01Z</updated>
+    <link href="https://arxiv.org/abs/1608.03055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1608.03055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An $m$-cover of the Hermitian surface $H(3,q^2)$ of $PG(3,q^2)$ is a set $\mathcal{S}$ of lines of $H(3,q^2)$ such that every point of $H(3,q^2)$ lies on exactly $m$ lines of $\mathcal{S}$, and $0&lt;m&lt;q+1$. Segre (1965) proved that if $q$ is odd, then $m=(q+1)/2$, and called such a set $\mathcal{S}$ of lines a hemisystem. Penttila and Williford (2011) introduced the notion of a relative hemisystem: a set of lines $\mathcal{R}$ of $H(3,q^2)$, $q$ even, disjoint from a symplectic subgeometry $W(3,q)$ such that every point of $H(3,q^2)\setminus W(3,q)$ lies on exactly $q/2$ elements of $\mathcal{R}$. In this paper, we provide an analogue of Segre's result by introducing relative $m$-covers of $H(3,q^2)$ with respect to a symplectic subgeometry and proving that $m$ must necessarily be $q/2$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-10T06:14:01Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1512.00962v2</id>
+    <title>A New Infinite Family of Hemisystems of the Hermitian Surface</title>
+    <updated>2016-04-05T05:18:50Z</updated>
+    <link href="https://arxiv.org/abs/1512.00962v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1512.00962v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we construct an infinite family of hemisystems of the Hermitian surface $\mathsf{H}(3,q^2)$. In particular, we show that for every odd prime power $q$ congruent to $3$ modulo $4$, there exists a hemisystem of $\mathsf{H}(3,q^2)$ admitting $C_{(q^3+1)/4} : C_3$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-12-03T06:32:12Z</published>
+    <arxiv:comment>Fixed typos, added open problems section</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Qing Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.03435v2</id>
+    <title>A note on relative hemisystems of Hermitian generalised quadrangles</title>
+    <updated>2015-09-28T12:48:32Z</updated>
+    <link href="https://arxiv.org/abs/1504.03435v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.03435v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we introduce a set of sufficient criteria for the construction of relative hemisystems of the Hermitian space $\mathrm{H}(3,q^2)$, unifying all known infinite families. We use these conditions to provide new proofs of the existence of the known infinite families of relative hemisystems. Reproving these results has allowed us to find new relative hemisystems closely related to an infinite family of Cossidente's, and develop techniques that are likely to be useful in finding relative hemisystems in future.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-14T06:54:41Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Melissa Lee</name>
+    </author>
+    <author>
+      <name>Eric Swartz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1012.3819v3</id>
+    <title>Hemisystems of small flock generalized quadrangles</title>
+    <updated>2011-10-06T08:40:48Z</updated>
+    <link href="https://arxiv.org/abs/1012.3819v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1012.3819v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we describe a complete computer classification of the hemisystems in the two known flock generalized quadrangles of order $(5^2,5)$ and give numerous further examples of hemisystems in all the known flock generalized quadrangles of order $(s^2,s)$ for $s \le 11$. By analysing the computational data, we identify two possible new infinite families of hemisystems in the classical generalized quadrangle $H(3,q^2)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-12-17T07:29:15Z</published>
+    <arxiv:comment>slight revisions made following referee's reports, and included raw data</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Michael Giudici</name>
+    </author>
+    <author>
+      <name>Gordon F. Royle</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-011-9591-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-011-9591-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1001.4928v3</id>
+    <title>Uniformity in association schemes and coherent configurations: cometric Q-antipodal schemes and linked systems</title>
+    <updated>2013-08-21T06:07:51Z</updated>
+    <link href="https://arxiv.org/abs/1001.4928v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1001.4928v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inspired by some intriguing examples, we study uniform association schemes and uniform coherent configurations, including cometric Q-antipodal association schemes. After a review of imprimitivity, we show that an imprimitive association scheme is uniform if and only if it is dismantlable, and we cast these schemes in the broader context of certain --- uniform --- coherent configurations. We also give a third characterization of uniform schemes in terms of the Krein parameters, and derive information on the primitive idempotents of such a scheme. In the second half of the paper, we apply these results to cometric association schemes. We show that each such scheme is uniform if and only if it is Q-antipodal, and derive results on the parameters of the subschemes and dismantled schemes of cometric Q-antipodal schemes. We revisit the correspondence between uniform indecomposable three-class schemes and linked systems of symmetric designs, and show that these are cometric Q-antipodal. We obtain a characterization of cometric Q-antipodal four-class schemes in terms of only a few parameters, and show that any strongly regular graph with a ("non-exceptional") strongly regular decomposition gives rise to such a scheme. Hemisystems in generalized quadrangles provide interesting examples of such decompositions. We finish with a short discussion of five-class schemes as well as a list of all feasible parameter sets for cometric Q-antipodal four-class schemes with at most six fibres and fibre size at most 2000, and describe the known examples. Most of these examples are related to groups, codes, and geometries.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-01-27T13:28:40Z</published>
+    <arxiv:comment>42 pages, 1 figure, 1 table. Published version, minor revisions, April 2013</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Combinatorial Theory, Series A 120 (2013), 1401--1439</arxiv:journal_ref>
+    <author>
+      <name>Edwin R. van Dam</name>
+      <arxiv:affiliation>Tilburg University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>William J. Martin</name>
+      <arxiv:affiliation>Worcester Polytechnic Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mikhail E. Muzychuk</name>
+      <arxiv:affiliation>Netanya College</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2013.04.004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2013.04.004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0912.2574v1</id>
+    <title>Every flock generalised quadrangle has a hemisystem</title>
+    <updated>2009-12-14T05:05:14Z</updated>
+    <link href="https://arxiv.org/abs/0912.2574v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0912.2574v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove that every flock generalised quadrangle contains a hemisystem, and we provide a construction method which unifies our results with the examples of Cossidente and Penttila in the classical case.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-12-14T05:05:14Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Michael Giudici</name>
+    </author>
+    <author>
+      <name>Gordon Royle</name>
+    </author>
+    <arxiv:doi>10.1112/blms/bdq031</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1112/blms/bdq031" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0812.2871v1</id>
+    <title>Intriguing sets of partial quadrangles</title>
+    <updated>2008-12-15T17:29:34Z</updated>
+    <link href="https://arxiv.org/abs/0812.2871v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0812.2871v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The point-line geometry known as a \textit{partial quadrangle} (introduced by Cameron in 1975) has the property that for every point/line non-incident pair $(P,\ell)$, there is at most one line through $P$ concurrent with $\ell$. So in particular, the well-studied objects known as \textit{generalised quadrangles} are each partial quadrangles. An \textit{intriguing set} of a generalised quadrangle is a set of points which induces an equitable partition of size two of the underlying strongly regular graph. We extend the theory of intriguing sets of generalised quadrangles by Bamberg, Law and Penttila to partial quadrangles, which surprisingly gives insight into the structure of hemisystems and other intriguing sets of generalised quadrangles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-12-15T17:29:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Frank De Clerck</name>
+    </author>
+    <author>
+      <name>Nicola Durante</name>
+    </author>
+    <arxiv:doi>10.1002/jcd.20269</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/jcd.20269" title="doi"/>
+  </entry>
+</feed>

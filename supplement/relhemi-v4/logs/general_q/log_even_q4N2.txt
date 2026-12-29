@@ -1,0 +1,1 @@
+q=4 N=2: q(|S|+I) == 2J - K: True; P'' idempotent: True; spectrum of |S_q|: {-9: 34, 3: 85, 51: 1}; predicted {51, 3, -9}

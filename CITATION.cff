@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you cite this deposit, please cite the paper."
+title: "Elliptic quadrics Q^-(4n-1,q) have no relative hemisystems, with a Lean 4 core"
+authors:
+  - family-names: Bald
+    given-names: Josh
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+date-released: 2026-12-29
+version: "1.0.0"
+repository-code: "https://github.com/jpbald93/elliptic-quadrics-no-relative-hemisystems"
+license: CC-BY-4.0
+type: article
+abstract: >-
+  Let Q^-(2N+1,q) be an elliptic quadric and Q = Q(2N,q) a non-degenerate
+  parabolic hyperplane section. A relative hemisystem is a set of points of
+  Q^-(2N+1,q) \ Q meeting every generator not contained in Q in half of its
+  points outside Q; such sets can exist only for q even. Cossidente and Pavese
+  constructed relative hemisystems of Q^-(4n+1,q), and Bamberg and Lansdown
+  asked whether Q^-(4n-1,q) admits any. We prove that it does not, for every
+  even q and every n >= 1. After a reduction to an eigenvalue problem on the
+  q^N(q^N-1)/2 vectors w in F_q^{2N} with Tr Q_N(w) = 1, a mixed model of the
+  Weil representation of SL(2,q) - in which a partial Fourier transform turns
+  the representation into the natural action on N x 2 matrices - shows that,
+  after a diagonal sign change, the relevant eigenspace is C^X cap (C^V)^T
+  for a nonsplit torus T of order q+1; T acts freely on nonzero matrices, so
+  every integer eigenvector has squared norm divisible by q+1, while for N odd
+  a +-1-vector would have squared norm 1 modulo q+1. The method also recovers
+  the spectrum of the collinearity graph with multiplicities, and gives
+  congruence restrictions on intersections of relative hemisystems. The core
+  of the argument is formalised in Lean 4 with Mathlib for an arbitrary finite
+  field of characteristic 2, and for q = 2 a second, elementary proof is
+  formalised as well. We did not find an earlier solution of the problem in
+  arXiv, OpenAlex, zbMATH, GitHub, Mathlib or Zenodo.

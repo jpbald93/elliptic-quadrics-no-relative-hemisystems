@@ -1,0 +1,8 @@
+revision: r2 (frozen for review round 2; round-1 fixes applied)
+frozen_at: 2026-12-29T19:59:13Z
+PAPER.md sha256: f0a14b7e1f9d2412c99a0ff95e0fc63139e7856ef7be6b6a50102ca8f1ec8e55
+paper.pdf sha256: e5cb818890204af514bbbaee1a720aaed9e5c3bb3fa1812307669feb2086e65a
+paper.tex sha256: 1c09c714b7d619f1f3adc75a95b2d46d2357a3f2d099803cecc62860ef362aa5
+lean commit: 4ea35259f40053e133b539185c778a0ef81ac6e4
+supplement relhemi-v4-supplement.zip sha256: 9e3056fc64475aa31e7a22989f27e5b29ccf193bba648a7a69c1b7ea9b9cb19b
+text: round-1 review fixes applied (N=1, Prop 2.2 formula, Lemma 5.1 wording, Cor 7.5 proof/N, Remark 6.4, Prop 7.4, orthogonal projection, Seidel convention, verification/limits wording, gate concordance C23-C25)
