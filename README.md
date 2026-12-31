@@ -32,7 +32,7 @@ added; §12 claim wording revised; no other statement's mathematical content cha
   the blind Lean restatement of the formalised statements (r3 draft, not type-checked).
 * `LAYER14.md`, `LAYER15_CLAIMS.md` — restatement audit and claim-by-claim table from the gate.
 * `REVIEW_TRIAGE.md`, `reviews/` — four automated reviewer families with the same full remit, dispatched
-  concurrently on frozen revisions; reports, prompts, logs and the disposition of every finding.
+  concurrently on frozen revisions; reports, logs and the disposition of every finding.
 * `SUPPLEMENT_ERRATA.md` — notes on the author's verbatim supplement.
 * `supplement/` — the author's zip as received (sha256 `9e3056fc…`), its PDF, and an unpacked copy.
 * `scripts/` — the house format checker and build script, and the gate checker.

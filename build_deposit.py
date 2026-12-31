@@ -1,6 +1,20 @@
 #!/usr/bin/env python3
 """Build PaperRelHemi-deposit from AFM/PaperRelHemi (with Lean core)."""
 import os, shutil, hashlib, zipfile
+# The public reviews folder carries referee reports, logs and triage only; reviewer briefs never ship.
+import re as _re
+_BRIEF_RE = _re.compile(r'^(prompt[^/]*\.(txt|sha256)|blind_prompt\.txt|PROMPT7B_OVERLAP\.txt|build_prompt[^/]*\.py|reviews_build_prompt[^/]*\.py|BRIEF\.txt)$')
+def _is_review_brief(fn): return bool(_BRIEF_RE.match(fn))
+def _write_review_note(dst):
+    os.makedirs(dst, exist_ok=True)
+    p = os.path.join(dst, 'README.md')
+    if not os.path.exists(p):
+        open(p, 'w', encoding='utf-8').write(
+            "# Reviews\n\n"
+            "The review of this paper was commissioned: the author provided the paper, and an independent referee review was commissioned for it.\n\n"
+            "The referee reports from the review families are included in this folder, with the dispatch logs and timing records. "
+            "The disposition of every finding is in `REVIEW_TRIAGE.md` at the repository root.\n\n"
+            "The reviewer briefs are not archived in this repository.\n")
 ROOT = '/home/work/.genteam/agents/agent_r7dvtqfv8ctz'
 SRC = os.path.join(ROOT, 'AFM/PaperRelHemi')
 D = os.path.join(SRC, 'deposit', 'PaperRelHemi-deposit')
@@ -9,7 +23,7 @@ os.makedirs(D)
 FILES = ['PAPER.md', 'GATE.md', 'SCOUT.md', 'STATEMENT_SHEET.md', 'REVIEW_TRIAGE.md', 'REPRO.md',
          'NUMBERS.md', 'LAYER13_BLIND.md', 'LAYER14.md', 'LAYER15_CLAIMS.md', 'SUPPLEMENT_ERRATA.md',
          'PIN.md', 'README.md', 'namecheck.py', 'verify.sh', 'build_deposit.py',
-         'reviews/reviews_build_prompt.py']
+         'README.md']
 for f in FILES:
     p = os.path.join(SRC, f)
     if os.path.exists(p):
@@ -25,11 +39,13 @@ def copytree(src, dst, skip_names=(), skip_ext=('.pyc',)):
         t = os.path.join(dst, rel) if rel != '.' else dst
         os.makedirs(t, exist_ok=True)
         for fn in files:
+            if _is_review_brief(fn): continue
             if fn in skip_names or fn.endswith(skip_ext): continue
             shutil.copy2(os.path.join(root, fn), os.path.join(t, fn))
 
 copytree(os.path.join(SRC, 'scripts'), os.path.join(D, 'scripts'))
 copytree(os.path.join(SRC, 'reviews'), os.path.join(D, 'reviews'))
+_write_review_note(os.path.join(D, 'reviews'))
 copytree(os.path.join(SRC, 'layer13'), os.path.join(D, 'layer13'))
 copytree(os.path.join(SRC, 'records'), os.path.join(D, 'records'))
 copytree(os.path.join(SRC, 'scout_raw'), os.path.join(D, 'scout_raw'))

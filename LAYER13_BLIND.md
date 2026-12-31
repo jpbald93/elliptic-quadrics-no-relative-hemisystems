@@ -16,7 +16,7 @@ changes no numbered statement.
 Blind writer: `gpt-6.3-astra` (effort high; one of the layer-12 reviewing families), given only the blind
 text with the instruction to restate every numbered statement (Problem, Theorem, Corollary, Proposition,
 Lemma, Remark) as a self-contained LaTeX proposition with all hypotheses, quantifiers and clauses explicit,
-add no results and no proofs, and list ambiguities. Prompt `layer13/prompt_blind_r3_astra.txt`; raw answer
+add no results and no proofs, and list ambiguities. Blind brief not archived; raw answer
 `layer13/BLIND_RESTATEMENT_R3_ASTRA.raw.md` (36 352 chars, 176 s, 2026-12-29T20:52:28–20:55:24Z). It
 produced 26 restatements (every numbered statement, Remark 3.2 included; the writer's enumeration in the
 prompt omitted Remark 3.2 and it restated it anyway) plus an ambiguity list of 3 items.
@@ -75,7 +75,7 @@ comparison is claimed for the r3 statements only.
 
 ## Stage 6 — blind Lean restatement of the formalised statements
 
-Input: the same r3 blind text. Prompt `layer13/prompt_blind_lean_r3_fable.txt`: write Lean 4 statements
+Input: the same r3 blind text. The blind brief (not archived) asked for Lean 4 statements
 for Theorem 1.4, Theorem 1.2 (eigenvector form, general even q), Proposition 2.1, Proposition 7.1,
 Lemma 7.2, Theorem 7.3, and Theorem 1.2 for q=2 (family form), with own `Blind…` definitions and
 `:= by sorry` bodies. Writer: `claude-fable-5-2` (medium; one of the reviewing families; read only the
